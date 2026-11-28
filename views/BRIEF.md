@@ -1,6 +1,6 @@
 # Memory brief
 
-Generated 2026-11-28 from 1868 events. Do not edit: record changes as events.
+Generated 2026-11-28 from 1870 events. Do not edit: record changes as events.
 
 Memory sets defaults; it never authorizes. Precedence: current instruction > repo rules file > project memory > profile
 Rules are modules loaded by kind of task; none is printed here. Your one standing order: for each message from Giovanni, first classify the task into the tags below (several can apply, none when nothing fits) and fetch `views/rules/TAG.md` from the repository (same tools as Recording) for every tag not loaded yet in this conversation. Do it as the very first step, before reading skills or files and before any other command. That file holds the full wording of the rules of that kind of task: follow it. Classify again whenever the task changes. Tags:
@@ -13,7 +13,7 @@ Rules are modules loaded by kind of task; none is printed here. Your one standin
 - docs-memory (25): wiki pages, memory entries, closing a task
 - device (6): phone, adb, browser, Telegram
 - quiz (5): QuizApp and QuizWeb
-- radiology (97): radiology report matcher and crawler
+- radiology (98): radiology report matcher and crawler
 - german (4): German exam practice and corrections
 - status-quo (5): the Status Quo tray
 - codex (13): work done by Codex
@@ -23,7 +23,6 @@ Rules are modules loaded by kind of task; none is printed here. Your one standin
 Open items (shown in every chat until solved, archived or deleted):
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-28, #2ff511)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-28, checked 2026-11-28, #bbf24d)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-28, checked 2026-11-28, #5ab014)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-28, #7b44c6)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-28, #bd0dab)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-28, #586a30)
@@ -45,7 +44,8 @@ Open items (shown in every chat until solved, archived or deleted):
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-23, checked 2026-11-24, #61ebcc)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-23, #bf0e90)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-23, #bedd4f)
-(25 more open item(s) did not fit: they are read on the laptop with mem pending)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-22, checked 2026-11-22, #cc5bcc)
+(24 more open item(s) did not fit: they are read on the laptop with mem pending)
 
 ## Recording
 
