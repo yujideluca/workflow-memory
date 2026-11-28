@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-11-28 from 1840 events. Do not edit: record changes as events.
+Generated 2026-11-28 from 1842 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -17,6 +17,7 @@ starting, designing or changing code; choosing tools
 - [radiology.act-dont-pause] Giovanni 2026-11-10: in the radiology project they were irritated by too many pauses and too little action: keep moving once a plan is approved. Also, last week's negligence on a project nearly destroyed the workflow: never touch shared workflow or memory systems carelessly; verify before and after any change to them. (#248388)
 - [ralexandria.checker-name] Giovanni 2026-11-26: the independent review of Ralexandria entries (tools/review.py, with --assist: precheck, evidence passages, model routing) is called the Ralexandria checker, in tools, reports, wiki and replies. (#8142b2)
 - [ralexandria.no-smear] Ralexandria pictures must never look smeared (Giovanni 2026-11-24, on an atlas drawing): erasing a printed label never blends neighbouring pixels; a label on plain ground takes that tone, a label on hatching stays as printed (atlas) or loses only its letter strokes (hand-made figures). Requirement RX-42. (#fa0024)
+- [ralexandria.plates-unfiltered] Ralexandria (Giovanni 2026-11-28): plates like Gray's stippled ossification plans (example humerus-ossification, Gray Fig. 210) are shown as they are, without the pixel filter: the filter makes such pictures too dark and smeared. Do not redraw them; show the original plate. (#91df19)
 - [tests.scratch-folders] Tests never build temp folders by hand (temp_dir()/name-PID, createTempDirectory): /tmp is RAM on the laptop and systemd clears it only after 10 days, and each rerun has a new PID, so leftovers pile up. Use the repo's self-deleting helper (status-quo crates/scratch.rs, pipeline-check tests/common Scratch, JUnit TemporaryFolder in QuizApp); any other temp-folder line must say 'scratch-ok:' and why, which each gate checks. (#81e0d0)
 - [work.ask-language] Before any project that involves coding, ask Giovanni which programming language(s) to use (front end, back end, tools) before designing or writing code; never pick the language yourself. (#459138)
 - [work.ask-with-context] When asking Giovanni about a development decision that is new (not a topic already debated), give clear context first: what is being decided, why, options, and your recommendation. If it involves many steps never discussed, include a flowchart. A badly framed question cannot be answered well. (#d81d44)

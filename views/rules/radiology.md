@@ -1,6 +1,6 @@
 # Rules tagged radiology
 
-Generated 2026-11-28 from 1840 events. Do not edit: record changes as events.
+Generated 2026-11-28 from 1842 events. Do not edit: record changes as events.
 
 radiology report matcher and crawler
 
@@ -86,6 +86,7 @@ radiology report matcher and crawler
 - [ralexandria.figure-sources] Ralexandria anatomy figures (Giovanni 2026-11-24, replaces Gray + Bassett of 2026-11-23): preferred originals are Gray's Anatomy 1918, Braune's atlas of frozen sections 1877 (Wellcome, Public Domain Mark) and the radiological images of the Visible Human Project (NLM, credit line in the caption). They are converted to the site style by code that uses no language model (tools/atlas_fetch.py, tools/atlas_build.py) and shown in the Atlas view and on entry pages where the figure title names the entry. Bassett (CC BY-SA 4.0) is no longer a preferred source. (#4405c5)
 - [ralexandria.figures-scope] Ralexandria (Giovanni 2026-11-21): every anatomy entry needs pictures, of every kind: vessels, nerves, nerve plexuses, divisions of organs (lobes, segments), joints with their muscles, and regions of the body. Two or more figures each (see ralexandria.figure-clarity). (#c911fb)
 - [ralexandria.fix-by-narrowing] Ralexandria review fixes (lesson 2026-11-21, not a rule from Giovanni; 3 blockers came from Claude's own additions while fixing): fix a finding by narrowing, re-citing or removing text; never add a new explanation, mechanism or 'because' while fixing unless a full text read for it states exactly that. (#c5ea5b)
+- [ralexandria.plates-unfiltered] Ralexandria (Giovanni 2026-11-28): plates like Gray's stippled ossification plans (example humerus-ossification, Gray Fig. 210) are shown as they are, without the pixel filter: the filter makes such pictures too dark and smeared. Do not redraw them; show the original plate. (#91df19)
 - [ralexandria.review-coverage] Ralexandria review (Giovanni 2026-11-26): two passes in a row with errors left means the test is not effective. Commit after two passes, but a pass must cover every item of the entry: tools/review.py numbers each sentence, figure marker and map node and fails a part whose report skips one (RV-6 to RV-9). When a later round finds errors the earlier passes missed, fix the test, not only the entry. (#167805)
 - [ralexandria.review-minors] Ralexandria review loop (Giovanni 2026-11-21): fix each minor finding once; a minor may stay open only when it is pure style, an already marked single-source statement, or the opposite of an earlier round's request; an entry is finished after two VERDICT: PASS in a row. This narrows work.no-open-ends for review minors (encoded in ralexandria CLAUDE.md decision 7). (#7c03e9)
 - [ralexandria.review-scope] Ralexandria review (Giovanni 2026-11-26): the second pass in a row is the pass; minors fixed after it are not reviewed again. Entries reviewed before the whole-entry tool (c5c5b27) are not rechecked; go on with the queue. (#ddb3f3)
