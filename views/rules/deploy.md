@@ -1,6 +1,6 @@
 # Rules tagged deploy
 
-Generated 2026-11-28 from 1824 events. Do not edit: record changes as events.
+Generated 2026-11-28 from 1829 events. Do not edit: record changes as events.
 
 installing, releasing, changing system, service or tool configuration
 
