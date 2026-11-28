@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2026-11-28 from 1851 events. Do not edit: record changes as events.
+Generated 2026-11-28 from 1853 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -210,3 +210,4 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [global] ralexandria.checker-content: Giovanni 2026-11-26: when the Ralexandria checker suggests missing content (e.g. tubercle of Zuckerkandl, Berry's ligament), search the internet for full-text sources and add it with citations, not only fix errors. (user)
 - [global] ralexandria.term-glosses: Giovanni 2026-11-26: Ralexandria entries explain every technical term at first use (e.g. T1/T2-weighted, enhances, lumen); where a Ralexandria entry on the term exists, the short explanation links to it. (user)
 - [global] ralexandria.plates-unfiltered: Ralexandria (Giovanni 2026-11-28): plates like Gray's stippled ossification plans (example humerus-ossification, Gray Fig. 210) are shown as they are, without the pixel filter: the filter makes such pictures too dark and smeared. Do not redraw them; show the original plate. (user)
+- [global] ralexandria.one-review: Ralexandria review (Giovanni 2026-11-28, replaces 'finished after two passing reviews in a row'): every entry gets exactly one very well made full review. Repair exactly the findings of that review and change nothing else, so no new fault comes in; then close the entry without a model (tools/review.py --close, requirement RV-17) and it is finished. Never start a second review of an entry and never loop review and repair; a second review only when Giovanni asks for it in so many words. Reason: the tibia entry took 16 reviews, a token cost out of proportion to one page. (user)
