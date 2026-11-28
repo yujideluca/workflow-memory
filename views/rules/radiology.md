@@ -1,6 +1,6 @@
 # Rules tagged radiology
 
-Generated 2026-11-28 from 1862 events. Do not edit: record changes as events.
+Generated 2026-11-28 from 1863 events. Do not edit: record changes as events.
 
 radiology report matcher and crawler
 
@@ -98,5 +98,6 @@ radiology report matcher and crawler
 - [research.full-text-not-abstracts] Giovanni 2026-11-15: when checking facts against the literature, never settle for abstracts: they say almost nothing. Read the full article. Thousands of articles are open on the internet, and authors often post the full text themselves (e.g. on ResearchGate, institutional repositories, preprint servers); look for those copies. A claim supported only by an abstract counts as not verified. (#c4fea9)
 - [research.search-when-missing] When the sources read so far do not give a fact an entry needs, search for more sources (local corpus first, then the internet) until it is found; never leave it open for lack of a source without having searched. (#0c4bd4)
 - [work.codex-back] Codex is live again (Giovanni 2026-11-06): run radiology steps C2-C5 with many parallel codex exec sessions, model gpt-6.1-sol wherever a Sonnet-class worker would be used; each session fresh --ephemeral under 250k tokens; heavy local jobs one at a time under flock /tmp/radiology-heavy.lock. (#4820c7)
+- [work.fresh-instance-per-step] Long multi-step work (Ralexandria entries): the main session only steers. Each step of the process runs in a new instance (subagent with a written brief: goal, files, what done means); when the step is finished, report it to Giovanni, let that instance end and start a new one for the next step. State lives in files and open items, never in the main session's context. Why: Giovanni 2026-11-28, after the main session's context grew so large that it compacted 26 times in 57 minutes. (#dbcc58)
 - [work.no-open-ends] Never leave open ends: fix every review finding, minor ones included, before moving on (Giovanni 2026-11-20, Ralexandria). (#d6fd0c)
 - [work.wiki-hold] Giovanni 2026-11-18: a project inside an open milestone is held with wiki hold PROJECT (hook silent, pages stay pending, expiry 12 h default, max 72). In radiology-crawler plan.py does it: set M# doing holds, task done renews, set M# done releases only when no other milestone is still doing (otherwise it renews and says the closed milestone's pages are due); then write the wiki pages and mem use. Never answer the hook's demand for held projects. (#956d35)

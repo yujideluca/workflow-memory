@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-11-28 from 1862 events. Do not edit: record changes as events.
+Generated 2026-11-28 from 1863 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -33,6 +33,7 @@ starting, designing or changing code; choosing tools
 5 REPORT: compare the result with each requirement; lead with result, evidence and remaining limitation in plain language; say what is done, not done, unchecked; end with 'Verified by:' (what was run, what could not be checked). (#1af374)
 - [work.encode-decisions] A decision stated once must be encoded where it takes effect, not only logged; Giovanni should never have to repeat it. (#c6e422)
 - [work.fix-findings] Findings from a maintenance review that Giovanni answers 'deve' are fixed in the same session, with the test first; hypotheses wait for his answer. (#23805a)
+- [work.fresh-instance-per-step] Long multi-step work (Ralexandria entries): the main session only steers. Each step of the process runs in a new instance (subagent with a written brief: goal, files, what done means); when the step is finished, report it to Giovanni, let that instance end and start a new one for the next step. State lives in files and open items, never in the main session's context. Why: Giovanni 2026-11-28, after the main session's context grew so large that it compacted 26 times in 57 minutes. (#dbcc58)
 - [work.infer-from-pattern] When Giovanni gives a rule or ordering and asks to fill in the rest, apply the same logic to the remaining cases instead of asking again; ask only where the rule truly does not decide. (#6ab5ef)
 - [work.maintenance] Software projects follow the golden path: ADRs for structural decisions, requirements before code, one quality gate run by CI on every push, debt as GitHub Issues labelled debt/P1-P3, about one session in five on debt or prevention, monthly architecture review. New projects start from ~/dev/project-template. (#724cdb)
 - [work.no-agent-guard] Giovanni does not want agent-guard or any taskmaster/guard system that removes Claude's own tools. It was removed on 2026-11-04 after it locked sessions (lessons: ~/guard-incident-notes/LESSONS.md). Do not propose or rebuild it. (#22f752)
