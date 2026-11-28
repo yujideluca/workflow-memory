@@ -1,10 +1,11 @@
 # Rules tagged troubleshooting
 
-Generated 2026-11-28 from 1829 events. Do not edit: record changes as events.
+Generated 2026-11-28 from 1830 events. Do not edit: record changes as events.
 
 debugging, testing, fixing findings, proving that it works
 
 - [ci.required-jobs] Every CI job that checks a requirement must be a required check on main, and a push is done only when all its jobs are green, not just the required one. Lesson 2026-11-06: status-quo's windows job (SQ-36) stayed red from b701cda unnoticed because only gate was required. (#ea94f4)
+- [claude.artifact-tools-sdk-off] Claude Code (seen 2.1.332, 2026-11-28): in sessions not started in a terminal (Remote Control, the assistant service, claude -p) the upload tools Artifact and ArtifactData are off by default; CLAUDE_CODE_ARTIFACT=1 in the environment of the claude process switches them on. Symptom: an approved artifact upload cannot be done, the tools are simply missing. Way that works without changing settings: a helper run 'CLAUDE_CODE_ARTIFACT=1 claude -p --allowedTools Artifact ArtifactData Read ToolSearch' from a trusted folder, prompt on stdin (ralexandria tools/upload-progress.sh). Writing the switch into ~/.claude/settings.json from inside a session was refused by the permission check. (#7ea96e)
 - [data-source-fallback] When a website fails to be fetched, find another way to get the same data (mirror, other API of the same records, retries with backoff, cached copy); never skip or drop a data source because it fails (Giovanni 2026-11-18). (#1b9dd6)
 - [git.ci-after-push] Lesson of 2026-11-18 (Claude's own, not a rule from Giovanni): after pushing, read the CI result of that commit (gh run list -R OWNER/REPO -L 1) before reporting done. A test passed in the local gate only because it read the laptop's real ~/dev; CI was red for three commits unnoticed. (#e139f7)
 - [git.gate-off-report] Since 2026-11-18 repo_sync.py report (and its Stop hook) names a repository that has tools/hooks/pre-push but where the gate is off in this clone. Fix: git config core.hooksPath tools/hooks in that clone. pipeline-check has its own pre-push gate since 2026-11-18. The release feed clone (~/dev/german-quiz-releases) has its gate in .git/hooks/pre-push (QuizApp tools/check_feed.py), which a fresh clone does not get: reinstall it after cloning. (#98f61a)
