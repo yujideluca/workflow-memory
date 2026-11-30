@@ -1,6 +1,6 @@
 # Rules tagged reporting
 
-Generated 2026-11-30 from 1957 events. Do not edit: record changes as events.
+Generated 2026-11-30 from 1962 events. Do not edit: record changes as events.
 
 how to answer, explain and report results or mistakes
 
