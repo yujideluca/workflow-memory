@@ -1,6 +1,6 @@
 # Rules tagged status-quo
 
-Generated 2026-11-30 from 1951 events. Do not edit: record changes as events.
+Generated 2026-11-30 from 1955 events. Do not edit: record changes as events.
 
 the Status Quo tray
 
