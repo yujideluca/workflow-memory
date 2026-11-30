@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-11-30 from 1944 events. Do not edit: record changes as events.
+Generated 2026-11-30 from 1949 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -16,6 +16,7 @@ starting, designing or changing code; choosing tools
 - [project.quizapp] QuizApp lives in ~/dev/QuizApp (Kotlin, GitHub remote yujideluca/german-quiz): a German B2 quiz with 3 modes and Anki-style scheduling, tested on the phone over adb. (#d368f5)
 - [radiology.act-dont-pause] Giovanni 2026-11-10: in the radiology project they were irritated by too many pauses and too little action: keep moving once a plan is approved. Also, last week's negligence on a project nearly destroyed the workflow: never touch shared workflow or memory systems carelessly; verify before and after any change to them. (#248388)
 - [ralexandria.checker-name] Giovanni 2026-11-26: the independent review of Ralexandria entries (tools/review.py, with --assist: precheck, evidence passages, model routing) is called the Ralexandria checker, in tools, reports, wiki and replies. (#8142b2)
+- [ralexandria.figures-plates-stay] Ralexandria: Gray plates stay as printed plates (plate mode, printed names kept, only the colours changed to the site's tones). Never rebuild them in tones mode: Giovanni 2026-11-30 judged the tones rebuilds of rectum, gastrointestinal-tract and superior-vena-cava far worse and less clear; they were reverted (ec8a622). Show Giovanni one before/after picture before changing the look of any existing figures. (#19438c)
 - [ralexandria.glossary] Ralexandria (Giovanni 2026-11-30): a basic term that no source passage defines (metaphysis, subluxation, ejection fraction and the like) is not explained by an uncited gloss inside the entry; it gets a line in one glossary entry and the entry links the term there at first use. Writer, self-check and repair instances add missing terms to the glossary instead of writing or deleting glosses. (#011c62)
 - [ralexandria.no-smear] Ralexandria pictures must never look smeared (Giovanni 2026-11-24, on an atlas drawing): erasing a printed label never blends neighbouring pixels; a label on plain ground takes that tone, a label on hatching stays as printed (atlas) or loses only its letter strokes (hand-made figures). Requirement RX-42. (#fa0024)
 - [ralexandria.phone-one-window] Ralexandria (Giovanni 2026-11-30): on a phone only one entry is open at a time. A newly opened entry (list, link, glossary term, atlas) replaces the open one instead of opening underneath, because readers do not understand windows stacked below; the desktop layout keeps its windows. (#2affd5)
