@@ -1,6 +1,6 @@
 # Rules tagged outward
 
-Generated 2026-11-30 from 1965 events. Do not edit: record changes as events.
+Generated 2026-11-30 from 1968 events. Do not edit: record changes as events.
 
 acts others see or cannot undo: sending email or messages, purchases, publishing, deleting
 

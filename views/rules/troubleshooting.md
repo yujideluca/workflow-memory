@@ -1,6 +1,6 @@
 # Rules tagged troubleshooting
 
-Generated 2026-11-30 from 1965 events. Do not edit: record changes as events.
+Generated 2026-11-30 from 1968 events. Do not edit: record changes as events.
 
 debugging, testing, fixing findings, proving that it works
 
