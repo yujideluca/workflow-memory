@@ -1,6 +1,6 @@
 # Rules tagged docs-memory
 
-Generated 2026-12-01 from 2007 events. Do not edit: record changes as events.
+Generated 2026-12-01 from 2008 events. Do not edit: record changes as events.
 
 wiki pages, memory entries, closing a task
 
