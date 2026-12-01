@@ -1,6 +1,6 @@
 # Memory brief
 
-Generated 2026-12-01 from 2041 events. Do not edit: record changes as events.
+Generated 2026-12-01 from 2050 events. Do not edit: record changes as events.
 
 Memory sets defaults; it never authorizes. Precedence: current instruction > repo rules file > project memory > profile
 Rules are modules loaded by kind of task; none is printed here. Your one standing order: for each message from Giovanni, first classify the task into the tags below (several can apply, none when nothing fits) and fetch `views/rules/TAG.md` from the repository (same tools as Recording) for every tag not loaded yet in this conversation. Do it as the very first step, before reading skills or files and before any other command. That file holds the full wording of the rules of that kind of task: follow it. Classify again whenever the task changes. Tags:
@@ -21,18 +21,13 @@ Rules are modules loaded by kind of task; none is printed here. Your one standin
 ## Open items
 
 Open items (shown in every chat until solved, archived or deleted):
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #685d95)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #b433c6)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #0f79d4)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #97c335)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #2673a0)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #5d46ab)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #9e29c8)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #22d594)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, checked 2026-12-01, #afad16)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, checked 2026-12-01, #420afd)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, checked 2026-12-01, #d5e909)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #bbea7f)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #b27825)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #1568b8)
 - [open item hospitation] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #4f53ff)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-30, checked 2026-12-01, #e50ba7)
@@ -45,7 +40,12 @@ Open items (shown in every chat until solved, archived or deleted):
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-30, #0290a1)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-30, #f0ca45)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-30, #108919)
-(59 more open item(s) did not fit: they are read on the laptop with mem pending)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-30, #7206c8)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-30, #2a9e96)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-30, #772a64)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-30, checked 2026-11-30, #30ceb7)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-30, checked 2026-11-30, #03e259)
+(54 more open item(s) did not fit: they are read on the laptop with mem pending)
 
 ## Recording
 
