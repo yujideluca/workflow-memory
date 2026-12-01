@@ -1,6 +1,6 @@
 # Rules tagged docs-memory
 
-Generated 2026-12-01 from 2003 events. Do not edit: record changes as events.
+Generated 2026-12-01 from 2004 events. Do not edit: record changes as events.
 
 wiki pages, memory entries, closing a task
 
@@ -23,6 +23,7 @@ wiki pages, memory entries, closing a task
 - [wiki.complete-skill-content] In the wiki project, every skill page must contain the complete source SKILL.md description and instructions, not a shortened summary. The page-generation trigger and writer must locate and read the complete source before writing, and keep the full content on the page (the wiki is English only). (#ceb14e)
 - [wiki.english-only] Decided by Giovanni 2026-11-06: the wiki is exclusively English. One file per page, content/<id>.md; never write .de, .pt-BR or any other language version (wiki check refuses it and says to delete the file); the interface has no language switch. Supersedes the three-language rule of ADR-0004. Record: ~/dev/wiki/docs/adr/0011-english-only.md. Old state: git tag backup/before-english-only in ~/dev/wiki. (#d2fbfc)
 - [wiki.plain-language] Wiki pages must help someone with no previous knowledge of the system or its technical language: define a term where it first appears, link complex terms to a definition, spell out an acronym or abbreviation at its first use on each page, and let a skill page carry the skill's own definition. (#29b55a)
+- [work.close-finished-instance] Giovanni 2026-11-30: when a subagent/instance finishes its task, it is closed and the next task goes to a NEW instance with a fresh written brief (to save context); never keep sending follow-up work to a finished instance via SendMessage. Generalises work.fresh-instance-per-step beyond Ralexandria. (#9cdff2)
 - [work.compact-notes-in-files] Long sessions: keep collected working material (source passages, long lists) in a file on disk and name the file in the summary; never carry it inside the compact summary. Why: on 2026-11-28 a 41k summary plus the 60k fixed base refilled a 150k window at once and the session compacted 26 times in 57 minutes. (#ee95fa)
 - [work.delegate-admin] Giovanni 2026-11-10: bureaucracy makes them anxious; do everything possible in their place (emails, documents, checklists, quote comparison, tracking Gmail replies). Be proactive: tell them when an email updates the process and when a time milestone passed without its goal met. Outward acts still follow safety.ask-before-outward. (#ef15a9)
 - [work.encode-decisions] A decision stated once must be encoded where it takes effect, not only logged; Giovanni should never have to repeat it. (#c6e422)
