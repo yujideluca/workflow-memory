@@ -1,6 +1,6 @@
 # Memory brief
 
-Generated 2026-12-01 from 2070 events. Do not edit: record changes as events.
+Generated 2026-12-01 from 2073 events. Do not edit: record changes as events.
 
 Memory sets defaults; it never authorizes. Precedence: current instruction > repo rules file > project memory > profile
 Rules are modules loaded by kind of task; none is printed here. Your one standing order: for each message from Giovanni, first classify the task into the tags below (several can apply, none when nothing fits) and fetch `views/rules/TAG.md` from the repository (same tools as Recording) for every tag not loaded yet in this conversation. Do it as the very first step, before reading skills or files and before any other command. That file holds the full wording of the rules of that kind of task: follow it. Classify again whenever the task changes. Tags:
@@ -21,10 +21,10 @@ Rules are modules loaded by kind of task; none is printed here. Your one standin
 ## Open items
 
 Open items (shown in every chat until solved, archived or deleted):
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #87338a)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #21dd64)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #057e40)
 - [open item hospitation] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #057a97)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #09f3b2)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #b5cd47)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #0f79d4)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #2673a0)
