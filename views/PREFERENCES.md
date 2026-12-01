@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2026-12-01 from 2034 events. Do not edit: record changes as events.
+Generated 2026-12-01 from 2035 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -220,3 +220,4 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [global] ralexandria.patient-images: Ralexandria (Giovanni 2026-11-30): a published patient image under an open licence (e.g. CC BY, with credit) may be used as a figure when the preferred originals do not show the structure; the only condition is that the file carries no patient data: no name, date, number or hospital text burned into the picture, none in the file's metadata (strip them, crop if needed). And: when a figure is not good enough (e.g. a low-contrast CT), find other, better pictures instead of keeping it. (user)
 - [global] grill.no-obvious-examples: yuji-grill (Giovanni 2026-11-30, on F29 'war diese Frage wirklich notwendig?'): when a concrete example or detail follows from answers already given, write it into the idea file as a stated assumption and mention it in the analysis; do not spend a question on it. (user)
 - [global] work.close-finished-instance: Giovanni 2026-11-30: when a subagent/instance finishes its task, it is closed and the next task goes to a NEW instance with a fresh written brief (to save context); never keep sending follow-up work to a finished instance via SendMessage. Generalises work.fresh-instance-per-step beyond Ralexandria. (user)
+- [project:mobile-slicer] auto.0ce5bc28a3: Run from ~/dev/mobile-slicer, never a worktree cwd. (harvester)
