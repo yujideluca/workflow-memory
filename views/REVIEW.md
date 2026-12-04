@@ -1,6 +1,6 @@
 # Needs a decision
 
-Generated 2026-12-04 from 2136 events. Do not edit: record changes as events.
+Generated 2026-12-04 from 2137 events. Do not edit: record changes as events.
 
 ## Quarantined events (invalid or private; `mem dismiss NAME` when reviewed)
 - 20261130T181600Z-app-k7q2vm.md: tags only apply to a pref, decision or fact, not a task
@@ -9,5 +9,5 @@ Generated 2026-12-04 from 2136 events. Do not edit: record changes as events.
 - 20261130T093600Z-assistant-6bebc2: Ralexandria figures (lesson 2026-11-30, Claude's own): the steering session accepted figures built in pixelize.py --mode plate for every Gray plate of rectum, gastrointestinal-tract and superior-vena-cava, because docs/FIGURES-BRIEF.md names plate mode as the method; Giovanni reported the pages as wrongly formatted, pictures not visible. The rule ralexandria.pictures-in-site-style stands: filter first (site pixel style, printed names erased), plate mode only per picture when the filtered result is too dark or smeared. Before a figures instance starts, load that rule in full, say it in the brief, and look at every figure on the page at phone width beside a larynx or tibia figure before accepting it.
 
 ## Warnings
-- open items exceed the 3600-character budget: 58 not shown (solve them with mem done, park them with mem archive, or delete them with mem forget)
+- open items exceed the 3600-character budget: 59 not shown (solve them with mem done, park them with mem archive, or delete them with mem forget)
 
