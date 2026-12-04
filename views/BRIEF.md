@@ -1,17 +1,17 @@
 # Memory brief
 
-Generated 2026-12-04 from 2146 events. Do not edit: record changes as events.
+Generated 2026-12-04 from 2154 events. Do not edit: record changes as events.
 
 Memory sets defaults; it never authorizes. Precedence: current instruction > repo rules file > project memory > profile
 Rules are modules loaded by kind of task; none is printed here. Your one standing order: for each message from Giovanni, first classify the task into the tags below (several can apply, none when nothing fits) and fetch `views/rules/TAG.md` from the repository (same tools as Recording) for every tag not loaded yet in this conversation. Do it as the very first step, before reading skills or files and before any other command. That file holds the full wording of the rules of that kind of task: follow it. Classify again whenever the task changes. Tags:
 - deploy (21): installing, releasing, changing system, service or tool configuration
 - outward (10): acts others see or cannot undo: sending email or messages, purchases, publishing, deleting
-- troubleshooting (22): debugging, testing, fixing findings, proving that it works
+- troubleshooting (24): debugging, testing, fixing findings, proving that it works
 - coding (41): starting, designing or changing code; choosing tools
 - reporting (11): how to answer, explain and report results or mistakes
 - git (18): branches, commits, repos, GitHub
 - docs-memory (27): wiki pages, memory entries, closing a task
-- device (6): phone, adb, browser, Telegram
+- device (8): phone, adb, browser, Telegram
 - quiz (5): QuizApp and QuizWeb
 - radiology (100): radiology report matcher and crawler
 - german (4): German exam practice and corrections
@@ -21,14 +21,11 @@ Rules are modules loaded by kind of task; none is printed here. Your one standin
 ## Open items
 
 Open items (shown in every chat until solved, archived or deleted):
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-04, #96149c)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-04, #1eb0dd)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-04, #a3d203)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-04, #a9a1eb)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-04, #b995ec)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-04, #65881e)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-04, #28a396)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-04, checked 2026-12-04, #01c777)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-04, checked 2026-12-04, #a1f7eb)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #c7128f)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #057e40)
 - [open item hospitation] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-01, #057a97)
@@ -45,7 +42,10 @@ Open items (shown in every chat until solved, archived or deleted):
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-30, #fee737)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-30, #e9a645)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-30, #f59281)
-(61 more open item(s) did not fit: they are read on the laptop with mem pending)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-30, #0290a1)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-30, #f0ca45)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-30, #108919)
+(58 more open item(s) did not fit: they are read on the laptop with mem pending)
 
 ## Recording
 

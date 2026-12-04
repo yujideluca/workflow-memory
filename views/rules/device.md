@@ -1,6 +1,6 @@
 # Rules tagged device
 
-Generated 2026-12-04 from 2146 events. Do not edit: record changes as events.
+Generated 2026-12-04 from 2154 events. Do not edit: record changes as events.
 
 phone, adb, browser, Telegram
 
@@ -13,5 +13,7 @@ phone, adb, browser, Telegram
 3 CHECK BEFORE CLAIMING: never say something is missing, impossible, working, done or verified without running the check in this session and reading the output (ls, which, adb devices, --help, a real attempt); else say 'not checked' and keep the task open.
 4 If a check is too costly, slow or unsafe, say what was skipped, why, the risk and your advice; never skip silently.
 5 REPORT: compare the result with each requirement; lead with result, evidence and remaining limitation in plain language; say what is done, not done, unchecked; end with 'Verified by:' (what was run, what could not be checked). (#1af374)
+- [work.phone-one-user] Claude's own lesson 2026-12-04 (Gamma): never let an agent install, uninstall or drive an app on Giovanni's phone while he is testing on it by hand, and never ask him to test while such an agent runs: tell him first which build is on the phone and wait until the phone work has ended. An agent's intermediate build replaced the tested one under his fingers and wiped his folder grants. (#633540)
 - [work.phone-stay-awake] Giovanni's phone must stay awake for other projects: never turn off or lower its stay-awake setting (svc power stayon, stay_on_while_plugged_in, screen timeout). Since 2026-10-29 stay_on_while_plugged_in is 3 (AC+USB) at Giovanni's request; the 60 s screen timeout is unchanged. If a test needs the screen on, only send a wake key; read a device setting before changing it and put back exactly what was there. (#dac20f)
+- [work.test-files-checked] Claude's own lesson 2026-12-04 (Gamma): a test file sent to Giovanni is checked first for what it really is (modality, orientation, slice order and spacing read from the headers), not picked by folder or file name. Twice that day a bad file looked like an app defect: an endorectal ultrasound sent as 'axial series', and a zip of 40 CT slices picked by file name that were scattered over the scan (file names are not slice order). (#26733f)
 - [work.test-ui-on-phone] Test any phone-facing web UI on Giovanni's real phone (Motorola, adb), not only in a narrowed desktop browser: serve the build with adb reverse and read frame times with Chrome DevTools over adb forward; the public wiki address needs Giovanni's own Google sign-in, so do not sign in for them. (#c6d902)

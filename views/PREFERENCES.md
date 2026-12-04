@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2026-12-04 from 2146 events. Do not edit: record changes as events.
+Generated 2026-12-04 from 2154 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -221,3 +221,5 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [global] grill.no-obvious-examples: yuji-grill (Giovanni 2026-11-30, on F29 'war diese Frage wirklich notwendig?'): when a concrete example or detail follows from answers already given, write it into the idea file as a stated assumption and mention it in the analysis; do not spend a question on it. (user)
 - [global] work.close-finished-instance: Giovanni 2026-11-30: when a subagent/instance finishes its task, it is closed and the next task goes to a NEW instance with a fresh written brief (to save context); never keep sending follow-up work to a finished instance via SendMessage. Generalises work.fresh-instance-per-step beyond Ralexandria. (user)
 - [project:mobile-slicer] auto.0ce5bc28a3: Run from ~/dev/mobile-slicer, never a worktree cwd. (harvester)
+- [global] work.test-files-checked: Claude's own lesson 2026-12-04 (Gamma): a test file sent to Giovanni is checked first for what it really is (modality, orientation, slice order and spacing read from the headers), not picked by folder or file name. Twice that day a bad file looked like an app defect: an endorectal ultrasound sent as 'axial series', and a zip of 40 CT slices picked by file name that were scattered over the scan (file names are not slice order). (agent)
+- [global] work.phone-one-user: Claude's own lesson 2026-12-04 (Gamma): never let an agent install, uninstall or drive an app on Giovanni's phone while he is testing on it by hand, and never ask him to test while such an agent runs: tell him first which build is on the phone and wait until the phone work has ended. An agent's intermediate build replaced the tested one under his fingers and wiped his folder grants. (agent)
