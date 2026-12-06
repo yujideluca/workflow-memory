@@ -1,10 +1,11 @@
 # Rules tagged outward
 
-Generated 2026-12-06 from 2198 events. Do not edit: record changes as events.
+Generated 2026-12-06 from 2201 events. Do not edit: record changes as events.
 
 acts others see or cannot undo: sending email or messages, purchases, publishing, deleting
 
 - [apostille.sixth-silent] Giovanni 2026-11-16: do not tell the 6th Tabelionato (Curitiba) anything about going with the 4th; just wait for the 4th's reply on the apostille (Pix, total, delivery). (#cbaef4)
+- [gamma.do-not-hand-back] Gamma (mobile-slicer), Giovanni 2026-12-05 ('Du kannst beide selbst machen, warum bieten sie mich an?'): do not hand back to Giovanni steps Claude can do: publishing a Gamma Beta version to the public test feed, driving the phone through the update over adb (Play Protect 'Scan app' included), and the Play Console work for the app (listing, Play App Signing, Data safety, closed-test upload). Hand over only what truly needs him (codes sent to his phone, his device password) and say exactly which step. Claude's reading: this covers this project's release steps, not outward acts in general. (#b834cd)
 - [hospitation.after-only] Giovanni 2026-11-10: Heidelberg has already accepted the Hospitation (5-30 April 2027); only documents remain to be sent. Do not seek other Hospitation or pathology places before the Hospitation ends, to avoid accepting and later declining an offer. (#c8ccf6)
 - [notify.telegram-process] Giovanni 2026-11-10: send process updates (Gmail replies that change the Hospitation/Approbation process, missed milestones) by Telegram via tg-send. This is the go-ahead for that kind of message; keep them short and without patient or third-party data. (#24ea86)
 - [policy.third-party-data] Never store clinical, secret or contact data about other people in memory. If a case needs it, Giovanni will ask for a specific procedure. (#2ed756)

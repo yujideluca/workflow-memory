@@ -1,11 +1,12 @@
 # Rules tagged device
 
-Generated 2026-12-06 from 2198 events. Do not edit: record changes as events.
+Generated 2026-12-06 from 2201 events. Do not edit: record changes as events.
 
 phone, adb, browser, Telegram
 
 - [browser.hang-refresh] Quando algum site travar durante uma tarefa no navegador, dê F5 (recarregue a página) e continue, em vez de esperar ou desistir. (#17621c)
 - [device.phone] Giovanni's phone is a Motorola edge 50 fusion, driven over adb for app tests. (#109c32)
+- [gamma.do-not-hand-back] Gamma (mobile-slicer), Giovanni 2026-12-05 ('Du kannst beide selbst machen, warum bieten sie mich an?'): do not hand back to Giovanni steps Claude can do: publishing a Gamma Beta version to the public test feed, driving the phone through the update over adb (Play Protect 'Scan app' included), and the Play Console work for the app (listing, Play App Signing, Data safety, closed-test upload). Hand over only what truly needs him (codes sent to his phone, his device password) and say exactly which step. Claude's reading: this covers this project's release steps, not outward acts in general. (#b834cd)
 - [telegram] To send Giovanni a message or file use the tg-send bot on the Acer (tg-send "text" or tg-send -f FILE [caption]), never the phone's Telegram app. Read ~/.local/bin/tg-send first: it has no --help (any argument is sent as a message). It is one-way, only to Giovanni; messages arrive in the 'Claude code bridge' chat (@Claude_1123bot), NOT Saved Messages, so always tell Giovanni to check that chat. Files up to 50 MB. The token is in ~/.config/telegram-bot, never in memory. Telegram bots are not end-to-end encrypted: send no patient data. Unprompted messages need Giovanni's go-ahead per kind. (#6f4975)
 - [work.dedication] DEDICATION: save Giovanni work, never give them work; half-done work is not acceptable (it caused the 2026-11-04 failure).
 1 DEFINE DONE first as Giovanni's observable outcome. Configuration, installation or passing component tests do not prove it; verify the real path and visible behaviour.
