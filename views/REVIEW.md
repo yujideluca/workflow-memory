@@ -1,6 +1,6 @@
 # Needs a decision
 
-Generated 2026-12-06 from 2232 events. Do not edit: record changes as events.
+Generated 2026-12-06 from 2233 events. Do not edit: record changes as events.
 
 ## Quarantined events (invalid or private; `mem dismiss NAME` when reviewed)
 - 20261130T181600Z-app-k7q2vm.md: tags only apply to a pref, decision or fact, not a task

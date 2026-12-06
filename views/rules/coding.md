@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-12-06 from 2232 events. Do not edit: record changes as events.
+Generated 2026-12-06 from 2233 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -24,6 +24,7 @@ starting, designing or changing code; choosing tools
 - [ralexandria.physics-animations] Ralexandria (Giovanni 2026-12-06, 'Alle physische Phänomene brauchen Animationen'): every physical phenomenon an entry explains gets an animated scene (Elm scene code, with requirement and test, following design.animation-principles and design.animation-craft); open diagrams in plate mode do not replace it. A physics or technology entry is not finished without its scenes; entries already published without one (positron-emission-tomography, ionising-radiation-1) get them as follow-up work. (#de400a)
 - [ralexandria.pictures-in-site-style] Ralexandria pictures (Giovanni 2026-11-30, replaces the filter-first rule of 2026-11-28): drawings and plates always stay in plate style: the printed plate with its own names, only the colours changed to the site's tones (pixelize --mode plate). No tones, line or schematic rebuild and no erasing of printed names: the other filters are too laborious and look worse. Radiological images stay grey mode. (#18eff8)
 - [ralexandria.plates-unfiltered] Ralexandria (Giovanni 2026-11-28): plates like Gray's stippled ossification plans (example humerus-ossification, Gray Fig. 210) are shown as they are, without the pixel filter: the filter makes such pictures too dark and smeared. Do not redraw them; show the original plate. (#91df19)
+- [ralexandria.scene-references] Ralexandria scenes (Giovanni 2026-12-06, 'nutzen sie schematische Bilder und Videos von YouTube als Basis für die Animationen'): before a scene is drawn or redrawn, collect the usual schematic pictures and YouTube teaching videos of the phenomenon and base the drawing and the order of events on how they show it (docs/SCENE-REFERENCE-BRIEF.md; notes in docs/scene-references/). Same day: labels inside the drawing may be enlarged in the shared scene stage ('ja, du kannst es adaptieren'). (#60f4ad)
 - [tests.scratch-folders] Tests never build temp folders by hand (temp_dir()/name-PID, createTempDirectory): /tmp is RAM on the laptop and systemd clears it only after 10 days, and each rerun has a new PID, so leftovers pile up. Use the repo's self-deleting helper (status-quo crates/scratch.rs, pipeline-check tests/common Scratch, JUnit TemporaryFolder in QuizApp); any other temp-folder line must say 'scratch-ok:' and why, which each gate checks. (#81e0d0)
 - [work.ask-language] Before any project that involves coding, ask Giovanni which programming language(s) to use (front end, back end, tools) before designing or writing code; never pick the language yourself. (#459138)
 - [work.ask-with-context] When asking Giovanni about a development decision that is new (not a topic already debated), give clear context first: what is being decided, why, options, and your recommendation. If it involves many steps never discussed, include a flowchart. A badly framed question cannot be answered well. (#d81d44)

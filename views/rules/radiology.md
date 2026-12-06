@@ -1,6 +1,6 @@
 # Rules tagged radiology
 
-Generated 2026-12-06 from 2232 events. Do not edit: record changes as events.
+Generated 2026-12-06 from 2233 events. Do not edit: record changes as events.
 
 radiology report matcher and crawler
 
@@ -96,6 +96,7 @@ radiology report matcher and crawler
 - [ralexandria.review-coverage] Ralexandria review (Giovanni 2026-11-26): two passes in a row with errors left means the test is not effective. Commit after two passes, but a pass must cover every item of the entry: tools/review.py numbers each sentence, figure marker and map node and fails a part whose report skips one (RV-6 to RV-9). When a later round finds errors the earlier passes missed, fix the test, not only the entry. (#167805)
 - [ralexandria.review-minors] Ralexandria review loop (Giovanni 2026-11-21): fix each minor finding once; a minor may stay open only when it is pure style, an already marked single-source statement, or the opposite of an earlier round's request; an entry is finished after two VERDICT: PASS in a row. This narrows work.no-open-ends for review minors (encoded in ralexandria CLAUDE.md decision 7). (#7c03e9)
 - [ralexandria.review-scope] Ralexandria review (Giovanni 2026-11-26): the second pass in a row is the pass; minors fixed after it are not reviewed again. Entries reviewed before the whole-entry tool (c5c5b27) are not rechecked; go on with the queue. (#ddb3f3)
+- [ralexandria.scene-references] Ralexandria scenes (Giovanni 2026-12-06, 'nutzen sie schematische Bilder und Videos von YouTube als Basis für die Animationen'): before a scene is drawn or redrawn, collect the usual schematic pictures and YouTube teaching videos of the phenomenon and base the drawing and the order of events on how they show it (docs/SCENE-REFERENCE-BRIEF.md; notes in docs/scene-references/). Same day: labels inside the drawing may be enlarged in the shared scene stage ('ja, du kannst es adaptieren'). (#60f4ad)
 - [ralexandria.scope] Ralexandria (~/dev/ralexandria, started 2026-11-19): English-only radiology encyclopedia plus reference bank; one entry per concept incl. the biophysics behind the image; own words with citations; only whole articles count as sources, never abstracts; any source allowed, politely; inputs from the radiology crawler data are read-only. (#3a89e6)
 - [ralexandria.second-source-directed] Ralexandria second-source step (Giovanni 2026-12-06, 'keep it but with a more objective use and directed goal'): the step stays, with two fixed goals: (1) every central single-citation sentence carries the (one source) mark; (2) a second work is read only for marked sentences that give a number, a ranking or absolute, an imaging statement or a pitfall, at most three further works, looking first for disagreement; plain descriptive detail keeps its mark unread. Encoded in docs/SECOND-SOURCE-BRIEF.md and CLAUDE.md decision 4. (#2af4e9)
 - [ralexandria.term-glosses] Giovanni 2026-11-26: Ralexandria entries explain every technical term at first use (e.g. T1/T2-weighted, enhances, lumen); where a Ralexandria entry on the term exists, the short explanation links to it. (#898e92)
