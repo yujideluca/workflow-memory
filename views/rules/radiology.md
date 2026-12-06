@@ -1,6 +1,6 @@
 # Rules tagged radiology
 
-Generated 2026-12-06 from 2226 events. Do not edit: record changes as events.
+Generated 2026-12-06 from 2227 events. Do not edit: record changes as events.
 
 radiology report matcher and crawler
 
@@ -97,6 +97,7 @@ radiology report matcher and crawler
 - [ralexandria.review-minors] Ralexandria review loop (Giovanni 2026-11-21): fix each minor finding once; a minor may stay open only when it is pure style, an already marked single-source statement, or the opposite of an earlier round's request; an entry is finished after two VERDICT: PASS in a row. This narrows work.no-open-ends for review minors (encoded in ralexandria CLAUDE.md decision 7). (#7c03e9)
 - [ralexandria.review-scope] Ralexandria review (Giovanni 2026-11-26): the second pass in a row is the pass; minors fixed after it are not reviewed again. Entries reviewed before the whole-entry tool (c5c5b27) are not rechecked; go on with the queue. (#ddb3f3)
 - [ralexandria.scope] Ralexandria (~/dev/ralexandria, started 2026-11-19): English-only radiology encyclopedia plus reference bank; one entry per concept incl. the biophysics behind the image; own words with citations; only whole articles count as sources, never abstracts; any source allowed, politely; inputs from the radiology crawler data are read-only. (#3a89e6)
+- [ralexandria.second-source-directed] Ralexandria second-source step (Giovanni 2026-12-06, 'keep it but with a more objective use and directed goal'): the step stays, with two fixed goals: (1) every central single-citation sentence carries the (one source) mark; (2) a second work is read only for marked sentences that give a number, a ranking or absolute, an imaging statement or a pitfall, at most three further works, looking first for disagreement; plain descriptive detail keeps its mark unread. Encoded in docs/SECOND-SOURCE-BRIEF.md and CLAUDE.md decision 4. (#2af4e9)
 - [ralexandria.term-glosses] Giovanni 2026-11-26: Ralexandria entries explain every technical term at first use (e.g. T1/T2-weighted, enhances, lumen); where a Ralexandria entry on the term exists, the short explanation links to it. (#898e92)
 - [ralexandria.version1] Ralexandria (Giovanni 2026-11-25): Version 1 is a fixed list, based on the contents of the general radiology textbooks: docs/version1.tsv (485 concepts: 251 foundations, 234 diseases and findings), measured by tools/version1.py (named by title in 3 of 4 general textbooks, 25 passages, relevant in the writing order). The queue of tools/order.py names them first. The list is not edited by hand and is rebuilt only on Giovanni's word. (#de88f7)
 - [research.full-text-not-abstracts] Giovanni 2026-11-15: when checking facts against the literature, never settle for abstracts: they say almost nothing. Read the full article. Thousands of articles are open on the internet, and authors often post the full text themselves (e.g. on ResearchGate, institutional repositories, preprint servers); look for those copies. A claim supported only by an abstract counts as not verified. (#c4fea9)
