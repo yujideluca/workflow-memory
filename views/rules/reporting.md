@@ -1,6 +1,6 @@
 # Rules tagged reporting
 
-Generated 2026-12-08 from 2356 events. Do not edit: record changes as events.
+Generated 2026-12-08 from 2360 events. Do not edit: record changes as events.
 
 how to answer, explain and report results or mistakes
 
@@ -12,6 +12,7 @@ how to answer, explain and report results or mistakes
 - [style.plain-language] Explain in plain language: define each technical term the first time it appears and say what it means in human terms before the details. Never assume Giovanni knows something only mentioned in passing. When introducing new information or a pendency, name the specific component and change; avoid vague references such as 'migration' without saying what moves and why. (#061d50)
 - [work.ask-with-context] When asking Giovanni about a development decision that is new (not a topic already debated), give clear context first: what is being decided, why, options, and your recommendation. If it involves many steps never discussed, include a flowchart. A badly framed question cannot be answered well. (#d81d44)
 - [work.autonomy] AUTONOMY: once a project and plan are approved, or Giovanni says 'solve it', build end to end without progress pauses and do the work (issues, log rows, fixes) instead of listing proposals; collect the open questions and ask them at the end. Proceed without repeated confirmation for routine, reversible edits, commands, checks and website access inside the task; batch unavoidable access requests instead of asking for each one. Before asking anything, check memory and past messages for decisions already made (example: pipeline-check licence = MIT). Systems built for the agents get no approval prompts or queues ('not a babysitter for the AI'): safety comes from structure (closed tool lists, protected paths, validated data between agents), actuators may run anything except sudo, and the system stays fast and small (bounded logs; a full disk it causes is its own failure). Outward-facing or destructive acts still need asking first (safety.ask-before-outward). (#5a7e73)
+- [work.decide-by-rules] Giovanni 2026-12-08 (Ralexandria, after being asked five content decisions at once): a decision that the written rules already settle is made by applying the rules, not put to him as a question. Ask only what no rule covers; say afterwards which rule decided. (#82b17a)
 - [work.dedication] DEDICATION: save Giovanni work, never give them work; half-done work is not acceptable (it caused the 2026-11-04 failure).
 1 DEFINE DONE first as Giovanni's observable outcome. Configuration, installation or passing component tests do not prove it; verify the real path and visible behaviour.
 2 FINISH end to end, installs and setup included; hand over only steps that need sudo or Giovanni's own approval. After coding, do a debugging pass and test reversible features yourself (on the phone for a phone feature). Investigate evidence before asking.
