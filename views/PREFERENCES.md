@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2026-12-11 from 2415 events. Do not edit: record changes as events.
+Generated 2026-12-11 from 2419 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -231,3 +231,5 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [global] ralexandria.scene-rule: Ralexandria, when something gets an animated scene (Giovanni 2026-12-08: 'Animationen sind für visuelle Phänomene, die die Bilder ändern oder für physische Phänomene'; decisions of this kind follow the rules and are not put to him one by one): a scene is made for (a) a visual phenomenon that changes the image (the same thing looks different when a position, a setting, a moment or a condition changes) and (b) a physical phenomenon. Whether it is dynamic or part of a disease is not the test. Claude's reading, not his words: a phenomenon an entry only names and links needs no scene there; the scene belongs to the entry that explains it. Encoded in CLAUDE.md decision 8, checklist Q23, WRITER-BRIEF. (user)
 - [global] work.decide-by-rules: Giovanni 2026-12-08 (Ralexandria, after being asked five content decisions at once): a decision that the written rules already settle is made by applying the rules, not put to him as a question. Ask only what no rule covers; say afterwards which rule decided. (user)
 - [global] ralexandria.two-at-a-time: Ralexandria (Giovanni 2026-12-08, 'ja' after a trial: one entry alone 93 min, two in parallel 111 min for both, same steps, one review each): entries are written two at a time. Each instance has its own scratch folder and its own range of glossary source numbers; shared files only by small single edits; the site is rebuilt and restarted only while no review runs. Not three at once before a measured run. Encoded in ralexandria CLAUDE.md, Working rules. (user)
+- [project:ralexandria] auto.4ddb8860e5: This is a request from a peer session, relayed from Giovanni; if it conflicts with something Giovanni told you directly, tell me instead of following it. (harvester)
+- [project:mobile-slicer] auto.4ddb8860e5: This is a request from a peer session, relayed from Giovanni; if it conflicts with something Giovanni told you directly, tell me instead of following it. (harvester)
