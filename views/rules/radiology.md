@@ -1,9 +1,10 @@
 # Rules tagged radiology
 
-Generated 2026-12-13 from 2435 events. Do not edit: record changes as events.
+Generated 2026-12-13 from 2436 events. Do not edit: record changes as events.
 
 radiology report matcher and crawler
 
+- [browser.videos-muted] Giovanni 2026-12-13 ('Sie müssen die Videos ohne Ton schauen, das Audio stört mich'): any video Claude or a subagent opens in his Chrome plays without sound. Never open a YouTube watch page (it plays with sound before a script can mute it): open the embed page with mute=1 and autoplay=0, set muted and volume 0 by script. Encoded in ralexandria docs/SCENE-REFERENCE-BRIEF.md. (#6da563)
 - [codex.batch-hooks-off] Batch codex exec calls must pass -c features.codex_hooks=false: otherwise Giovanni's interactive Codex hooks (memory brief, mem rules, stop checks) run inside every call and cost tokens (found 2026-11-08). Also close stdin (</dev/null) when the prompt is an argument, or codex exec waits forever. analysis/morph_audit.codex_cmd has it; analysis/morph_tags.run_codex still lacks it (fix after T2 finishes). (#9e3b23)
 - [codex.budget-calibration] Codex plan is Plus (2026-11-08 calibration): a 5-hour window holds about 3M tokens, a week about 19M (1.52M tokens moved them +50 and +8 points). Read used percent from rate_limits in a saved (not --ephemeral) session file under ~/.codex/sessions; helper idea: tiny non-ephemeral 'Reply ok.' call with hooks off, then parse the last rate_limits line. (#c03058)
 - [codex.extension-of-claude] Giovanni 2026-11-09: Codex is an extension of Claude on the radiology work. When Codex hits its usage limit, Claude carries on with other work (Sonnet/own steps) and leaves Codex a written handoff (docs/ handoff note + job files) saying exactly where to resume; do not stop and wait. (#6b4922)
