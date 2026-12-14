@@ -22,13 +22,18 @@ DIRTY_MIN_AGE = 20 * 60        # files touched in the last 20 minutes are probab
 MAIN = ('main', 'master')
 
 
-def git(repo, *args):
-    """Output of a read-only git call; '' when git fails or does not answer in time (never raises)."""
+def git(repo, *args, keep_indent=False):
+    """Output of a read-only git call; '' when git fails or does not answer in time (never raises).
+
+    `keep_indent` keeps the leading space of the first line: ` M file` in `git status --short` has one, and the
+    file name is cut at a fixed column."""
     try:
         p = subprocess.run(['git', '-C', str(repo), *args], capture_output=True, text=True, timeout=30)
     except (OSError, subprocess.SubprocessError):
         return ''
-    return p.stdout.strip() if p.returncode == 0 else ''
+    if p.returncode != 0:
+        return ''
+    return p.stdout.rstrip() if keep_indent else p.stdout.strip()
 
 
 def repos(root=None):
@@ -61,7 +66,7 @@ def check(repo, now=None):
     declared = git(repo, 'config', '--get-all', 'repo-sync.branch').split()
     if not remotes and not git(repo, 'config', '--get', 'repo-sync.local'):
         out.append('no remote: the work exists on this disk only')
-    st = [ln for ln in git(repo, 'status', '--short').splitlines() if ln]
+    st = [ln for ln in git(repo, 'status', '--short', keep_indent=True).splitlines() if ln]
     if st:
         age = (now - newest_mtime(repo, st)) / 60
         out.append(f'{len(st)} uncommitted file(s), newest touched {age:.0f} min ago' + (' (a live session?)' if age * 60 < DIRTY_MIN_AGE else ''))

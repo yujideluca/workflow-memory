@@ -1,6 +1,8 @@
+import os
 import subprocess
 import sys
 import tempfile
+import time
 import unittest
 from pathlib import Path
 
@@ -29,6 +31,18 @@ class RepoSync(unittest.TestCase):
 
     def tearDown(self):
         self.tmp.cleanup()
+
+    def test_the_age_of_an_unstaged_change_is_that_of_its_own_file(self):
+        # Bug of the 2026-12-14 review: `git status --short` was stripped, which ate the leading space of the first
+        # line (" M f" became "M f"), so the file name was cut wrong and the age was that of the repository folder.
+        sh(self.repo, 'git', 'remote', 'add', 'origin', str(self.remote))
+        sh(self.repo, 'git', 'push', '-q', '-u', 'origin', 'main')
+        (self.repo / 'f').write_text('2')
+        three_hours_ago = time.time() - 3 * 3600
+        os.utime(self.repo / 'f', (three_hours_ago, three_hours_ago))     # the folder itself stays new
+        text = ' '.join(rs.check(self.repo))
+        self.assertIn('1 uncommitted file(s), newest touched 18', text)    # 180 or 181 min, not 0
+        self.assertNotIn('live session', text)
 
     def test_no_remote_is_reported(self):
         self.assertTrue(any('no remote' in p for p in rs.check(self.repo)))
