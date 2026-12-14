@@ -1,6 +1,6 @@
 # Rules tagged codex
 
-Generated 2026-12-14 from 2511 events. Do not edit: record changes as events.
+Generated 2026-12-14 from 2514 events. Do not edit: record changes as events.
 
 work done by Codex
 
