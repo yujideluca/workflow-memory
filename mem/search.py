@@ -1,6 +1,7 @@
 """Derived full-text index. Rebuilt from the log, never committed."""
 import re
 import sqlite3
+import weakref
 
 from .core import fold, in_scope
 
@@ -8,6 +9,7 @@ from .core import fold, in_scope
 class Index:
     def __init__(self, events, project=None, instance=None):
         self.db = sqlite3.connect(":memory:")
+        weakref.finalize(self, self.db.close)       # closed when the index is dropped: no ResourceWarning
         self.db.execute(
             "CREATE VIRTUAL TABLE p USING fts5(id UNINDEXED, key, body, "
             "tokenize='unicode61 remove_diacritics 2')"

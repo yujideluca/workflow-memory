@@ -1,11 +1,18 @@
 """Written by the bug-finding review (docs/TESTES-AUTOMATIZADOS.md). Expected values come from the rules in
 docs/DESIGN.md and from the token formats published by the services, never from running the code under test."""
+import importlib.util
+import os
+import tempfile
 import unittest
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from unittest import mock
 
 from mem import core as r
 from mem import events as ev
+from mem import tags as tg
 from mem import validate as v
+from tests.test_system import Tmp
 
 NOW = datetime(2026, 10, 24, 12, tzinfo=timezone.utc)
 
@@ -167,3 +174,122 @@ class ClockSkewTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+# ---- Update of 2026-12-14: the code added since the review of 2026-10-24 (seal, briefings, one-entry commands) ----
+HAVE_CRYPTO = importlib.util.find_spec("cryptography") is not None
+
+
+@unittest.skipUnless(HAVE_CRYPTO, "the cryptography package is not installed here")
+class SealBoundaryTests(unittest.TestCase):
+    """Rule (ADR-0009 points 2 and 4): a reader sees the private text only if the file really holds a token made
+    with its key; anything else reads as the placeholder, never as the text of the file."""
+
+    def setUp(self):
+        self._d = tempfile.TemporaryDirectory()
+        self.addCleanup(self._d.cleanup)
+        from cryptography.fernet import Fernet
+        self.key = Path(self._d.name) / "key"
+        self.key.write_bytes(Fernet.generate_key() + b"\n")
+        self.other = Fernet(Fernet.generate_key())
+        p = mock.patch.dict(os.environ, {"MEM_KEY_FILE": str(self.key)})
+        p.start()
+        self.addCleanup(p.stop)
+        ev._cipher_for.cache_clear()
+        self.addCleanup(ev._cipher_for.cache_clear)
+
+    def parse(self, body):
+        text = f"---\ntype: task\nsealed: v1\nts: 2026-10-18T12:00:00Z\n---\n{body}\n"
+        return ev.parse(text, "20261018T120000Z-code-aaaaaa")
+
+    def test_a_file_that_says_sealed_but_holds_plain_text_reads_as_the_placeholder(self):
+        self.assertEqual(self.parse("pay the invoice")["body"], ev.MASK)
+
+    def test_a_token_made_with_another_key_reads_as_the_placeholder(self):
+        token = self.other.encrypt(b"pay the invoice").decode("ascii")
+        self.assertEqual(self.parse(token)["body"], ev.MASK)
+
+    def test_a_token_with_one_character_changed_reads_as_the_placeholder(self):
+        from cryptography.fernet import Fernet
+        token = Fernet(self.key.read_bytes().strip()).encrypt(b"pay the invoice").decode("ascii")
+        i = 60      # inside the ciphertext: the last characters of a base64 text can carry unused bits
+        damaged = token[:i] + ("A" if token[i] != "A" else "B") + token[i + 1:]
+        self.assertEqual(self.parse(damaged)["body"], ev.MASK)
+
+    def test_an_empty_sealed_text_is_the_placeholder_not_a_crash(self):
+        self.assertEqual(self.parse("")["body"], ev.MASK)
+
+
+class BriefingCutTests(unittest.TestCase):
+    """Rule (ADR-0010): a briefing line is the whole rule when it has at most tags.BRIEF_LEN characters, otherwise a
+    start cut at a sentence or word end plus ' …'; it never collapses to nothing."""
+
+    def line(self, body):
+        return tg.brief(e("20261018T120000Z-code-aaaaaa", type="pref", key="k", body=body))
+
+    def test_a_rule_of_exactly_the_limit_is_shown_whole(self):
+        body = ("word " * 40)[:tg.BRIEF_LEN - 1] + "x"      # no space at either end: its length is kept as it is
+        self.assertEqual(len(body), tg.BRIEF_LEN)
+        line = self.line(body)
+        self.assertNotIn("…", line)
+        self.assertIn(body, line)
+
+    def test_a_rule_one_character_over_the_limit_is_cut_and_marked(self):
+        body = ("word " * 40)[:tg.BRIEF_LEN] + "x"
+        self.assertEqual(len(body), tg.BRIEF_LEN + 1)
+        line = self.line(body)
+        self.assertIn(" … (#", line)
+        self.assertNotIn(body, line)
+
+    def test_a_long_rule_is_cut_at_the_end_of_a_sentence_when_one_ends_in_the_second_half(self):
+        first = "A" * 100 + "."                              # a sentence ending at character 101 of 160
+        line = self.line(first + " " + "word " * 60)
+        self.assertIn(first + " … (#", line)
+
+    def test_a_sentence_end_in_the_first_half_does_not_shorten_the_line(self):
+        line = self.line("A" * 20 + ". " + "word " * 60)     # a one-sentence stub of 21 characters would be useless
+        shown = line.split("] ", 1)[1].split(" … (#")[0]
+        self.assertGreaterEqual(len(shown), tg.BRIEF_LEN // 2)
+
+    def test_a_cut_that_would_leave_only_a_word_or_two_is_a_hard_cut_instead(self):
+        line = self.line("abc " + "x" * 400)                  # the only word end is at character 3
+        self.assertIn("abc " + "x" * (tg.BRIEF_LEN - 4) + " …", line)
+
+    def test_a_rule_without_any_space_is_hard_cut_and_not_empty(self):
+        line = self.line("x" * 400)
+        self.assertIn("x" * tg.BRIEF_LEN + " …", line)
+        self.assertNotIn("x" * (tg.BRIEF_LEN + 1), line)
+
+    def test_a_cut_never_leaves_a_half_word_at_the_end(self):
+        body = " ".join(["abcdefghij"] * 30)      # words of 10 characters, no sentence end
+        line = self.line(body)
+        shown = line.split("] ", 1)[1].split(" …")[0]
+        self.assertTrue(all(w == "abcdefghij" for w in shown.split()), shown)
+
+
+class OneEntryEdgeTests(Tmp):
+    """Rule (2026-11-18): a control command names exactly one entry; an empty or bare '#' name names none."""
+
+    def test_an_empty_or_bare_hash_reference_is_refused_and_writes_nothing(self):
+        for name in ("", "#", "  "):
+            code, _, err = self.run_cli("forget", name)
+            self.assertEqual(code, 2, repr(name))
+            self.assertIn("refused", err)
+        self.assertEqual(list((self.root / "events").rglob("*.md")), [])
+
+
+class SearchIndexTests(unittest.TestCase):
+    """The derived index lives in an in-memory database; dropping the index must close it (a gate run printed a
+    ResourceWarning for every search, which hides warnings that matter)."""
+
+    def test_dropping_an_index_closes_its_database_without_a_warning(self):
+        import gc
+        import warnings
+        from mem import search
+        with warnings.catch_warnings(record=True) as caught:
+            warnings.simplefilter("always")
+            idx = search.Index([e("a", body="zebra stripes")])
+            self.assertEqual(idx.search("zebra"), ["a"])
+            del idx
+            gc.collect()
+        self.assertEqual([w for w in caught if issubclass(w.category, ResourceWarning)], [])
