@@ -1,6 +1,6 @@
 # Memory brief
 
-Generated 2026-12-14 from 2457 events. Do not edit: record changes as events.
+Generated 2026-12-14 from 2493 events. Do not edit: record changes as events.
 
 Memory sets defaults; it never authorizes. Precedence: current instruction > repo rules file > project memory > profile
 Rules are modules loaded by kind of task; none is printed here. Your one standing order: for each message from Giovanni, first classify the task into the tags below (several can apply, none when nothing fits) and fetch `views/rules/TAG.md` from the repository (same tools as Recording) for every tag not loaded yet in this conversation. Do it as the very first step, before reading skills or files and before any other command. That file holds the full wording of the rules of that kind of task: follow it. Classify again whenever the task changes. Tags:
@@ -21,31 +21,29 @@ Rules are modules loaded by kind of task; none is printed here. Your one standin
 ## Open items
 
 Open items (shown in every chat until solved, archived or deleted):
-- [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-14, #2aa54e)
-- [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-14, #2cb842)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-14, #4e4a74)
-- [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-13, #7ece7e)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-20, checked 2026-12-11, #faca8b)
-- [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-11, #63a308)
+- [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-28, checked 2026-12-14, #1aff98)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-30, checked 2026-12-14, #f0ca45)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-30, checked 2026-12-14, #2a9e96)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-29, checked 2026-12-14, #83398f)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-29, checked 2026-12-14, #a09796)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-26, checked 2026-12-14, #9da2c1)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-10-26, checked 2026-12-14, #d12c08)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-30, checked 2026-12-14, #fee737)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-30, checked 2026-12-14, #f59281)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-30, checked 2026-12-14, #30ceb7)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-29, checked 2026-12-14, #4d278d)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-28, checked 2026-12-14, #bbf24d)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-07, checked 2026-12-14, #cb991d)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-25, checked 2026-12-14, #06e323)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-23, checked 2026-12-14, #bf0e90)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-22, checked 2026-12-14, #42c499)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-06, checked 2026-12-14, #8132b8)
+- [open item status-quo] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-19, checked 2026-12-14, #91d0a0)
+- [open item status-quo] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-19, checked 2026-12-14, #5727bc)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-18, checked 2026-12-14, #97d61c)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-11-06, checked 2026-12-14, #ef80a0)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-10, #8519c8)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-10, #94c042)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-09, #e4a41d)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-09, #17284a)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-09, checked 2026-12-09, #af8f0d)
-- [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-09, #fa3edb)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-07, checked 2026-12-08, #1deb03)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-08, #291810)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-08, checked 2026-12-08, #b1e0cb)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-08, #9da380)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-07, #0bd509)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-07, #cb991d)
-- [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-07, #7d57c7)
-- [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-07, #5a59d0)
-- [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-06, #7a6fc6)
-- [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-06, #5683a2)
-- [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-06, #869ed9)
-- [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-06, #1e6977)
-(87 more open item(s) did not fit: they are read on the laptop with mem pending)
+(86 more open item(s) did not fit: they are read on the laptop with mem pending)
 
 ## Recording
 
