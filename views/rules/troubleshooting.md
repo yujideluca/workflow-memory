@@ -1,6 +1,6 @@
 # Rules tagged troubleshooting
 
-Generated 2026-12-15 from 2584 events. Do not edit: record changes as events.
+Generated 2026-12-15 from 2585 events. Do not edit: record changes as events.
 
 debugging, testing, fixing findings, proving that it works
 
