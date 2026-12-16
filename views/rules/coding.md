@@ -1,9 +1,10 @@
 # Rules tagged coding
 
-Generated 2026-12-16 from 2596 events. Do not edit: record changes as events.
+Generated 2026-12-16 from 2599 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
+- [browser.close-tabs] Giovanni 2026-12-16 ('schließen die Chrome-Tabs, wenn sie fertig sind'): every Chrome tab Claude or a subagent opens for a task (for example the video references of Ralexandria scenes) is closed by that instance when it has finished; the steering session checks the tab group afterwards and closes what was left. (#57988d)
 - [codex.batch-hooks-off] Batch codex exec calls must pass -c features.codex_hooks=false: otherwise Giovanni's interactive Codex hooks (memory brief, mem rules, stop checks) run inside every call and cost tokens (found 2026-11-08). Also close stdin (</dev/null) when the prompt is an argument, or codex exec waits forever. analysis/morph_audit.codex_cmd has it; analysis/morph_tags.run_codex still lacks it (fix after T2 finishes). (#9e3b23)
 - [codex.retired] Giovanni 2026-11-22: Codex is never used again (no ChatGPT subscription any more). Wherever a step would have gone to Codex (second-model checks, batch writing, tagging), use another Claude instance instead: headless claude -p or a subagent, on the cheapest model that can do the step, and a different model from the writer when the step is a second-model check. (#3a5f1e)
 - [data-source-fallback] When a website fails to be fetched, find another way to get the same data (mirror, other API of the same records, retries with backoff, cached copy); never skip or drop a data source because it fails (Giovanni 2026-11-18). (#1b9dd6)

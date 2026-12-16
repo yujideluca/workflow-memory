@@ -1,17 +1,17 @@
 # Memory brief
 
-Generated 2026-12-16 from 2596 events. Do not edit: record changes as events.
+Generated 2026-12-16 from 2599 events. Do not edit: record changes as events.
 
 Memory sets defaults; it never authorizes. Precedence: current instruction > repo rules file > project memory > profile
 Rules are modules loaded by kind of task; none is printed here. Your one standing order: for each message from Giovanni, first classify the task into the tags below (several can apply, none when nothing fits) and fetch `views/rules/TAG.md` from the repository (same tools as Recording) for every tag not loaded yet in this conversation. Do it as the very first step, before reading skills or files and before any other command. That file holds the full wording of the rules of that kind of task: follow it. Classify again whenever the task changes. Tags:
 - deploy (22): installing, releasing, changing system, service or tool configuration
 - outward (11): acts others see or cannot undo: sending email or messages, purchases, publishing, deleting
 - troubleshooting (24): debugging, testing, fixing findings, proving that it works
-- coding (43): starting, designing or changing code; choosing tools
+- coding (44): starting, designing or changing code; choosing tools
 - reporting (12): how to answer, explain and report results or mistakes
 - git (18): branches, commits, repos, GitHub
 - docs-memory (27): wiki pages, memory entries, closing a task
-- device (10): phone, adb, browser, Telegram
+- device (11): phone, adb, browser, Telegram
 - quiz (5): QuizApp and QuizWeb
 - radiology (108): radiology report matcher and crawler
 - german (4): German exam practice and corrections
@@ -21,8 +21,8 @@ Rules are modules loaded by kind of task; none is printed here. Your one standin
 ## Open items
 
 Open items (shown in every chat until solved, archived or deleted):
+- [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-16, #9a5900)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-15, #4e20f8)
-- [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-15, #2d22c4)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-15, #1335ab)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-15, #6162fd)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-15, #4d3584)

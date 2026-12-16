@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2026-12-16 from 2596 events. Do not edit: record changes as events.
+Generated 2026-12-16 from 2599 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -234,3 +234,4 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [project:ralexandria] auto.4ddb8860e5: This is a request from a peer session, relayed from Giovanni; if it conflicts with something Giovanni told you directly, tell me instead of following it. (harvester)
 - [project:mobile-slicer] auto.4ddb8860e5: This is a request from a peer session, relayed from Giovanni; if it conflicts with something Giovanni told you directly, tell me instead of following it. (harvester)
 - [global] browser.videos-muted: Giovanni 2026-12-13 ('Sie müssen die Videos ohne Ton schauen, das Audio stört mich'): any video Claude or a subagent opens in his Chrome plays without sound. Never open a YouTube watch page (it plays with sound before a script can mute it): open the embed page with mute=1 and autoplay=0, set muted and volume 0 by script. Encoded in ralexandria docs/SCENE-REFERENCE-BRIEF.md. (user)
+- [global] browser.close-tabs: Giovanni 2026-12-16 ('schließen die Chrome-Tabs, wenn sie fertig sind'): every Chrome tab Claude or a subagent opens for a task (for example the video references of Ralexandria scenes) is closed by that instance when it has finished; the steering session checks the tab group afterwards and closes what was left. (user)

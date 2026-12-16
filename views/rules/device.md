@@ -1,9 +1,10 @@
 # Rules tagged device
 
-Generated 2026-12-16 from 2596 events. Do not edit: record changes as events.
+Generated 2026-12-16 from 2599 events. Do not edit: record changes as events.
 
 phone, adb, browser, Telegram
 
+- [browser.close-tabs] Giovanni 2026-12-16 ('schließen die Chrome-Tabs, wenn sie fertig sind'): every Chrome tab Claude or a subagent opens for a task (for example the video references of Ralexandria scenes) is closed by that instance when it has finished; the steering session checks the tab group afterwards and closes what was left. (#57988d)
 - [browser.hang-refresh] Quando algum site travar durante uma tarefa no navegador, dê F5 (recarregue a página) e continue, em vez de esperar ou desistir. (#17621c)
 - [browser.videos-muted] Giovanni 2026-12-13 ('Sie müssen die Videos ohne Ton schauen, das Audio stört mich'): any video Claude or a subagent opens in his Chrome plays without sound. Never open a YouTube watch page (it plays with sound before a script can mute it): open the embed page with mute=1 and autoplay=0, set muted and volume 0 by script. Encoded in ralexandria docs/SCENE-REFERENCE-BRIEF.md. (#6da563)
 - [device.phone] Giovanni's phone is a Motorola edge 50 fusion, driven over adb for app tests. (#109c32)
