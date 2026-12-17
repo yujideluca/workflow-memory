@@ -1,6 +1,6 @@
 # Rules tagged reporting
 
-Generated 2026-12-17 from 2612 events. Do not edit: record changes as events.
+Generated 2026-12-17 from 2613 events. Do not edit: record changes as events.
 
 how to answer, explain and report results or mistakes
 
