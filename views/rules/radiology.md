@@ -1,6 +1,6 @@
 # Rules tagged radiology
 
-Generated 2026-12-17 from 2608 events. Do not edit: record changes as events.
+Generated 2026-12-17 from 2609 events. Do not edit: record changes as events.
 
 radiology report matcher and crawler
 
