@@ -1,7 +1,7 @@
 # Needs a decision
 
-Generated 2026-12-17 from 2624 events. Do not edit: record changes as events.
+Generated 2026-12-17 from 2627 events. Do not edit: record changes as events.
 
 ## Warnings
-- open items exceed the 3600-character budget: 53 not shown (solve them with mem done, park them with mem archive, or delete them with mem forget)
+- open items exceed the 3600-character budget: 54 not shown (solve them with mem done, park them with mem archive, or delete them with mem forget)
 
