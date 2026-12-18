@@ -1,6 +1,6 @@
 # Memory brief
 
-Generated 2026-12-18 from 2662 events. Do not edit: record changes as events.
+Generated 2026-12-18 from 2665 events. Do not edit: record changes as events.
 
 Memory sets defaults; it never authorizes. Precedence: current instruction > repo rules file > project memory > profile
 Rules are modules loaded by kind of task; none is printed here. Your one standing order: for each message from Giovanni, first classify the task into the tags below (several can apply, none when nothing fits) and fetch `views/rules/TAG.md` from the repository (same tools as Recording) for every tag not loaded yet in this conversation. Do it as the very first step, before reading skills or files and before any other command. That file holds the full wording of the rules of that kind of task: follow it. Classify again whenever the task changes. Tags:
@@ -21,8 +21,8 @@ Rules are modules loaded by kind of task; none is printed here. Your one standin
 ## Open items
 
 Open items (shown in every chat until solved, archived or deleted):
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-18, #aa9b56)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-18, #8c9b59)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-18, #6c661e)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-18, #4b80ac)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-18, #824f9e)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-17, #ed1a5d)
