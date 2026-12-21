@@ -1,6 +1,6 @@
 # Rules tagged radiology
 
-Generated 2026-12-21 from 2691 events. Do not edit: record changes as events.
+Generated 2026-12-21 from 2692 events. Do not edit: record changes as events.
 
 radiology report matcher and crawler
 
@@ -106,7 +106,6 @@ radiology report matcher and crawler
 - [ralexandria.scope] Ralexandria (~/dev/ralexandria, started 2026-11-19): English-only radiology encyclopedia plus reference bank; one entry per concept incl. the biophysics behind the image; own words with citations; only whole articles count as sources, never abstracts; any source allowed, politely; inputs from the radiology crawler data are read-only. (#3a89e6)
 - [ralexandria.second-source-directed] Ralexandria second-source step (Giovanni 2026-12-06, 'keep it but with a more objective use and directed goal'): the step stays, with two fixed goals: (1) every central single-citation sentence carries the (one source) mark; (2) a second work is read only for marked sentences that give a number, a ranking or absolute, an imaging statement or a pitfall, at most three further works, looking first for disagreement; plain descriptive detail keeps its mark unread. Encoded in docs/SECOND-SOURCE-BRIEF.md and CLAUDE.md decision 4. (#2af4e9)
 - [ralexandria.term-glosses] Giovanni 2026-11-26: Ralexandria entries explain every technical term at first use (e.g. T1/T2-weighted, enhances, lumen); where a Ralexandria entry on the term exists, the short explanation links to it. (#898e92)
-- [ralexandria.two-at-a-time] Ralexandria (Giovanni 2026-12-08, 'ja' after a trial: one entry alone 93 min, two in parallel 111 min for both, same steps, one review each): entries are written two at a time. Each instance has its own scratch folder and its own range of glossary source numbers; shared files only by small single edits; the site is rebuilt and restarted only while no review runs. Not three at once before a measured run. Encoded in ralexandria CLAUDE.md, Working rules. (#bd4eb0)
 - [ralexandria.version1] Ralexandria (Giovanni 2026-11-25): Version 1 is a fixed list, based on the contents of the general radiology textbooks: docs/version1.tsv (485 concepts: 251 foundations, 234 diseases and findings), measured by tools/version1.py (named by title in 3 of 4 general textbooks, 25 passages, relevant in the writing order). The queue of tools/order.py names them first. The list is not edited by hand and is rebuilt only on Giovanni's word. (#de88f7)
 - [research.full-text-not-abstracts] Giovanni 2026-11-15: when checking facts against the literature, never settle for abstracts: they say almost nothing. Read the full article. Thousands of articles are open on the internet, and authors often post the full text themselves (e.g. on ResearchGate, institutional repositories, preprint servers); look for those copies. A claim supported only by an abstract counts as not verified. (#c4fea9)
 - [research.search-when-missing] When the sources read so far do not give a fact an entry needs, search for more sources (local corpus first, then the internet) until it is found; never leave it open for lack of a source without having searched. (#0c4bd4)
