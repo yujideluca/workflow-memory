@@ -1,6 +1,6 @@
 # Rules tagged radiology
 
-Generated 2026-12-22 from 2700 events. Do not edit: record changes as events.
+Generated 2026-12-22 from 2709 events. Do not edit: record changes as events.
 
 radiology report matcher and crawler
 
@@ -111,6 +111,6 @@ radiology report matcher and crawler
 - [research.search-when-missing] When the sources read so far do not give a fact an entry needs, search for more sources (local corpus first, then the internet) until it is found; never leave it open for lack of a source without having searched. (#0c4bd4)
 - [work.codex-back] Codex is live again (Giovanni 2026-11-06): run radiology steps C2-C5 with many parallel codex exec sessions, model gpt-6.1-sol wherever a Sonnet-class worker would be used; each session fresh --ephemeral under 250k tokens; heavy local jobs one at a time under flock /tmp/radiology-heavy.lock. (#4820c7)
 - [work.decide-by-rules] Giovanni 2026-12-08 (Ralexandria, after being asked five content decisions at once): a decision that the written rules already settle is made by applying the rules, not put to him as a question. Ask only what no rule covers; say afterwards which rule decided. (#82b17a)
-- [work.fresh-instance-per-step] Long multi-step work (Ralexandria entries): the main session only steers. Each step of the process runs in a new instance (subagent with a written brief: goal, files, what done means); when the step is finished, report it to Giovanni, let that instance end and start a new one for the next step. State lives in files and open items, never in the main session's context. Why: Giovanni 2026-11-28, after the main session's context grew so large that it compacted 26 times in 57 minutes. (#dbcc58)
+- [work.fresh-instance-per-step] Long multi-step work whose steps run one after the other (a Ralexandria entry: research, writing, check, repair): the main session only steers. Each step runs in a new instance (subagent with a written brief: goal, files, what done means); when the step is finished, that instance ends and a new one starts for the next step. State lives in files and open items, never in the main session's context. Work with at least 3 steps at the same time follows work.parallel-instances. Giovanni gets one report at the end when work.autonomy applies, not one after every step. Why: Giovanni 2026-11-28, after the main session's context grew so large that it compacted 26 times in 57 minutes; narrowed 2026-12-21 on Giovanni's yes (compatibility check, point M2). (#226db7)
 - [work.no-open-ends] Never leave open ends: fix every review finding, minor ones included, before moving on (Giovanni 2026-11-20, Ralexandria). (#d6fd0c)
 - [work.wiki-hold] Giovanni 2026-11-18: a project inside an open milestone is held with wiki hold PROJECT (hook silent, pages stay pending, expiry 12 h default, max 72). In radiology-crawler plan.py does it: set M# doing holds, task done renews, set M# done releases only when no other milestone is still doing (otherwise it renews and says the closed milestone's pages are due); then write the wiki pages and mem use. Never answer the hook's demand for held projects. (#956d35)
