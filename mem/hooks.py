@@ -27,7 +27,7 @@ def _log(message):
             tmp = path.with_name(f"hook.log.tmp{os.getpid()}")
             tmp.write_bytes(tail)
             os.replace(tmp, path)
-    except OSError:
+    except OSError:  # default-ok: the log itself failed, there is nowhere left to report and a hook must not fail for it
         pass
 
 

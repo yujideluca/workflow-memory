@@ -1,7 +1,7 @@
 # Limits for tools/pipeline-check (ADR-0004). Changed only by Giovanni, in a commit that says why.
 # "Standard library only" and "events are append-only" are enforced by tests and by the mem.yml job `append-only`.
 projeto = "workflow-memory"
-aviso_a = 0.8
+aviso_a = 0.8            # share of a limit that warns: there is still time to act before the limit is reached
 
 [gate]
 command = "tools/quality_gate.sh"
@@ -13,14 +13,15 @@ pure_dirs = []
 [[fitness]]
 id = "arquivo-maior"
 kind = "max_file_lines"
-limit = 400
+limit = 400  # a very long file usually holds parts that change separately; warns only, a file is split by meaning (Giovanni 2026-12-22)
+warn_only = true
 dirs = ["mem", "bin", "scripts"]
 extensions = ["py"]
 
 [[fitness]]
 id = "gate-segundos"
 kind = "gate_seconds"
-limit = 300
+limit = 300  # a slow gate gets skipped
 
 [github]
 repo = "yujideluca/workflow-memory"
@@ -36,4 +37,8 @@ decision_log = "docs/DESIGN.md"
 guard = ["mem/", "bin/", "scripts/", "tests/", "tools/", "docs/", "pipeline-check", ".github/"]   # path prefixes whose change makes a push of main worth checking; [] = every push
 
 [shellcheck]
+extra_files = ["tools/hooks/pre-push"]
+
+[code_rules]        # a silent default or a dropped assert lets a failure pass as a result
+dirs = ["mem", "scripts", "tools"]
 extra_files = ["tools/hooks/pre-push"]

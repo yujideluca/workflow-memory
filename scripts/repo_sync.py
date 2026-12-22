@@ -49,7 +49,7 @@ def newest_mtime(repo, lines):
         f = Path(repo) / ln[3:].split(' -> ')[-1].strip('"')
         try:
             t = max(t, f.stat().st_mtime)
-        except OSError:
+        except OSError:  # default-ok: a file git lists as deleted has no time, the others still decide
             pass
     return t
 
