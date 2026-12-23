@@ -62,10 +62,11 @@ def _no_seal_list(root):
     """What private_kinds answers when mem.json or its "seal" is missing."""
     for path in (Path(root) / "events").rglob("*.md"):
         try:
-            head = _HEADER.match(path.read_text(encoding="utf-8", errors="replace"))
+            text = path.read_text(encoding="utf-8", errors="replace")
         except OSError as err:
             return (), f"{CONFIG} names no private kinds and an event file cannot be read ({type(err).__name__})"
-        if head and _SEALED_LINE.search(head.group(1)):
+        head = _HEADER.match(text)
+        if _SEALED_LINE.search(head.group(1) if head else text):  # a damaged header still tells
             return (), f'{CONFIG} or its "seal" list is missing, but the memory holds private entries'
     return (), None
 

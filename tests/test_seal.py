@@ -160,6 +160,11 @@ class NeverPlain(SealedMemory):
         ev.atomic_write(self.root / "events" / "20261001T000000Z-code-aaaaaa.md", "---\nsealed: v1\nno pair\n---\nx\n")
         self.refused("add", "--type", "note", "Call the translator", needle="mem.json")
 
+    def test_a_private_file_with_an_unfinished_header_still_counts(self):
+        (self.root / "mem.json").unlink()
+        ev.atomic_write(self.root / "events" / "20261001T000000Z-code-aaaaaa.md", "---\ntype: note\nsealed: v1\n")
+        self.refused("add", "--type", "note", "Call the translator", needle="mem.json")
+
     def test_an_empty_seal_list_says_that_nothing_is_private(self):
         self.assertEqual(self.run_cli("task", "--check", "x", "an earlier item")[0], 0)
         (self.root / "mem.json").write_text('{"seal": []}')
