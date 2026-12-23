@@ -258,14 +258,16 @@ def extract_durable(body):
     return " ".join(kept or parts[:1])
 
 
-def compaction_proposals(events, usage, now, min_age_days=30):
-    """One digest event per scope for cold, old, unpinned entries. Never deletes."""
+def compaction_proposals(events, usage, now, min_age_days=30, private=()):
+    """One digest event per scope for cold, old, unpinned entries. Never deletes.
+
+    `private` is the kinds mem.json seals: such an entry is left out also when its own file is plain."""
     active, _ = fold(events)
     fbs = _feedback(events)
     usage = list(usage) + uses_from(events)
     groups = {}
     for e in active:
-        if TIERS[e["type"]][0] is None or e["type"] == "digest" or e.get("sealed"):
+        if TIERS[e["type"]][0] is None or e["type"] == "digest" or e.get("sealed") or e["type"] in private:
             continue  # a digest is a plain file: a private text must never be copied into one
         _, last = _use_stats(e, usage)
         if (now - last).days >= min_age_days and score(e, usage, now, fbs.get(e["id"])) < COLD_THRESHOLD:

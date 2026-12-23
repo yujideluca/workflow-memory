@@ -64,6 +64,8 @@ def build(root, now, instance="app", budget=BRIEF_BUDGET):
     """Return {view name: text}. Pure given the files and `now`."""
     events, invalid = validate.load_checked(root, now, public=True)  # views are public: never a private text
     state = core.resolve(events)
+    kinds, unknown = ev.private_kinds(root)
+    private = ev.TYPES if unknown else kinds  # unknown: copy no text at all; every writer names the reason
     stamp = f"Generated {now:%Y-%m-%d} from {len(events)} events. Do not edit: record changes as events."
     pend = pendency.section(events, instance=instance)  # a chat has no project: global items only
     pend_lines = pendency.render(pend)
@@ -107,7 +109,7 @@ def build(root, now, instance="app", budget=BRIEF_BUDGET):
               ("Near-duplicate entries",
                [f"{a} ~ {b}" for a, b in core.near_duplicates(events)]),
               ("Cold entries ready to compact (run `mem compact --apply`)",
-               [d["body"][:100] for d in core.compaction_proposals(events, [], now)]),
+               [d["body"][:100] for d in core.compaction_proposals(events, [], now, private=private)]),
               ("Warnings", tags.warnings(events) + pend["warnings"])]
     lines = ["# Needs a decision", "", stamp, ""]
     shown = [(title, items) for title, items in review if items]

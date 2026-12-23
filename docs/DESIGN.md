@@ -102,9 +102,13 @@ the writer is:
   a fixed placeholder, and `views/` is always built from the placeholders. Rules (`pref`, `fact`, `decision`) stay
   readable, so no private detail belongs in a rule.
 - **No plain fallback.** `mem` refuses to write a private kind when it cannot encrypt it: the key is missing,
-  `--key` is given (an entry with a key is compared by its text), or `mem.json` is there but cannot be understood.
-  The last check sits in `events.write`, which every writer of `mem` goes through. `mem use` accepts only refs that
-  name an entry, because the `target:` header is not encrypted.
+  `--key` is given (an entry with a key is compared by its text), `mem.json` is there but cannot be understood, or
+  `mem.json` or its `"seal"` is missing while `events/` already holds a sealed entry (a memory without any seals
+  nothing; `"seal": []` says on purpose that nothing is private). The last two checks sit in `events.write`, which
+  every writer of `mem` goes through. The `target:` and `supersedes:` headers are not encrypted, so `mem use`,
+  `mem scope` and `--supersedes` accept only refs that name an entry.
+- **No plain copy.** Compaction leaves out an entry of a private kind also when its own file is plain (written by
+  hand, by the Claude app, or before ADR-0009); where the private kinds are unknown it copies nothing.
 
 Encryption hides the text only: file names, kinds, times, scopes, categories and targets stay public.
 
@@ -122,7 +126,6 @@ file, project memory, profile.
 - Only `mem` encrypts. A file written by hand or through the GitHub connector (the Claude app) is plain text,
   whatever its kind; `views/BRIEF.md` tells the app to put nothing private there.
 - The Claude app cannot read open items written on the laptop: it sees a placeholder for each.
-- Free text given to `--supersedes`, or as the item of `mem scope`, goes into a plain header unchecked.
 - A lost key loses the private texts; a copy of the key is kept outside the laptop.
 - What the app reads lags the laptop until the laptop pushes; Claude Code pushes at the end of each session.
 
@@ -173,7 +176,7 @@ Newest first. **Type** is the ISO/IEC/IEEE 14764 category (corrective, adaptive,
 
 | Date | Type | Decision | Why |
 |---|---|---|---|
-| 2026-12-23 | Corrective | **A private kind is never written in plain text** (issue #5; `mem/events.py` `private_kinds` and `write`, `mem/cli.py`, `tests/test_seal.py`): `mem add --key` with a private kind is refused; a `mem.json` that cannot be understood stops every writer; `mem use` refuses refs that name no entry. The Privacy section above now says that the repository is public and private kinds are encrypted (issue #4). | `--key` switched the encryption off, a broken `mem.json` was read as "nothing is private", and free text given as a ref went into a plain header. ADR-0009 point 6 already demands a refusal instead of a plain file, so no new ADR. |
+| 2026-12-23 | Corrective | **A private kind is never written in plain text** (issue #5; `mem/events.py` `private_kinds` and `write`, `mem/cli.py`, `tests/test_seal.py`): `mem add --key` with a private kind is refused; a `mem.json` that cannot be understood stops every writer; `mem use`, `mem scope` and `--supersedes` refuse refs that name no entry, and say which position is wrong; a missing `mem.json` or `"seal"` stops every writer once the log holds a sealed entry; compaction (and the proposals in `views/REVIEW.md`) never copies an entry of a private kind, and `mem compact` says "wrote" only after writing. The Privacy section above now says that the repository is public and private kinds are encrypted (issue #4). | `--key` switched the encryption off, a broken or missing `mem.json` was read as "nothing is private", free text given as a ref went into a plain header, and a plain file of a private kind would have been copied into a digest (the last four points from an independent review of the first fix). ADR-0009 point 6 already demands a refusal instead of a plain file, so no new ADR. |
 | 2026-12-22 | Preventive | **pipeline-check v0.9.0 and the code-structure rules** (Giovanni's decision of 2026-12-22): the four rules are in `CLAUDE.md`, every limit in `pipeline-check.toml` says which damage it prevents; the file-length limit only warns (`warn_only = true`; his words: "nur Warnung"); `[code_rules]` is on. | A failure must not pass as a result, and code is divided where the work divides it. |
 | 2026-12-14 | Preventive | **Monthly architecture review** (due 2026-11-22, run late): pipeline-check v0.8.0, local mode, report of 2026-12-14: 0 falhas, 1 aviso (`protecao-de-branch`, the accepted exception of 2026-10-25), 0 pulados; gate 39.6 s of 300 s, largest file `mem/cli.py` 313 of 400 lines, 231 tests pass; DORA: rework 66.7 %, preventive share 0 %. Bug-finding tests updated (`docs/TESTES-AUTOMATIZADOS.md`, `tests/test_bughunt.py`): two certain defects fixed with the test first (`scripts/repo_sync.py` took the age of the repository folder for the age of the first changed file; `mem/search.py` never closed its database). 5 proposals created as issues #4 to #8 (DESIGN.md says the repository must be private; `mem add --type note --key` writes a private note in plain text; Codex traces in `AGENTS.md` and the `codex` tag; `repo_sync.py` without an ADR; a merged remote branch). Next review due 2027-01-14. | Monthly review standard (ADR-0013 of pipeline-check): the program measures, the skill judges. The review ran 22 days late; the DORA preventive share of 0 % says the debt work of the period was not logged as preventive, which is a reason to schedule the top issues (#4, #5) |
 | 2026-11-22 | Perfective | **Briefings before full text** ([ADR-0010](adr/0010-briefings-before-full-text.md), `mem/tags.py` `brief`, `select`; `mem/pendency.py` `BRIEF_LINE`; `mem/cli.py` `rules --full`): `mem rules TAG` prints one line per rule and `--full` with a tag, key or `#ref` prints the wording; open items at start-up are 200 characters without the check, budget 1,000 tokens. | Giovanni asked why token use stayed high after two saving decisions. Measured cause: both trimmed only the start-up text (under 2 % of an average call) and nothing reported the total. Rules of a tag were printed whole (up to 31,000 characters) although a task touches few of them. Measured: tag outputs 55 to 61 % smaller, start-up 9,458 to 6,115 characters. |

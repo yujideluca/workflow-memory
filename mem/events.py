@@ -21,6 +21,8 @@ SEALED = "v1"
 MASK = "private entry (encrypted; read it on the laptop with mem pending) | check: on the laptop"
 CONFIG = "mem.json"
 _STEM = re.compile(r"^(\d{8}T\d{6}Z)-([a-z0-9_]+)-")
+_HEADER = re.compile(r"\A---\r?\n(.*?)\r?\n---", re.S)
+_SEALED_LINE = re.compile(r"^\s*sealed\s*:\s*\S", re.I | re.M)
 
 
 def parse_ts(text):
@@ -38,19 +40,34 @@ class Refused(Exception):
 def private_kinds(root):
     """(the kinds whose text is private: "seal" in mem.json, why they cannot be known or None).
 
-    A memory without mem.json seals nothing. A mem.json that is there but cannot be understood is an error, never
-    "nothing is private": every writer then refuses.
+    A mem.json that cannot be understood is an error, never "nothing is private": every writer then refuses. So is
+    a missing mem.json or "seal" once the log holds a private entry; a memory without any seals nothing, and
+    "seal": [] says so on purpose.
     """
     try:
         data = json.loads((Path(root) / CONFIG).read_text(encoding="utf-8"))
     except FileNotFoundError:
-        return (), None
+        return _no_seal_list(root)
     except (OSError, ValueError) as err:
         return (), f"{CONFIG} cannot be read ({type(err).__name__}), so the private kinds are unknown"
-    kinds = data.get("seal", []) if isinstance(data, dict) else None
+    if isinstance(data, dict) and "seal" not in data:
+        return _no_seal_list(root)
+    kinds = data["seal"] if isinstance(data, dict) else None
     if not isinstance(kinds, list) or not all(k in TYPES for k in kinds):
         return (), f'{CONFIG}: "seal" must be a list of kinds of entry, so the private kinds are unknown'
     return tuple(kinds), None
+
+
+def _no_seal_list(root):
+    """What private_kinds answers when mem.json or its "seal" is missing."""
+    for path in (Path(root) / "events").rglob("*.md"):
+        try:
+            head = _HEADER.match(path.read_text(encoding="utf-8", errors="replace"))
+        except OSError as err:
+            return (), f"{CONFIG} names no private kinds and an event file cannot be read ({type(err).__name__})"
+        if head and _SEALED_LINE.search(head.group(1)):
+            return (), f'{CONFIG} or its "seal" list is missing, but the memory holds private entries'
+    return (), None
 
 
 def key_file():

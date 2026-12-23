@@ -42,21 +42,21 @@ def _one_entry(root, name):
     return None
 
 
-def _use_refs(root, refs):
-    """The refs of a use report without "#", comma-separated; None, with the reason printed, when one names nothing.
+def _known_refs(root, refs, what):
+    """The refs or ids of a list without "#"; None, with the reason printed, when one of them names nothing.
 
-    The target header is never encrypted, so free text given in place of a ref must not get into it. A ref that
-    several entries share is accepted, as before. The message does not repeat what was given.
+    The target and supersedes headers are never encrypted, so free text given in place of a ref must not get into
+    them. A ref that several entries share is accepted. The message gives the position, never what was given.
     """
     ids = {e["id"] for e in ev.load(root)[0]}
     known = ids | {core.ref(i) for i in ids}
     names = [n.strip().lstrip("#") for n in refs.split(",") if n.strip()]
-    unknown = [n for n in names if n not in known]
-    if unknown:
-        print(f"refused: no entry is named by {len(unknown)} of the {len(names)} refs (give the #codes, "
-              "comma-separated, and the words with --note); nothing was written", file=sys.stderr)
+    bad = ", ".join(str(at) for at, n in enumerate(names, 1) if n not in known)
+    if bad:
+        print(f"refused: {what} {bad} of {len(names)} names no entry (give the #codes, comma-separated; a rule "
+              "key is not a ref, and words belong in the text or --note); nothing was written", file=sys.stderr)
         return None
-    return ",".join(names)
+    return names
 
 
 def _write(root, now, kind, text="", scope="global", key=None, owner="agent",
@@ -178,7 +178,9 @@ def _command(argv, stdin):
         if _placeholder(text):
             print(f"refused: the text {text!r} is empty or a placeholder; write the rule itself", file=sys.stderr)
             return 2
-        replaces = [s for s in a.supersedes.split(",") if s]
+        replaces = _known_refs(root, a.supersedes, "--supersedes")
+        if replaces is None:
+            return 2
         events, _ = validate.load_checked(root, now)
         active = core.fold(events)[0]
         if a.key and not replaces:  # say what is being replaced, so it is not a conflict
@@ -229,10 +231,10 @@ def _command(argv, stdin):
         return _write(root, now, "task", f"{a.text} {pendency.CHECK_MARK} {a.check}", a.scope,
                       instance=instance, category=a.category)
     if a.cmd == "use":
-        refs = _use_refs(root, a.refs)
+        refs = _known_refs(root, a.refs, "ref")
         if refs is None:
             return 2
-        return _write(root, now, "use", a.note, instance=instance, target=refs)
+        return _write(root, now, "use", a.note, instance=instance, target=",".join(refs))
     if a.cmd == "brief":
         events, _ = validate.load_checked(root, now)
         extra = pendency.render(pendency.section(events, a.project, instance))
@@ -258,7 +260,10 @@ def _command(argv, stdin):
         if bool(a.ref) == bool(a.category):
             print("refused: give either an item or --category", file=sys.stderr)
             return 2
-        return _write(root, now, "rescope", "", a.scope, instance=instance, target=a.ref, category=a.category)
+        item = _one_entry(root, a.ref) if a.ref else None
+        if a.ref and item is None:
+            return 2
+        return _write(root, now, "rescope", "", a.scope, instance=instance, target=item, category=a.category)
     if a.cmd == "search":
         events, _ = validate.load_checked(root, now)
         for eid in search.Index(events, instance=instance).search(a.query):
@@ -308,13 +313,15 @@ def _command(argv, stdin):
             print(ev.write(root, e).relative_to(root))
         return 0
     if a.cmd == "compact":
+        kinds, unknown = ev.private_kinds(root)
+        if unknown:
+            raise ev.Refused(unknown)
         events, _ = validate.load_checked(root, now)
-        digests = core.compaction_proposals(events, [], now)
-        for d in digests:
-            print(f"{'wrote' if a.apply else 'would write'} {d['id']} ({len(d['supersedes'])} entries)")
+        for d in core.compaction_proposals(events, [], now, private=kinds):
             if a.apply:
                 d.update(owner="compactor", target=None, signal=None, key=None)
                 ev.write(root, d)
+            print(f"{'wrote' if a.apply else 'would write'} {d['id']} ({len(d['supersedes'])} entries)")
         return 0
     if a.cmd == "build":
         texts = project.build(root, now)

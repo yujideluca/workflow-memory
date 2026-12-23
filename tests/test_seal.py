@@ -144,12 +144,91 @@ class NeverPlain(SealedMemory):
             ev.write(self.root, e)
         self.assertEqual(self.files(), "")
 
-    def test_promote_and_compact_report_a_refusal(self):
-        (self.root / "mem.json").write_text("not json")
+    def test_without_a_seal_list_a_memory_that_holds_private_entries_refuses_to_write(self):
+        self.assertEqual(self.run_cli("task", "--check", "x", "an earlier item")[0], 0)
+        for config in (None, '{"repo": "me/mem"}'):
+            if config is None:
+                (self.root / "mem.json").unlink()
+            else:
+                (self.root / "mem.json").write_text(config)
+            self.refused("task", "--check", "x", "Call the translator", needle="mem.json")
+            self.refused("add", "--type", "note", "Call the translator", needle="mem.json")
+            self.refused("key", "status", needle="mem.json")
+
+    def test_a_private_file_that_cannot_be_parsed_still_counts(self):
+        (self.root / "mem.json").unlink()
+        ev.atomic_write(self.root / "events" / "20261001T000000Z-code-aaaaaa.md", "---\nsealed: v1\nno pair\n---\nx\n")
+        self.refused("add", "--type", "note", "Call the translator", needle="mem.json")
+
+    def test_an_empty_seal_list_says_that_nothing_is_private(self):
+        self.assertEqual(self.run_cli("task", "--check", "x", "an earlier item")[0], 0)
+        (self.root / "mem.json").write_text('{"seal": []}')
+        self.assertEqual(self.run_cli("add", "--type", "note", "a public note")[0], 0)
+        self.assertIn("a public note", self.files())
+
+    def old_note(self, body):
         old = NOW.replace(year=NOW.year - 1)
         ev.atomic_write(self.root / "events" / "20251018T120000Z-code-aaaaaa.md",
-                        ev.render(mk(type="note", key=None, body="old cold note", ts=old)))
+                        ev.render(mk(id="20251018T120000Z-code-aaaaaa", type="note", key=None, body=body, ts=old)))
+
+    def test_compact_reports_a_refusal(self):
+        self.old_note("old cold note")
+        (self.root / "mem.json").write_text("not json")
         self.refused("compact", "--apply", needle="mem.json")
+
+    def test_compact_says_wrote_only_after_writing(self):
+        (self.root / "mem.json").write_text('{"seal": []}')
+        self.old_note("old cold note")
+        with mock.patch.object(ev, "write", side_effect=ev.Refused("the disk said no")):
+            code, out, err = self.run_cli("compact", "--apply")
+        self.assertEqual(code, 2, err)
+        self.assertNotIn("wrote", out)
+
+    def test_a_private_kind_in_a_plain_file_is_never_copied_into_a_digest(self):
+        self.old_note("Call the translator")  # as the chat app or a memory older than ADR-0009 wrote it
+        before = self.files()
+        code, out, err = self.run_cli("compact", "--apply")
+        self.assertEqual((code, out), (0, ""), err)
+        self.assertEqual(self.files(), before)
+        for config in ('{"seal": ["note"]}', "not json"):
+            (self.root / "mem.json").write_text(config)
+            self.assertNotIn("Cold entries", project.build(self.root, NOW)["REVIEW.md"], config)
+        (self.root / "mem.json").write_text('{"seal": []}')
+        self.assertIn("Cold entries", project.build(self.root, NOW)["REVIEW.md"])
+
+    def test_promote_reports_a_refusal(self):
+        for n, name in enumerate("ab"):
+            stem = f"20261018T1{n}0000Z-harvester-aaaaa{name}"
+            e = mk(id=stem, key="pm", body="always use pnpm", scope=f"project:{name}", instance="harvester",
+                   owner="harvester", ts=NOW.replace(hour=10 + n))
+            ev.atomic_write(self.root / "events" / f"{stem}.md", ev.render(e))
+        (self.root / "mem.json").write_text("not json")
+        self.refused("promote", needle="mem.json")
+
+    def rule_ref(self):
+        self.run_cli("add", "--type", "pref", "--key", "pm", "use pnpm")
+        return core.ref(ev.load(self.root)[0][0]["id"])
+
+    def test_the_item_of_a_scope_must_name_an_entry(self):
+        self.run_cli("task", "--check", "x", "an item")
+        (item,) = ev.load(self.root)[0]
+        self.refused("scope", "project:x", "sworn words", needle="no entry")
+        self.assertEqual(self.run_cli("scope", "project:x", "#" + core.ref(item["id"]))[0], 0)
+        self.assertEqual([e["target"] for e in ev.load(self.root)[0] if e["type"] == "rescope"], [item["id"]])
+
+    def test_what_an_entry_supersedes_must_name_entries(self):
+        ref = self.rule_ref()
+        for kind in ("note", "pref"):
+            self.refused("add", "--type", kind, "--supersedes", f"{ref},translator words", "a new text",
+                         needle="--supersedes 2 of 2 names no entry")
+        self.assertEqual(self.run_cli("add", "--type", "note", "--supersedes", f" #{ref} ", "a new text")[0], 0)
+        self.assertEqual([e["supersedes"] for e in ev.load(self.root)[0] if e["type"] == "note"], [[ref]])
+
+    def test_a_refused_use_report_says_which_ref_is_wrong(self):
+        ref = self.rule_ref()
+        self.refused("use", f"{ref},pm", needle="ref 2 of 2 names no entry")
+        self.refused("use", f"translator,{ref},pm", needle="ref 1, 3 of 3")
+        self.refused("use", "pm", needle="a rule key is not a ref")
 
     def test_the_refs_of_a_use_report_must_name_entries(self):
         self.run_cli("add", "--type", "pref", "--key", "pm", "use pnpm")
