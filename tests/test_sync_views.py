@@ -33,13 +33,13 @@ class SyncViews(unittest.TestCase):
         self.tmp.cleanup()
 
     def _bot_pushes_views(self):
-        mem(self.bot, "add", "--type", "note", "--owner", "user", "--key", "t.other", "other writer")
+        mem(self.bot, "add", "--type", "fact", "--owner", "user", "--key", "t.other", "other writer")
         mem(self.bot, "build")
         git(self.bot, "add", "-A"); git(self.bot, "commit", "-qm", "bot views"); git(self.bot, "push", "-q")
 
     def test_locally_rebuilt_views_do_not_break_sync(self):
         self._bot_pushes_views()
-        mem(self.me, "add", "--type", "note", "--owner", "user", "--key", "t.mine", "mine")
+        mem(self.me, "add", "--type", "fact", "--owner", "user", "--key", "t.mine", "mine")
         mem(self.me, "build")                                   # dirties tracked views/
         self.assertEqual(sync.push(self.me), "pushed")
         status = git(self.me, "status", "--porcelain")
@@ -56,7 +56,7 @@ class SyncViews(unittest.TestCase):
         bare = {k: v for k, v in os.environ.items() if not k.startswith("GIT_")}
         bare.update(HOME=str(home), GIT_CONFIG_NOSYSTEM="1", GIT_CONFIG_GLOBAL="/dev/null")
         self._bot_pushes_views()
-        mem(self.me, "add", "--type", "note", "--owner", "user", "--key", "t.mine", "mine")
+        mem(self.me, "add", "--type", "fact", "--owner", "user", "--key", "t.mine", "mine")
         mem(self.me, "build")                                   # dirty tracked views: forces an autostash
         with mock.patch.dict(os.environ, bare, clear=True):
             self.assertEqual(sync.push(self.me, retries=0, sleep=lambda s: None), "pushed")
@@ -66,12 +66,12 @@ class SyncViews(unittest.TestCase):
         # a rebase that cannot complete must never be reported as "pushed"
         # Both writers already know a valid event that sorts after the new one.
         # Fixed historical dates keep this regression independent of the wall clock.
-        later = mem(self.bot, "--now", "2001-01-01T00:00:00Z", "add", "--type", "note",
+        later = mem(self.bot, "--now", "2001-01-01T00:00:00Z", "add", "--type", "fact",
                     "--owner", "user", "--key", "t.later", "pre-existing event").strip()
         git(self.bot, "add", "events"); git(self.bot, "commit", "-qm", "later event"); git(self.bot, "push", "-q")
         git(self.me, "pull", "--ff-only", "-q")
         # `mem add` prints where it stored the event; never guess it from the sort order of the log
-        f = self.me / mem(self.me, "--now", "2000-01-01T00:00:00Z", "add", "--type", "note", "--owner", "user", "--key", "t.mine", "mine").strip()
+        f = self.me / mem(self.me, "--now", "2000-01-01T00:00:00Z", "add", "--type", "fact", "--owner", "user", "--key", "t.mine", "mine").strip()
         self.assertTrue(f.is_file(), f)
         self.assertGreater(self.me / later, f)
         git(self.me, "add", "events"); git(self.me, "commit", "-qm", "mem: new events")
@@ -88,7 +88,7 @@ class SyncViews(unittest.TestCase):
         self.assertIn(str(f.relative_to(self.me)), git(self.me, "diff", "--name-only", "--diff-filter=U").splitlines())
 
     def _bot_pushes_event(self, key):
-        mem(self.bot, "add", "--type", "note", "--owner", "user", "--key", key, "other writer")
+        mem(self.bot, "add", "--type", "fact", "--owner", "user", "--key", key, "other writer")
         git(self.bot, "add", "events"); git(self.bot, "commit", "-qm", key); git(self.bot, "push", "-q")
 
     def test_pull_and_push_do_not_depend_on_fetch_head(self):
@@ -103,7 +103,7 @@ class SyncViews(unittest.TestCase):
         self.assertEqual(sync.pull(self.me), "pulled")
         self.assertEqual(git(self.me, "rev-parse", "HEAD"), git(self.bot, "rev-parse", "HEAD"))
         self._bot_pushes_event("t.two")
-        mem(self.me, "add", "--type", "note", "--owner", "user", "--key", "t.mine", "mine")
+        mem(self.me, "add", "--type", "fact", "--owner", "user", "--key", "t.mine", "mine")
         self.assertEqual(sync.push(self.me, retries=0, sleep=lambda s: None), "pushed")
         self.assertEqual(git(self.me, "rev-list", "--count", "HEAD..@{u}").strip(), "0")
 

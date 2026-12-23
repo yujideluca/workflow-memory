@@ -4,6 +4,7 @@ A file is `---`, `key: value` lines, `---`, then the text. Unknown keys are
 ignored, so the format can grow without breaking old readers.
 """
 import functools
+import json
 import os
 import re
 import secrets
@@ -18,6 +19,7 @@ SIGNALS = ("helpful", "not_helpful", "stale", "wrong")
 # reads the text; everyone else (the CI job, the chat app) reads MASK instead, and the entry is still valid.
 SEALED = "v1"
 MASK = "private entry (encrypted; read it on the laptop with mem pending) | check: on the laptop"
+CONFIG = "mem.json"
 _STEM = re.compile(r"^(\d{8}T\d{6}Z)-([a-z0-9_]+)-")
 
 
@@ -27,6 +29,28 @@ def parse_ts(text):
         text = text[:-1] + "+00:00"
     dt = datetime.fromisoformat(text)
     return dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt.astimezone(timezone.utc)
+
+
+class Refused(Exception):
+    """Nothing was written: it could have put a private text into a plain file."""
+
+
+def private_kinds(root):
+    """(the kinds whose text is private: "seal" in mem.json, why they cannot be known or None).
+
+    A memory without mem.json seals nothing. A mem.json that is there but cannot be understood is an error, never
+    "nothing is private": every writer then refuses.
+    """
+    try:
+        data = json.loads((Path(root) / CONFIG).read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return (), None
+    except (OSError, ValueError) as err:
+        return (), f"{CONFIG} cannot be read ({type(err).__name__}), so the private kinds are unknown"
+    kinds = data.get("seal", []) if isinstance(data, dict) else None
+    if not isinstance(kinds, list) or not all(k in TYPES for k in kinds):
+        return (), f'{CONFIG}: "seal" must be a list of kinds of entry, so the private kinds are unknown'
+    return tuple(kinds), None
 
 
 def key_file():
@@ -170,7 +194,15 @@ def atomic_write(path, text):
 
 
 def write(root, e):
-    """Write an event once. An existing file with the same id is left alone."""
+    """Write an event once. An existing file with the same id is left alone.
+
+    Every writer goes through here, so this is where a private kind in plain text is stopped.
+    """
+    kinds, why = private_kinds(root)
+    if why is None and e["type"] in kinds and not e.get("sealed"):
+        why = f"a {e['type']} is private here and would be written in plain text"
+    if why:
+        raise Refused(why)
     path = path_for(root, e)
     if not path.exists():
         atomic_write(path, render(e))

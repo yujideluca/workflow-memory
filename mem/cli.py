@@ -42,14 +42,37 @@ def _one_entry(root, name):
     return None
 
 
+def _use_refs(root, refs):
+    """The refs of a use report without "#", comma-separated; None, with the reason printed, when one names nothing.
+
+    The target header is never encrypted, so free text given in place of a ref must not get into it. A ref that
+    several entries share is accepted, as before. The message does not repeat what was given.
+    """
+    ids = {e["id"] for e in ev.load(root)[0]}
+    known = ids | {core.ref(i) for i in ids}
+    names = [n.strip().lstrip("#") for n in refs.split(",") if n.strip()]
+    unknown = [n for n in names if n not in known]
+    if unknown:
+        print(f"refused: no entry is named by {len(unknown)} of the {len(names)} refs (give the #codes, "
+              "comma-separated, and the words with --note); nothing was written", file=sys.stderr)
+        return None
+    return ",".join(names)
+
+
 def _write(root, now, kind, text="", scope="global", key=None, owner="agent",
            instance="cli", target=None, signal=None, supersedes=(), category=None, tag_list=None):
     e = dict(id=ev.new_id(now, instance), ts=now, type=kind, scope=scope, key=key, body=text,
              instance=instance, owner=owner, supersedes=list(supersedes), target=target,
              signal=signal, category=category, tags=tag_list)
-    if kind in project.config(root).get("seal", ()) and not key:
-        e["sealed"] = True
+    kinds, unknown = ev.private_kinds(root)
+    if unknown:
+        print(f"refused: {unknown}; nothing was written", file=sys.stderr)
+        return 2
+    if kind in kinds:
+        e["sealed"] = True  # whatever other options were given: what cannot be sealed is refused
     why = validate.check_event(e, now)
+    if e.get("sealed") and key:
+        why.append(f"a {kind} is private here: drop --key, or record it as a fact, which is public")
     if e.get("sealed") and not ev.can_seal():
         why.append(f"a {kind} is private here and is written encrypted, but the key {ev.key_file()} "
                    "(or the Python package cryptography) is missing: restore the key, or run mem key init on a new memory")
@@ -68,6 +91,14 @@ def _tag_arg(text):
 
 
 def run(argv=None, stdin=None):
+    try:
+        return _command(argv, stdin)
+    except ev.Refused as err:
+        print(f"refused: {err}; nothing was written", file=sys.stderr)
+        return 2
+
+
+def _command(argv, stdin):
     p = argparse.ArgumentParser(prog="mem", description=__doc__)
     p.add_argument("--root", default=os.environ.get("MEM_HOME", str(DEFAULT_ROOT)))
     p.add_argument("--now", help="ISO time, for tests and reproducible builds")
@@ -198,7 +229,10 @@ def run(argv=None, stdin=None):
         return _write(root, now, "task", f"{a.text} {pendency.CHECK_MARK} {a.check}", a.scope,
                       instance=instance, category=a.category)
     if a.cmd == "use":
-        return _write(root, now, "use", a.note, instance=instance, target=a.refs)
+        refs = _use_refs(root, a.refs)
+        if refs is None:
+            return 2
+        return _write(root, now, "use", a.note, instance=instance, target=refs)
     if a.cmd == "brief":
         events, _ = validate.load_checked(root, now)
         extra = pendency.render(pendency.section(events, a.project, instance))
@@ -258,12 +292,15 @@ def run(argv=None, stdin=None):
             print(f"{'created' if created else 'kept the existing'} key {path}"
                   + ("\nKeep a copy outside this laptop: without it the private entries cannot be read again." if created else ""))
             return 0
+        kinds, unknown = ev.private_kinds(root)
+        if unknown:
+            raise ev.Refused(unknown)
         events, _ = ev.load(root)
         sealed = [e for e in events if e.get("sealed")]
         locked = sum(1 for e in sealed if e["body"] == ev.MASK)
         print(f"key {ev.key_file()}: {'usable' if ev.can_seal() else 'missing or unusable'}; "
               f"{len(sealed)} private entries, {locked} unreadable here; private kinds: "
-              + (", ".join(project.config(root).get("seal", ())) or "none"))
+              + (", ".join(kinds) or "none"))
         return 0 if ev.can_seal() and not locked else 1
     if a.cmd == "promote":
         events, _ = validate.load_checked(root, now)

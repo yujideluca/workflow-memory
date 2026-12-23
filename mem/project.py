@@ -6,12 +6,11 @@ from pathlib import Path
 from . import core, events as ev, pendency, tags, validate
 
 BRIEF_BUDGET = 2900
-CONFIG = "mem.json"
 
 
 def config(root):
     try:
-        return json.loads((Path(root) / CONFIG).read_text(encoding="utf-8"))
+        return json.loads((Path(root) / ev.CONFIG).read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return {}
 

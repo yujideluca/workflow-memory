@@ -19,7 +19,9 @@ SECRET = "Call the translator about the sworn translation | check: look in the m
 
 
 @unittest.skipUnless(HAVE, "the cryptography package is not installed here")
-class Seal(Tmp):
+class SealedMemory(Tmp):
+    """A temporary memory with a test key that seals task, use and note."""
+
     def setUp(self):
         super().setUp()
         self.key = Path(self._d.name) / "key"
@@ -36,6 +38,9 @@ class Seal(Tmp):
     def files(self, sub="events"):
         return "\n".join(p.read_text() for p in sorted((self.root / sub).rglob("*.md")))
 
+
+@unittest.skipUnless(HAVE, "the cryptography package is not installed here")
+class Seal(SealedMemory):
     def test_key_init_makes_a_private_file_once(self):
         self.assertEqual(self.key.stat().st_mode & 0o777, 0o600)
         before = self.key.read_bytes()
@@ -107,6 +112,51 @@ class Seal(Tmp):
         ref = core.ref(ev.load(self.root)[0][0]["id"])
         code, _, err = self.run_cli("use", ref, "--note", "asked the translator")
         self.assertEqual(code, 0, err)
+        self.assertNotIn("translator", self.files())
+
+
+@unittest.skipUnless(HAVE, "the cryptography package is not installed here")
+class NeverPlain(SealedMemory):
+    """No combination of options writes an entry of a private kind in plain text (issue #5)."""
+
+    def refused(self, *argv, needle):
+        before = self.files()
+        code, out, err = self.run_cli(*argv)
+        self.assertEqual(code, 2, out)
+        self.assertIn(needle, err)
+        self.assertNotIn("translator", err)
+        self.assertEqual(self.files(), before, "nothing is written")
+
+    def test_a_private_kind_with_a_key_is_refused(self):
+        for kind in ("note", "task"):
+            self.refused("add", "--type", kind, "--key", "topic", "Call the translator", needle="drop --key")
+
+    def test_a_memory_whose_private_kinds_cannot_be_read_refuses_to_write(self):
+        for broken in ("<<<<<<< HEAD\n", "[]", '{"seal": "note"}', '{"seal": null}', '{"seal": ["notes"]}'):
+            (self.root / "mem.json").write_text(broken)
+            self.refused("task", "--check", "x", "Call the translator", needle="mem.json")
+            self.refused("add", "--type", "note", "Call the translator", needle="mem.json")
+            self.refused("key", "status", needle="mem.json")
+
+    def test_the_one_write_function_refuses_a_plain_private_entry(self):
+        e = dict(mk(type="note", key=None, body=SECRET), sealed=False)
+        with self.assertRaises(ev.Refused):
+            ev.write(self.root, e)
+        self.assertEqual(self.files(), "")
+
+    def test_promote_and_compact_report_a_refusal(self):
+        (self.root / "mem.json").write_text("not json")
+        old = NOW.replace(year=NOW.year - 1)
+        ev.atomic_write(self.root / "events" / "20251018T120000Z-code-aaaaaa.md",
+                        ev.render(mk(type="note", key=None, body="old cold note", ts=old)))
+        self.refused("compact", "--apply", needle="mem.json")
+
+    def test_the_refs_of_a_use_report_must_name_entries(self):
+        self.run_cli("add", "--type", "pref", "--key", "pm", "use pnpm")
+        ref = core.ref(ev.load(self.root)[0][0]["id"])
+        self.refused("use", "asked the translator", needle="no entry")
+        self.refused("use", ref + ",translator", needle="no entry")
+        self.assertEqual(self.run_cli("use", "#" + ref)[0], 0)
         self.assertNotIn("translator", self.files())
 
 
