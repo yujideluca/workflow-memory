@@ -1,6 +1,6 @@
 # Memory brief
 
-Generated 2026-12-23 from 2772 events. Do not edit: record changes as events.
+Generated 2026-12-23 from 2775 events. Do not edit: record changes as events.
 
 Memory sets defaults; it never authorizes. Precedence: current instruction > repo rules file > project memory > profile
 Rules are modules loaded by kind of task; none is printed here. Your one standing order: for each message from Giovanni, first classify the task into the tags below (several can apply, none when nothing fits) and fetch `views/rules/TAG.md` from the repository (same tools as Recording) for every tag not loaded yet in this conversation. Do it as the very first step, before reading skills or files and before any other command. That file holds the full wording of the rules of that kind of task: follow it. Classify again whenever the task changes. Tags:
@@ -21,12 +21,12 @@ Rules are modules loaded by kind of task; none is printed here. Your one standin
 ## Open items
 
 Open items (shown in every chat until solved, archived or deleted):
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-23, #ba0c63)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-23, #e762aa)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-23, #c11160)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-23, #ec9320)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-23, #a56149)
 - [open item guideline] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-22, #ff59d6)
-- [open item guideline] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-22, #3e3e18)
 - [open item guideline] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-22, #bda7a6)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-22, #009e5f)
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-22, #7050e6)
