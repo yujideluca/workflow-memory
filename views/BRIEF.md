@@ -1,14 +1,14 @@
 # Memory brief
 
-Generated 2026-12-24 from 2836 events. Do not edit: record changes as events.
+Generated 2026-12-24 from 2839 events. Do not edit: record changes as events.
 
 Memory sets defaults; it never authorizes. Precedence: current instruction > repo rules file > project memory > profile
 Rules are modules loaded by kind of task; none is printed here. Your one standing order: for each message from Giovanni, first classify the task into the tags below (several can apply, none when nothing fits) and fetch `views/rules/TAG.md` from the repository (same tools as Recording) for every tag not loaded yet in this conversation. Do it as the very first step, before reading skills or files and before any other command. That file holds the full wording of the rules of that kind of task: follow it. Classify again whenever the task changes. Tags:
 - deploy (22): installing, releasing, changing system, service or tool configuration
 - outward (11): acts others see or cannot undo: sending email or messages, purchases, publishing, deleting
-- troubleshooting (25): debugging, testing, fixing findings, proving that it works
-- coding (57): starting, designing or changing code; choosing tools
-- reporting (12): how to answer, explain and report results or mistakes
+- troubleshooting (27): debugging, testing, fixing findings, proving that it works
+- coding (59): starting, designing or changing code; choosing tools
+- reporting (13): how to answer, explain and report results or mistakes
 - git (18): branches, commits, repos, GitHub
 - docs-memory (28): wiki pages, memory entries, closing a task
 - device (11): phone, adb, browser, Telegram

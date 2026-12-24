@@ -1,6 +1,6 @@
 # Rules tagged reporting
 
-Generated 2026-12-24 from 2836 events. Do not edit: record changes as events.
+Generated 2026-12-24 from 2839 events. Do not edit: record changes as events.
 
 how to answer, explain and report results or mistakes
 
@@ -21,3 +21,4 @@ how to answer, explain and report results or mistakes
 5 REPORT: compare the result with each requirement; lead with result, evidence and remaining limitation in plain language; say what is done, not done, unchecked; end with 'Verified by:' (what was run, what could not be checked). (#1af374)
 - [work.flag-already-answered] When a requested step is already answered or unnecessary (example: asked to request a Pix key that the translator had already sent in his quote), tell Giovanni first, before acting; do not silently change the step or bury it in the final report. (2026-11-16) (#b587c7)
 - [work.no-fake-proof] Forbidden: claiming something works on the strength of a simulated check. A dry run, a mocked or stubbed command, a faked environment variable or a test double proves only the script's logic, never that the real thing works. 'Works', 'fixed', 'installs' or 'done' may be said only after the real command or program a person would use was run for real in the real target environment (for installers: the published command on a clean machine with nothing preinstalled) and the outcome was observed. If the real run was not possible, say 'NOT proven' in the first line of the report, say exactly what was not run and leave an open item; never word a simulation as proof. Every project with an install or release path must have an automated real run on bare machines that blocks the release when it fails. Giovanni called the opposite lying (2026-11-18, Status Quo installer failed for real users after several 'verified' fixes that were only dry runs). (#842262)
+- [work.repeated-wish-first] Giovanni 2026-12-24 ('Solche Fehler sind inakzeptabel'): a wish stated a second time is no longer one item in a list. (1) Repeat it back in his words with his own example. (2) His example becomes a test and is played in the real window. (3) It is built before other work, or the question about the order names it. (4) Before he is asked to play a version, the report names in its first lines which of his open wishes are NOT in it. (5) 'All' in a report (all keys, all commands) is said only after a check against the full list, never against the project's own list. (#ad8bc9)
