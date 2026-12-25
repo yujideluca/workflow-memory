@@ -1,11 +1,11 @@
 # Needs a decision
 
-Generated 2026-12-25 from 2884 events. Do not edit: record changes as events.
+Generated 2026-12-25 from 2888 events. Do not edit: record changes as events.
 
 ## Quarantined events (invalid or private; `mem dismiss NAME` when reviewed)
 - 20261222T163500Z-app-r7t2xw.md: use note longer than 200 characters
 - 20261222T165800Z-app-z1p6qn.md: use note longer than 200 characters
 
 ## Warnings
-- open items exceed the 3600-character budget: 70 not shown (solve them with mem done, park them with mem archive, or delete them with mem forget)
+- open items exceed the 3600-character budget: 71 not shown (solve them with mem done, park them with mem archive, or delete them with mem forget)
 
