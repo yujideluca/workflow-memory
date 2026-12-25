@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2026-12-25 from 2883 events. Do not edit: record changes as events.
+Generated 2026-12-25 from 2884 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -251,3 +251,4 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [global] kachinsky.random-opponents-healing: Kachinsky, Giovanni 2026-12-24: opponents are random from run to run, never always the same ones. Healing is like negative damage: a healing unit near a hurt ally walks there by itself and heals, and the healing is clearly visible. (user)
 - [global] ralexandria.instances-this-run: Ralexandria run of 2026-12-25 only (Giovanni, 'sie können mehrere Instanzen als normal nutzen. Lassen nur 5gb RAM frei und nutzen bis 95% des Tokens'): more than two entries may be written at once in this run, keep at least 5 GB RAM available, stop at 95 % token usage. Not a standing change of ralexandria.two-at-a-time (Claude's reading: he did not say 'always'). (user)
 - [project:ralexandria] auto.6522fa3783: P1.2 (funnel shape change) and P8.1 (dilation and effacement) stand as D instead of F because chain links are OPEN. (harvester)
+- [global] kachinsky.simulations-silent: Kachinsky, Giovanni 2026-12-25 ('schalten die Simulationen stumm'): simulations and test runs of the game started by Claude never make a sound: godot with --audio-driver Dummy, and the tools that open a window mute the main bus. (user)
