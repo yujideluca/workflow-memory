@@ -1,10 +1,10 @@
 # Memory brief
 
-Generated 2026-12-25 from 2897 events. Do not edit: record changes as events.
+Generated 2026-12-25 from 2901 events. Do not edit: record changes as events.
 
 Memory sets defaults; it never authorizes. Precedence: current instruction > repo rules file > project memory > profile
 Rules are modules loaded by kind of task; none is printed here. Your one standing order: for each message from Giovanni, first classify the task into the tags below (several can apply, none when nothing fits) and fetch `views/rules/TAG.md` from the repository (same tools as Recording) for every tag not loaded yet in this conversation. Do it as the very first step, before reading skills or files and before any other command. That file holds the full wording of the rules of that kind of task: follow it. Classify again whenever the task changes. Tags:
-- deploy (22): installing, releasing, changing system, service or tool configuration
+- deploy (23): installing, releasing, changing system, service or tool configuration
 - outward (11): acts others see or cannot undo: sending email or messages, purchases, publishing, deleting
 - troubleshooting (28): debugging, testing, fixing findings, proving that it works
 - coding (66): starting, designing or changing code; choosing tools
@@ -13,7 +13,7 @@ Rules are modules loaded by kind of task; none is printed here. Your one standin
 - docs-memory (28): wiki pages, memory entries, closing a task
 - device (11): phone, adb, browser, Telegram
 - quiz (5): QuizApp and QuizWeb
-- radiology (106): radiology report matcher and crawler
+- radiology (109): radiology report matcher and crawler
 - german (4): German exam practice and corrections
 - status-quo (5): the Status Quo tray
 - codex (7): work done by Codex
