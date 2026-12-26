@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2026-12-26 from 2945 events. Do not edit: record changes as events.
+Generated 2026-12-26 from 2946 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -260,3 +260,4 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [project:ralexandria] auto.936597b40c: Rows 2 and 3 never show charge at the amplifiers: their numbers appear one picture later (frame 7 with row 3 already active, frame 8), so row 2's numbers can look caused by row 3. (harvester)
 - [global] kachinsky.wiki-in-workflow: Kachinsky, Giovanni 2026-12-26: the information of the game that matters to players is stored in the game's wiki (data/wiki.json) as part of the workflow: every change of rules, units, modes or commands updates the wiki pages in the same work, checked by the gate (KA-172). (user)
 - [global] ralexandria.web-questions-self: Ralexandria (Giovanni 2026-12-26, to the questions 'may internet steps restart after refusals by three sites, is the Commons api.php allowed': 'das sollen sie selbst lösen. das ist nicht schwierig'): questions about web access (which route, whether steps go on after a site refused) are decided by the steering session and written into docs/DECISIONS-FOR-GIOVANNI.md, not put to him. Claude's reading: this does not allow going around a block at the refusing site itself. (user)
+- [global] cpu.shared-slots: All sessions on the laptop share the CPU threads (Giovanni 2026-12-26): start every heavy process (simulations, training, test suites, builds) as 'cpu-run CMD', one call per single-threaded process inside parallel loops; multi-threaded jobs as 'cpu-run -n K CMD' (emulator: -n 4). Do not set your own parallel job count below the thread count to be polite; cpu-run does the sharing. 'cpu-run --status' shows the holders. (user)
