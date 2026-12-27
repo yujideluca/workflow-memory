@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2026-12-27 from 2980 events. Do not edit: record changes as events.
+Generated 2026-12-27 from 2981 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -267,3 +267,4 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [global] kachinsky.menus-90: Kachinsky, Giovanni 2026-12-26: menu screens use 90 % of the screen, at every window size. (user)
 - [global] kachinsky.fluid-movement: Kachinsky, Giovanni 2026-12-26 (said twice): units must feel as fluid and controllable as in Battle Aces. Measured there: units obey at once, only their looks (turning, legs, recoil) take time; never add acceleration or turning before walking. One change of feel at a time, judged by Giovanni playing. Guesses and learning are left to Claude; study: docs/2026-12-27-movement-study.md in the repository. (user)
 - [global] kachinsky.balance-not-only-cost: Kachinsky, Giovanni 2026-12-27: changing the cost is not the answer to every balance problem. Analyse each unit by itself: check the mathematical model and in which situations it was too weak or too strong, then change what causes it, often its values or how it behaves. Raising costs everywhere makes the game slow because all units become too dear. (user)
+- [global] kachinsky.balance-metacognition: Kachinsky, Giovanni 2026-12-27: judging balance changes needs metacognition: say what the whole set of changes does to the game and what follows in each context, test it, make a meta-analysis of the findings, compare with the findings from before using the same mathematical models and simulations, and explain what changed. Fable may be used as a colleague for the analyses. (user)
