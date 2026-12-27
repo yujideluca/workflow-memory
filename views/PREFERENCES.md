@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2026-12-27 from 2968 events. Do not edit: record changes as events.
+Generated 2026-12-27 from 2976 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -261,3 +261,8 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [global] kachinsky.wiki-in-workflow: Kachinsky, Giovanni 2026-12-26: the information of the game that matters to players is stored in the game's wiki (data/wiki.json) as part of the workflow: every change of rules, units, modes or commands updates the wiki pages in the same work, checked by the gate (KA-172). (user)
 - [global] ralexandria.web-questions-self: Ralexandria (Giovanni 2026-12-26, to the questions 'may internet steps restart after refusals by three sites, is the Commons api.php allowed': 'das sollen sie selbst lösen. das ist nicht schwierig'): questions about web access (which route, whether steps go on after a site refused) are decided by the steering session and written into docs/DECISIONS-FOR-GIOVANNI.md, not put to him. Claude's reading: this does not allow going around a block at the refusing site itself. (user)
 - [global] cpu.shared-slots: All sessions on the laptop share the CPU threads (Giovanni 2026-12-26): start every heavy process (simulations, training, test suites, builds) as 'cpu-run CMD', one call per single-threaded process inside parallel loops; multi-threaded jobs as 'cpu-run -n K CMD' (emulator: -n 4). Do not set your own parallel job count below the thread count to be polite; cpu-run does the sharing. 'cpu-run --status' shows the holders. (user)
+- [global] kachinsky.boss-once: Kachinsky, Giovanni 2026-12-26: a boss appears at most once per run. After a defeat there is no shop. (user)
+- [global] kachinsky.any-two-stations: Kachinsky, Giovanni 2026-12-26: units that need a second station stay available with ANY two stations, no matter which; never tie cards to one particular station. (user)
+- [global] kachinsky.attacks-do-not-push: Kachinsky, Giovanni 2026-12-26: attacking does normally not move units, however many attack a large one; only an effect that says so pushes. (user)
+- [global] kachinsky.menus-90: Kachinsky, Giovanni 2026-12-26: menu screens use 90 % of the screen, at every window size. (user)
+- [global] kachinsky.fluid-movement: Kachinsky, Giovanni 2026-12-26 (said twice): units must feel as fluid and controllable as in Battle Aces. Measured there: units obey at once, only their looks (turning, legs, recoil) take time; never add acceleration or turning before walking. One change of feel at a time, judged by Giovanni playing. Guesses and learning are left to Claude; study: docs/2026-12-27-movement-study.md in the repository. (user)
