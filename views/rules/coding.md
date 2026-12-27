@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-12-27 from 2979 events. Do not edit: record changes as events.
+Generated 2026-12-27 from 2980 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -19,6 +19,7 @@ starting, designing or changing code; choosing tools
 - [hooks.stop-output] Claude Code Stop hooks (checked in the hooks reference 2026-11-18): all Stop hooks start in parallel, so the wait is the slowest one, not the sum. Plain text printed with exit 0 reaches neither the assistant nor the screen; to tell Giovanni use JSON {"systemMessage": ...}; only a blocking answer (exit 2) reaches the assistant. A hook that times out is cancelled with no message. (#5e947f)
 - [kachinsky.any-two-stations] Kachinsky, Giovanni 2026-12-26: units that need a second station stay available with ANY two stations, no matter which; never tie cards to one particular station. (#077afb)
 - [kachinsky.attacks-do-not-push] Kachinsky, Giovanni 2026-12-26: attacking does normally not move units, however many attack a large one; only an effect that says so pushes. (#47413b)
+- [kachinsky.balance-not-only-cost] Kachinsky, Giovanni 2026-12-27: changing the cost is not the answer to every balance problem. Analyse each unit by itself: check the mathematical model and in which situations it was too weak or too strong, then change what causes it, often its values or how it behaves. Raising costs everywhere makes the game slow because all units become too dear. (#3aa483)
 - [kachinsky.battle-end] Kachinsky, Giovanni 2026-12-24: destroying the main station alone does not win. A battle is won when the opponent gives up because it calculates that it cannot win any more, when ALL structures of the other side are destroyed, or when 3 minutes after the target time a side has more structures. Main stations no longer crumble. (#741a5d)
 - [kachinsky.battle-length] Kachinsky battle length, Giovanni 2026-12-23: the target minutes of F20 stay as they are, because battles that are too quick leave no time for macro (economy and expanding). Do not propose shorter battles or runs again until the game is more mature. (#a93072)
 - [kachinsky.boss-once] Kachinsky, Giovanni 2026-12-26: a boss appears at most once per run. After a defeat there is no shop. (#6a1197)
