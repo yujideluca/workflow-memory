@@ -1,6 +1,6 @@
 # Rules tagged device
 
-Generated 2026-12-29 from 3035 events. Do not edit: record changes as events.
+Generated 2026-12-29 from 3036 events. Do not edit: record changes as events.
 
 phone, adb, browser, Telegram
 

@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-12-29 from 3035 events. Do not edit: record changes as events.
+Generated 2026-12-29 from 3036 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -41,6 +41,7 @@ starting, designing or changing code; choosing tools
 - [kachinsky.random-opponents-healing] Kachinsky, Giovanni 2026-12-24: opponents are random from run to run, never always the same ones. Healing is like negative damage: a healing unit near a hurt ally walks there by itself and heals, and the healing is clearly visible. (#dc238f)
 - [kachinsky.rapid-fire] Kachinsky, Giovanni 2026-12-24 (his meaning, video YrrjM9GAYsM): rapid fire = the key of a point-and-click ability counts at the same time as the left click on the target, and holding it repeats at the mouse, when rapid fire is switched on for that ability. It is not merely key repeat. Mouse actions have fields in the keys menu too, and every command can go on any mouse button. (#67255f)
 - [kachinsky.robots-edgy] Kachinsky, Giovanni 2026-12-28 (after seeing the first eight rounded machines: 'Diese Einheiten sehen geschmacklos aus'): the robots must be edgy like the machines of Gundam and Evangelion: angular armour, lean menacing bodies, narrow glowing eyes; never round toy robots with dot eyes and chunky feet. All other references (Medabots, Mega Man Star Force, Battle Network) stay as sources of ideas for functions. Designs stay original. (#563bfc)
+- [kachinsky.room-for-stations] Kachinsky fields: the map must fit its structures and units: a station with its robot places, and every unit, has enough free ground; nothing is drawn over it (Giovanni 2026-12-29) (#9c961c)
 - [kachinsky.simulations-silent] Kachinsky, Giovanni 2026-12-25 ('schalten die Simulationen stumm'): simulations and test runs of the game started by Claude never make a sound: godot with --audio-driver Dummy, and the tools that open a window mute the main bus. (#5a3b97)
 - [kachinsky.wiki-in-workflow] Kachinsky, Giovanni 2026-12-26: the information of the game that matters to players is stored in the game's wiki (data/wiki.json) as part of the workflow: every change of rules, units, modes or commands updates the wiki pages in the same work, checked by the gate (KA-172). (#104e29)
 - [matcher.hardware] Radiology matcher (2026-10-29): the engine and the statistical analysis must use multithreading and the GPU for calculation when the hardware supports it, with a CPU fallback giving the same results. Recorded in ADR-0002 amendment, CLAUDE.md principle 9 and docs/modelling-directives.md section 3b; requirement EN-2 is added with its test in the first engine commit. (#305e74)
