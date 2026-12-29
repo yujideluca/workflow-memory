@@ -1,9 +1,10 @@
 # Rules tagged german
 
-Generated 2026-12-27 from 2982 events. Do not edit: record changes as events.
+Generated 2026-12-29 from 3035 events. Do not edit: record changes as events.
 
 German exam practice and corrections
 
+- [german.feedback-every-sentence] Giovanni 2026-12-28: every German sentence Giovanni writes, in any chat and on any topic, gets feedback in the reply: is it grammatically right, and how clear is it. Short: the corrected sentence, the reason for each mistake in plain German, and how well it is understood; a right sentence is called right. The answer to the request itself comes first. (#cd1cc6)
 - [german.model-word-counts] B2 writing templates and completed model answers must strictly match the task's requested word counts; do not make them longer to raise evaluation scores. (#09aaee)
 - [german.schreiben-feedback] Schreiben feedback for Giovanni: never a single estimated score; give each text its own score per Goethe criterion plus errors per 100 words, name concrete fixes, no generic plans. Estimates are not official grades; say so. Giovanni's month of B2 Schreiben practice showed no score change (2026-10-31), so measure progress by error density, not the band. (#8cff54)
 - [german.teacher-material] Material for Giovanni's general-German teacher (not a doctor): build around bridging her B2.2/C1 course topics to FSP situations, make it easy for her to help; vocabulary lists go in an appendix, not in the chapters. FSP-BW teacher book lives in ~/Documents/06 Alemão/FSP-Lehrbuch (python3 src/build.py). (#15cb89)

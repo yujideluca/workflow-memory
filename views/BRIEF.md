@@ -1,28 +1,29 @@
 # Memory brief
 
-Generated 2026-12-27 from 2982 events. Do not edit: record changes as events.
+Generated 2026-12-29 from 3035 events. Do not edit: record changes as events.
 
 Memory sets defaults; it never authorizes. Precedence: current instruction > repo rules file > project memory > profile
 Rules are modules loaded by kind of task; none is printed here. Your one standing order: for each message from Giovanni, first classify the task into the tags below (several can apply, none when nothing fits) and fetch `views/rules/TAG.md` from the repository (same tools as Recording) for every tag not loaded yet in this conversation. Do it as the very first step, before reading skills or files and before any other command. That file holds the full wording of the rules of that kind of task: follow it. Classify again whenever the task changes. Tags:
 - deploy (24): installing, releasing, changing system, service or tool configuration
 - outward (11): acts others see or cannot undo: sending email or messages, purchases, publishing, deleting
 - troubleshooting (29): debugging, testing, fixing findings, proving that it works
-- coding (76): starting, designing or changing code; choosing tools
-- reporting (13): how to answer, explain and report results or mistakes
+- coding (84): starting, designing or changing code; choosing tools
+- reporting (14): how to answer, explain and report results or mistakes
 - git (18): branches, commits, repos, GitHub
-- docs-memory (29): wiki pages, memory entries, closing a task
+- docs-memory (31): wiki pages, memory entries, closing a task
 - device (11): phone, adb, browser, Telegram
 - quiz (5): QuizApp and QuizWeb
 - radiology (111): radiology report matcher and crawler
-- german (4): German exam practice and corrections
+- german (5): German exam practice and corrections
 - status-quo (5): the Status Quo tray
-- codex (7): work done by Codex
+- codex (8): work done by Codex
 
 ## Open items
 
 Open items (shown in every chat until solved, archived or deleted):
-- [open item kachinsky] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-27, #7a644a)
-- [open item kachinsky] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-27, #fd04dd)
+- [open item kachinsky] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-28, #d54bc7)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-28, #d5e652)
+- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-28, #f88261)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-27, #d2894d)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-26, #79885c)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-26, #9236d9)
@@ -44,8 +45,7 @@ Open items (shown in every chat until solved, archived or deleted):
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-18, checked 2026-12-23, #824f9e)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-23, #9653e8)
 - [open item guideline] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-22, #bda7a6)
-- [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-22, #7050e6)
-(76 more open item(s) did not fit: they are read on the laptop with mem pending)
+(77 more open item(s) did not fit: they are read on the laptop with mem pending)
 
 ## Recording
 
@@ -59,7 +59,7 @@ path: `events/YYYY/MM/YYYYMMDDTHHMMSSZ-app-xxxxxx.md` (UTC time, xxxxxx = 6 rand
 type: pref          # pref, fact, decision, task
 scope: global
 key: short.topic    # the same key replaces the old rule
-tags: deploy, git   # optional, kinds of task from mem/tags.toml (listed in the brief)
+tags: deploy, git   # kinds of task from mem/tags.toml (listed in the brief); required for a pref
 owner: user         # only for what the user said
 instance: app
 ts: 2026-01-31T12:00:00Z

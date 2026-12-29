@@ -1,10 +1,11 @@
 # Rules tagged reporting
 
-Generated 2026-12-27 from 2982 events. Do not edit: record changes as events.
+Generated 2026-12-29 from 3035 events. Do not edit: record changes as events.
 
 how to answer, explain and report results or mistakes
 
 - [documents.scan-format] When asked to scan identity documents from photos, isolate only the document, correct perspective and lighting, and deliver clean document-only PDFs without added titles, headers, footers or surrounding background. Preserve original content. (#be9d73)
+- [german.feedback-every-sentence] Giovanni 2026-12-28: every German sentence Giovanni writes, in any chat and on any topic, gets feedback in the reply: is it grammatically right, and how clear is it. Short: the corrected sentence, the reason for each mistake in plain German, and how well it is understood; a right sentence is called right. The answer to the request itself comes first. (#cd1cc6)
 - [language.reply] Giovanni writes in English or Portuguese: answer in the language of the message. Use they/them for Giovanni. (#2c5ec0)
 - [person.profile] Giovanni is a pre-hospital emergency physician in Brazil, preparing the Goethe B2 exam (Nov 2026) and the FSP to work in Germany. (#1e6f53)
 - [person.schedule] Giovanni's week (2026-11-10): Sat 07-07h airport shift (24h), Sun 19-07h and Tue 19-07h ambulance shifts, German class Mon 16:30-18:30 and Thu 14:30-16:30, groceries Wed morning, friends Fri night. Studies on non-work days; works well from 2 h after waking. Uses Google Calendar and phone alarms. Writing (Schreiben) is the weakest German skill; biggest fear is failing the FSP and Kenntnisprüfung (KP). Radiology matcher is for the CV/portfolio and a possible product; leisure projects are not to be cut. (#53028d)

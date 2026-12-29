@@ -1,10 +1,11 @@
 # Rules tagged codex
 
-Generated 2026-12-27 from 2982 events. Do not edit: record changes as events.
+Generated 2026-12-29 from 3035 events. Do not edit: record changes as events.
 
 work done by Codex
 
 - [codex.batch-hooks-off] Batch codex exec calls must pass -c features.codex_hooks=false: otherwise Giovanni's interactive Codex hooks (memory brief, mem rules, stop checks) run inside every call and cost tokens (found 2026-11-08). Also close stdin (</dev/null) when the prompt is an argument, or codex exec waits forever. analysis/morph_audit.codex_cmd has it; analysis/morph_tags.run_codex still lacks it (fix after T2 finishes). (#9e3b23)
+- [codex.images-allowed] Giovanni 2026-12-28 ('Sie können mein ChatGPT-Konto nutzen, um Bilder mit diesen Konzepten zu bauen'): their ChatGPT account may be used through codex exec to generate concept pictures for Kachinsky. This is an exception to codex.retired for pictures only. Works with -m gpt-6-luna (the default model of the config is refused for the account). (#2b81ee)
 - [codex.retired] Giovanni 2026-11-22: Codex is never used again (no ChatGPT subscription any more). Wherever a step would have gone to Codex (second-model checks, batch writing, tagging), use another Claude instance instead: headless claude -p or a subagent, on the cheapest model that can do the step, and a different model from the writer when the step is a second-model check. (#3a5f1e)
 - [codex.run-discipline] Prompts for Codex sessions that run long tuning jobs must require: finish code and gate first, then freeze every file the run hashes until the run ends; one real run at a time, checked with lslocks/pgrep before launching or killing; tests never touch the real lock, data or jobs paths; never claim a run state without reading ledger, job file and process list. Lesson 2026-11-08: V3t edited its code mid-run, both English audits were consumed and discarded, a duplicate launch waited on the lock. (#1cf4f8)
 - [documents.scan-format] When asked to scan identity documents from photos, isolate only the document, correct perspective and lighting, and deliver clean document-only PDFs without added titles, headers, footers or surrounding background. Preserve original content. (#be9d73)
