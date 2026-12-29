@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2026-12-29 from 3046 events. Do not edit: record changes as events.
+Generated 2026-12-29 from 3047 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -295,3 +295,4 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [global] kachinsky.table-is-balatro: Giovanni 2026-12-29: the field Green Table looked like a random casino; it must read as a reference to Balatro itself (its swirling background, odd joker cards, card effects, screen look), not to casinos in general. (user)
 - [global] kachinsky.endless-days: Giovanni 2026-12-29: a run of Kachinsky has endless days. Small opponents are fought on the plain fields from before the references, at random old Hollow or old Yard; the themed fields are for boss fights; the bosses are the pro-player AIs. Surviving 5 days wins the run; one may go on, the boss gets stronger each day. All units and opponents are balanced for day 1 so far. Every day has a Balatro-style shop: for now upgrades and units, later player abilities, unit abilities and structures. (user)
 - [global] kachinsky.days-rules: Giovanni 2026-12-29 (rules of the endless days): the four old bosses and their giant machines were only a proof of concept and go. Shop after every battle. Bosses always play as cleverly as possible on every day; their units get stronger each day; day 1 they have as many unit kinds as the player, then one more per day, each fitting their fighting style. After a defeat: shop, then once more against the same opponent. Money: 50 + 25 x day number per day, 25 per small opponent, 50 per boss. (user)
+- [global] kachinsky.small-opponents-teach: Giovanni 2026-12-29: every small opponent of Kachinsky very clearly trains ONE aspect of real-time strategy; together they teach the player how to play RTS without words, by the situation alone. (user)

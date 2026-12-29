@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-12-29 from 3046 events. Do not edit: record changes as events.
+Generated 2026-12-29 from 3047 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -50,6 +50,7 @@ starting, designing or changing code; choosing tools
 - [kachinsky.room-main-second] Kachinsky fields: enough room in and between first and second station, an army walking through is never penned in; model StarCraft II (Giovanni 2026-12-29) (#fd558d)
 - [kachinsky.simulations-silent] Kachinsky, Giovanni 2026-12-25 ('schalten die Simulationen stumm'): simulations and test runs of the game started by Claude never make a sound: godot with --audio-driver Dummy, and the tools that open a window mute the main bus. (#5a3b97)
 - [kachinsky.sizes-by-hp] Kachinsky units: light, medium and heavy units have clearly different sizes; within a class the size follows the hit points (Giovanni 2026-12-29) (#773c1e)
+- [kachinsky.small-opponents-teach] Giovanni 2026-12-29: every small opponent of Kachinsky very clearly trains ONE aspect of real-time strategy; together they teach the player how to play RTS without words, by the situation alone. (#794f1a)
 - [kachinsky.table-is-balatro] Giovanni 2026-12-29: the field Green Table looked like a random casino; it must read as a reference to Balatro itself (its swirling background, odd joker cards, card effects, screen look), not to casinos in general. (#aa87c5)
 - [kachinsky.wiki-in-workflow] Kachinsky, Giovanni 2026-12-26: the information of the game that matters to players is stored in the game's wiki (data/wiki.json) as part of the workflow: every change of rules, units, modes or commands updates the wiki pages in the same work, checked by the gate (KA-172). (#104e29)
 - [matcher.hardware] Radiology matcher (2026-10-29): the engine and the statistical analysis must use multithreading and the GPU for calculation when the hardware supports it, with a CPU fallback giving the same results. Recorded in ADR-0002 amendment, CLAUDE.md principle 9 and docs/modelling-directives.md section 3b; requirement EN-2 is added with its test in the first engine commit. (#305e74)
