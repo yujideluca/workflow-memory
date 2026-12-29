@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-12-29 from 3041 events. Do not edit: record changes as events.
+Generated 2026-12-29 from 3042 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -33,6 +33,7 @@ starting, designing or changing code; choosing tools
 - [kachinsky.controls-sc2] Kachinsky, Giovanni 2026-12-23: general controls that many real-time strategy games share (cancel with Escape, groups, patrol, follow, selection and so on) work as in StarCraft 2; when unsure how a general control should behave, take StarCraft 2's behaviour instead of asking. Card and upgrade keys stay as confirmed. (#dbac0b)
 - [kachinsky.every-command-own-field] Kachinsky, Giovanni 2026-12-24 (said at least four times since 2026-12-22): EVERY command has its own field in the keys menu, both going to a view AND saving it, both selecting a group AND adding, replacing and taking over. No command may hang on another command's key plus a fixed Ctrl, Shift or Alt. Reference is the command list of a StarCraft 2 key file, not the default keys. A new command is an action in run/keymap.gd at once. (#d06af3)
 - [kachinsky.fields-many-ways] Kachinsky, Giovanni 2026-12-28 (on the first themed Hollow and Yard): maps must not look pale and must not be open fields. Each map needs several different ways that are strategic (chokepoints, side ways, short risky against long safe) and a more complicated look. (#91320c)
+- [kachinsky.fields-not-slop] Giovanni 2026-12-29: the Kachinsky fields look like AI slop: how the concepts are laid out on the maps is good, but the result is ugly. Keep the arrangement, rework the execution (art direction), judge real game pictures by eye before showing them. (#d93b55)
 - [kachinsky.fields-ways-aoe4-sc2] Kachinsky, Giovanni 2026-12-28 ('Nehmen Sie Inspiration für die Wege von AoE-4- und SC2-Karten'): the ways of the fields take their principles from competitive maps of Age of Empires 4 and StarCraft 2 (never a copied map), and every field stays point symmetric: turned upside down (180 degrees) it is the same, like Hollow and Yard. (#a89751)
 - [kachinsky.fields-wide-enough] Kachinsky, Giovanni 2026-12-28: the ways of the fields must not be too narrow, because that hampers ground fights and strengthens flying units; a narrow place may happen now and then, not everywhere. Widths follow combat theory of real-time strategy (front width, how many can shoot at once) and measured battles, not taste. (#af4773)
 - [kachinsky.fluid-movement] Kachinsky, Giovanni 2026-12-26 (said twice): units must feel as fluid and controllable as in Battle Aces. Measured there: units obey at once, only their looks (turning, legs, recoil) take time; never add acceleration or turning before walking. One change of feel at a time, judged by Giovanni playing. Guesses and learning are left to Claude; study: docs/2026-12-27-movement-study.md in the repository. (#28912f)
