@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-12-29 from 3050 events. Do not edit: record changes as events.
+Generated 2026-12-29 from 3051 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -42,6 +42,7 @@ starting, designing or changing code; choosing tools
 - [kachinsky.fluid-movement] Kachinsky, Giovanni 2026-12-26 (said twice): units must feel as fluid and controllable as in Battle Aces. Measured there: units obey at once, only their looks (turning, legs, recoil) take time; never add acceleration or turning before walking. One change of feel at a time, judged by Giovanni playing. Guesses and learning are left to Claude; study: docs/2026-12-27-movement-study.md in the repository. (#28912f)
 - [kachinsky.groups-layers] Kachinsky, Giovanni 2026-12-24: a double press on a control group moves the view to where most of its units are. Structures in a group are layers; the switch command changes the top one (like Ctrl+Tab in a browser) and the double press looks at the top layer. (#2a7aa1)
 - [kachinsky.implications-before-change] Kachinsky, Giovanni 2026-12-27: before any balance change is put into the game, think through the implications of its consequences (what follows from what follows: player habits, decks, other units, pace, learning, later changes), by the main session and the other instances, and show them to Giovanni. The implications of a measure are the essence of what is implemented; numbers alone do not justify it. (#8ddeee)
+- [kachinsky.light-on-machine] Giovanni 2026-12-29: Kachinsky shall use little RAM and CPU: better code and simpler 3D models that look as good as now; 2D pictures only if they do not cost too much RAM. (#0ef4b5)
 - [kachinsky.menus-90] Kachinsky, Giovanni 2026-12-26: menu screens use 90 % of the screen, at every window size. (#5080f5)
 - [kachinsky.nineteen-teachers] Giovanni 2026-12-29: ten more small opponents with the same concept (each teaches one part of RTS without words), so 19 in all. (#087c9b)
 - [kachinsky.no-caps] Giovanni 2026-12-29: battles of Kachinsky have no maximum number of units and no maximum number of stations. (#a34a2b)
