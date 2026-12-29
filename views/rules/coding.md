@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-12-29 from 3051 events. Do not edit: record changes as events.
+Generated 2026-12-29 from 3053 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -34,6 +34,7 @@ starting, designing or changing code; choosing tools
 - [kachinsky.days-rules] Giovanni 2026-12-29 (rules of the endless days): the four old bosses and their giant machines were only a proof of concept and go. Shop after every battle. Bosses always play as cleverly as possible on every day; their units get stronger each day; day 1 they have as many unit kinds as the player, then one more per day, each fitting their fighting style. After a defeat: shop, then once more against the same opponent. Money: 50 + 25 x day number per day, 25 per small opponent, 50 per boss. (#c48ad5)
 - [kachinsky.endless-days] Giovanni 2026-12-29: a run of Kachinsky has endless days. Small opponents are fought on the plain fields from before the references, at random old Hollow or old Yard; the themed fields are for boss fights; the bosses are the pro-player AIs. Surviving 5 days wins the run; one may go on, the boss gets stronger each day. All units and opponents are balanced for day 1 so far. Every day has a Balatro-style shop: for now upgrades and units, later player abilities, unit abilities and structures. (#4b8b33)
 - [kachinsky.every-command-own-field] Kachinsky, Giovanni 2026-12-24 (said at least four times since 2026-12-22): EVERY command has its own field in the keys menu, both going to a view AND saving it, both selecting a group AND adding, replacing and taking over. No command may hang on another command's key plus a fixed Ctrl, Shift or Alt. Reference is the command list of a StarCraft 2 key file, not the default keys. A new command is an action in run/keymap.gd at once. (#d06af3)
+- [kachinsky.field-style-anime-pixel] Giovanni 2026-12-29: all Kachinsky fields are drawn as pixel art in an anime manner (style C of the three pilots, with the bold flat shades, hard shadows and ink of style A). (#f88f72)
 - [kachinsky.fields-many-ways] Kachinsky, Giovanni 2026-12-28 (on the first themed Hollow and Yard): maps must not look pale and must not be open fields. Each map needs several different ways that are strategic (chokepoints, side ways, short risky against long safe) and a more complicated look. (#91320c)
 - [kachinsky.fields-not-slop] Giovanni 2026-12-29: the Kachinsky fields look like AI slop: how the concepts are laid out on the maps is good, but the result is ugly. Keep the arrangement, rework the execution (art direction), judge real game pictures by eye before showing them. (#d93b55)
 - [kachinsky.fields-theme-palette] Giovanni 2026-12-29: each Kachinsky field follows the colour palette of the work that inspired it; some fields used primary colours (pure red, blue, yellow, green) too much. Take palettes from measured pictures of the work, mixed tones first, pure colours only as small accents. (#a68346)
@@ -44,6 +45,7 @@ starting, designing or changing code; choosing tools
 - [kachinsky.implications-before-change] Kachinsky, Giovanni 2026-12-27: before any balance change is put into the game, think through the implications of its consequences (what follows from what follows: player habits, decks, other units, pace, learning, later changes), by the main session and the other instances, and show them to Giovanni. The implications of a measure are the essence of what is implemented; numbers alone do not justify it. (#8ddeee)
 - [kachinsky.light-on-machine] Giovanni 2026-12-29: Kachinsky shall use little RAM and CPU: better code and simpler 3D models that look as good as now; 2D pictures only if they do not cost too much RAM. (#0ef4b5)
 - [kachinsky.menus-90] Kachinsky, Giovanni 2026-12-26: menu screens use 90 % of the screen, at every window size. (#5080f5)
+- [kachinsky.nine-start-decks] Giovanni 2026-12-29: nine start decks of 3 units each, recalling StarCraft 2 styles: mass reaper, marine medvac, terran mech, mass blink stalker, mass zealot, ling bane muta, roach ravager, mass hydra (eight named; the ninth is open). (#810354)
 - [kachinsky.nineteen-teachers] Giovanni 2026-12-29: ten more small opponents with the same concept (each teaches one part of RTS without words), so 19 in all. (#087c9b)
 - [kachinsky.no-caps] Giovanni 2026-12-29: battles of Kachinsky have no maximum number of units and no maximum number of stations. (#a34a2b)
 - [kachinsky.procedural-fields] Giovanni 2026-12-29: Kachinsky gets procedurally made fields, built on the principles of the generated maps of Age of Empires IV (study them); the field grows with each day. (#33a9f9)
