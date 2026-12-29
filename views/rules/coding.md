@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-12-29 from 3049 events. Do not edit: record changes as events.
+Generated 2026-12-29 from 3050 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -44,6 +44,7 @@ starting, designing or changing code; choosing tools
 - [kachinsky.implications-before-change] Kachinsky, Giovanni 2026-12-27: before any balance change is put into the game, think through the implications of its consequences (what follows from what follows: player habits, decks, other units, pace, learning, later changes), by the main session and the other instances, and show them to Giovanni. The implications of a measure are the essence of what is implemented; numbers alone do not justify it. (#8ddeee)
 - [kachinsky.menus-90] Kachinsky, Giovanni 2026-12-26: menu screens use 90 % of the screen, at every window size. (#5080f5)
 - [kachinsky.nineteen-teachers] Giovanni 2026-12-29: ten more small opponents with the same concept (each teaches one part of RTS without words), so 19 in all. (#087c9b)
+- [kachinsky.no-caps] Giovanni 2026-12-29: battles of Kachinsky have no maximum number of units and no maximum number of stations. (#a34a2b)
 - [kachinsky.procedural-fields] Giovanni 2026-12-29: Kachinsky gets procedurally made fields, built on the principles of the generated maps of Age of Empires IV (study them); the field grows with each day. (#33a9f9)
 - [kachinsky.random-opponents-healing] Kachinsky, Giovanni 2026-12-24: opponents are random from run to run, never always the same ones. Healing is like negative damage: a healing unit near a hurt ally walks there by itself and heals, and the healing is clearly visible. (#dc238f)
 - [kachinsky.rapid-fire] Kachinsky, Giovanni 2026-12-24 (his meaning, video YrrjM9GAYsM): rapid fire = the key of a point-and-click ability counts at the same time as the left click on the target, and holding it repeats at the mouse, when rapid fire is switched on for that ability. It is not merely key repeat. Mouse actions have fields in the keys menu too, and every command can go on any mouse button. (#67255f)

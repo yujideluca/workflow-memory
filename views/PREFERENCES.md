@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2026-12-29 from 3049 events. Do not edit: record changes as events.
+Generated 2026-12-29 from 3050 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -298,3 +298,4 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [global] kachinsky.small-opponents-teach: Giovanni 2026-12-29: every small opponent of Kachinsky very clearly trains ONE aspect of real-time strategy; together they teach the player how to play RTS without words, by the situation alone. (user)
 - [global] kachinsky.nineteen-teachers: Giovanni 2026-12-29: ten more small opponents with the same concept (each teaches one part of RTS without words), so 19 in all. (user)
 - [global] kachinsky.procedural-fields: Giovanni 2026-12-29: Kachinsky gets procedurally made fields, built on the principles of the generated maps of Age of Empires IV (study them); the field grows with each day. (user)
+- [global] kachinsky.no-caps: Giovanni 2026-12-29: battles of Kachinsky have no maximum number of units and no maximum number of stations. (user)
