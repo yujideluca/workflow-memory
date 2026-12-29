@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2026-12-29 from 3036 events. Do not edit: record changes as events.
+Generated 2026-12-29 from 3039 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -287,3 +287,6 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [global] kachinsky.company-themes: Kachinsky, Giovanni 2026-12-28: every company has its own visual theme for its robots: Spark like Evangelion and Mega Man Star Force; Anvil (Giovanni wrote 'slab') like Gundam and Mega Man Battle Network; Longview like Medabots and Mega Man Star Force. The edgy quality of the first eight robots was approved as very good; designs stay original. (user)
 - [global] kachinsky.balance-mobility: Balance of Kachinsky units: speed and mobility (stutter step, kiting, chasing small fast units) are balance levers beside damage, health and cost; do not only make units stronger. A fast ranged unit is worth more in a moving player's hands than a standing fight shows. (user)
 - [global] kachinsky.room-for-stations: Kachinsky fields: the map must fit its structures and units: a station with its robot places, and every unit, has enough free ground; nothing is drawn over it (Giovanni 2026-12-29) (user)
+- [global] kachinsky.clear-references: Kachinsky fields: each map shows clear, large references to the work that inspired it, so that one notices it at once; own designs, no copied character or logo (Giovanni 2026-12-29) (user)
+- [global] kachinsky.sizes-by-hp: Kachinsky units: light, medium and heavy units have clearly different sizes; within a class the size follows the hit points (Giovanni 2026-12-29) (user)
+- [global] kachinsky.room-main-second: Kachinsky fields: enough room in and between first and second station, an army walking through is never penned in; model StarCraft II (Giovanni 2026-12-29) (user)
