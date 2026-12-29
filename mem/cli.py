@@ -71,6 +71,9 @@ def _write(root, now, kind, text="", scope="global", key=None, owner="agent",
     if kind in kinds:
         e["sealed"] = True  # whatever other options were given: what cannot be sealed is refused
     why = validate.check_event(e, now)
+    if kind == "pref" and owner == "user" and not tag_list:  # ADR-0011: an untagged user rule is reached by no tag
+        why.append("a rule of the user needs at least one tag (--tags), or no `mem rules TAG` ever loads it; "
+                   f"tags: {', '.join(t for t in tags.vocabulary() if t != tags.ALWAYS)}")
     if e.get("sealed") and key:
         why.append(f"a {kind} is private here: drop --key, or record it as a fact, which is public")
     if e.get("sealed") and not ev.can_seal():
@@ -189,7 +192,8 @@ def _command(argv, stdin):
                 replaces = [prev[-1]["id"]]
         tag_list = _tag_arg(a.tags)
         if tag_list is None:  # a replacement keeps the tags it replaces, copied now so reading stays order-free
-            old = [e for e in active if e["id"] in replaces or core.ref(e["id"]) in replaces]
+            old = [e for e in active if e["id"] in replaces or core.ref(e["id"]) in replaces] or [
+                e for e in active if a.key and e["scope"] == a.scope and e["key"] == a.key][-1:]  # same text again
             tag_list = tags.of(old[0]) if old and old[0].get("tags") is not None else None
         return _write(root, now, a.type, text, a.scope, a.key, a.owner, instance, supersedes=replaces,
                       tag_list=tag_list)

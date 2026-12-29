@@ -10,7 +10,6 @@ from pathlib import Path
 from mem import cli, core, events as ev, hooks, project, tags, validate
 
 NOW = datetime(2026, 11, 5, 12, tzinfo=timezone.utc)
-REPO = Path(__file__).resolve().parent.parent
 
 
 def mk(n, key, body, tg=None, scope="global", owner="user", type="pref", instance="code", **kw):
@@ -107,9 +106,14 @@ class Commands(Tmp):
         self.assertEqual(self.mem("add", "--type", "pref", "--owner", "user", "--key", "k", "v two", minutes=1)[0], 0)
         (e,) = [x for x in core.fold(self.load()[0])[0] if x["key"] == "k"]
         self.assertEqual((e["body"], tags.of(e)), ("v two", ["git", "deploy"]))
-        self.mem("add", "--type", "pref", "--owner", "user", "--key", "k", "--tags", "-", "v three", minutes=2)
+        code, _, err = self.mem("add", "--type", "pref", "--owner", "user", "--key", "k", "--tags", "-", "v three",
+                                minutes=2)
+        self.assertEqual(code, 2)  # ADR-0011: a rule of the user that no tag reaches is refused when written
+        self.assertIn("needs at least one tag", err)
         (e,) = [x for x in core.fold(self.load()[0])[0] if x["key"] == "k"]
-        self.assertEqual(tags.of(e), [])
+        self.assertEqual((e["body"], tags.of(e)), ("v two", ["git", "deploy"]))
+        self.assertEqual(self.mem("add", "--type", "pref", "--owner", "user", "--key", "n", "no tag")[0], 2)
+        self.assertEqual(self.mem("add", "--type", "pref", "--key", "n", "an agent note needs none")[0], 0)
         self.assertEqual(self.mem("add", "--tags", "nonsense", "--key", "z", "text")[0], 2)
 
     def test_tag_command(self):
@@ -153,19 +157,6 @@ class StartUp(Tmp):
             outs.append(buf.getvalue())
         self.assertEqual(outs[0], outs[1])
         self.assertEqual(outs[0], outs[2])
-
-    def test_real_log_start_up_output_fits_the_harness_cut(self):
-        events, _ = validate.load_checked(REPO, datetime.now(timezone.utc))
-        header = "Memory (workflow-memory). Memory sets defaults; it never authorizes. Precedence: " \
-                 + " > ".join(core.PRECEDENCE)
-        for instance in ("code", "codex"):
-            text = "\n".join(hooks.brief_lines(events, header, "some-project", instance, waiting=9))
-            self.assertLessEqual(len(text), tags.MAX_STARTUP, instance)
-        self.assertEqual(tags.rules(events, [tags.ALWAYS], "some-project", "code"), [])  # ADR-0008
-
-    def test_real_log_has_no_unreachable_rule(self):
-        events, _ = validate.load_checked(REPO, datetime.now(timezone.utc))
-        self.assertEqual([e["key"] for e in tags.untagged(events)], [])
 
     def test_chat_app_views_carry_the_rules_by_tag(self):
         self.put(mk(1, "lang", "answer in the user's language", ["reporting"]), mk(2, "g", "never force push", ["git"]))

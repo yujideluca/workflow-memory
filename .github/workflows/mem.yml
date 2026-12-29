@@ -27,6 +27,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Tests
+        # code tests only; they never read the real log, so a new event cannot stop the rebuild (ADR-0011)
         run: python -m unittest discover -s tests -t .
       - name: Derive and publish
         run: |
@@ -47,6 +48,21 @@ jobs:
             git push -q && exit 0
           done
           echo "push failed" >&2; exit 1
+
+  # Checks on the real event log (tests/real_log.py, ADR-0011): an untagged rule of the user, a start-up brief past
+  # the harness cut. A separate job, like append-only, so bad data turns the run red without stopping the rebuild
+  # of the views (on 2026-12-27 one untagged rule in the Tests step blocked every rebuild for two days).
+  real-log:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Checks on the real log
+        run: python -m unittest -v tests.real_log
 
   # Fitness function for the first invariant: an event file is never edited in place (docs/adr/0002).
   # A separate job, so a violation turns the run red without stopping the views from being rebuilt.

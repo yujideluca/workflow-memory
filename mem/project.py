@@ -29,7 +29,7 @@ path: `events/YYYY/MM/YYYYMMDDTHHMMSSZ-app-xxxxxx.md` (UTC time, xxxxxx = 6 rand
 type: pref          # pref, fact, decision, task
 scope: global
 key: short.topic    # the same key replaces the old rule
-tags: deploy, git   # optional, kinds of task from mem/tags.toml (listed in the brief)
+tags: deploy, git   # kinds of task from mem/tags.toml (listed in the brief); required for a pref
 owner: user         # only for what the user said
 instance: app
 ts: 2026-01-31T12:00:00Z
