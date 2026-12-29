@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2026-12-29 from 3053 events. Do not edit: record changes as events.
+Generated 2026-12-29 from 3054 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -302,3 +302,4 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [global] kachinsky.light-on-machine: Giovanni 2026-12-29: Kachinsky shall use little RAM and CPU: better code and simpler 3D models that look as good as now; 2D pictures only if they do not cost too much RAM. (user)
 - [global] kachinsky.field-style-anime-pixel: Giovanni 2026-12-29: all Kachinsky fields are drawn as pixel art in an anime manner (style C of the three pilots, with the bold flat shades, hard shadows and ink of style A). (user)
 - [global] kachinsky.nine-start-decks: Giovanni 2026-12-29: nine start decks of 3 units each, recalling StarCraft 2 styles: mass reaper, marine medvac, terran mech, mass blink stalker, mass zealot, ling bane muta, roach ravager, mass hydra (eight named; the ninth is open). (user)
+- [global] kachinsky.ninth-deck: Giovanni 2026-12-29: the ninth start deck of Kachinsky is protoss air (void ray and phoenix style); completes kachinsky.nine-start-decks. (user)

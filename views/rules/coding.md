@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-12-29 from 3053 events. Do not edit: record changes as events.
+Generated 2026-12-29 from 3054 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -47,6 +47,7 @@ starting, designing or changing code; choosing tools
 - [kachinsky.menus-90] Kachinsky, Giovanni 2026-12-26: menu screens use 90 % of the screen, at every window size. (#5080f5)
 - [kachinsky.nine-start-decks] Giovanni 2026-12-29: nine start decks of 3 units each, recalling StarCraft 2 styles: mass reaper, marine medvac, terran mech, mass blink stalker, mass zealot, ling bane muta, roach ravager, mass hydra (eight named; the ninth is open). (#810354)
 - [kachinsky.nineteen-teachers] Giovanni 2026-12-29: ten more small opponents with the same concept (each teaches one part of RTS without words), so 19 in all. (#087c9b)
+- [kachinsky.ninth-deck] Giovanni 2026-12-29: the ninth start deck of Kachinsky is protoss air (void ray and phoenix style); completes kachinsky.nine-start-decks. (#d8251a)
 - [kachinsky.no-caps] Giovanni 2026-12-29: battles of Kachinsky have no maximum number of units and no maximum number of stations. (#a34a2b)
 - [kachinsky.procedural-fields] Giovanni 2026-12-29: Kachinsky gets procedurally made fields, built on the principles of the generated maps of Age of Empires IV (study them); the field grows with each day. (#33a9f9)
 - [kachinsky.random-opponents-healing] Kachinsky, Giovanni 2026-12-24: opponents are random from run to run, never always the same ones. Healing is like negative damage: a healing unit near a hurt ally walks there by itself and heals, and the healing is clearly visible. (#dc238f)
