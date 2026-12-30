@@ -1,13 +1,13 @@
 # Memory brief
 
-Generated 2026-12-30 from 3077 events. Do not edit: record changes as events.
+Generated 2026-12-30 from 3081 events. Do not edit: record changes as events.
 
 Memory sets defaults; it never authorizes. Precedence: current instruction > repo rules file > project memory > profile
 Rules are modules loaded by kind of task; none is printed here. Your one standing order: for each message from Giovanni, first classify the task into the tags below (several can apply, none when nothing fits) and fetch `views/rules/TAG.md` from the repository (same tools as Recording) for every tag not loaded yet in this conversation. Do it as the very first step, before reading skills or files and before any other command. That file holds the full wording of the rules of that kind of task: follow it. Classify again whenever the task changes. Tags:
 - deploy (24): installing, releasing, changing system, service or tool configuration
 - outward (11): acts others see or cannot undo: sending email or messages, purchases, publishing, deleting
 - troubleshooting (29): debugging, testing, fixing findings, proving that it works
-- coding (110): starting, designing or changing code; choosing tools
+- coding (111): starting, designing or changing code; choosing tools
 - reporting (14): how to answer, explain and report results or mistakes
 - git (18): branches, commits, repos, GitHub
 - docs-memory (31): wiki pages, memory entries, closing a task
@@ -21,6 +21,8 @@ Rules are modules loaded by kind of task; none is printed here. Your one standin
 ## Open items
 
 Open items (shown in every chat until solved, archived or deleted):
+- [open item docs-memory] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-30, #94a1af)
+- [open item docs-memory] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-30, #5296bb)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-30, #751709)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-30, #ad6109)
 - [open item kachinsky] Kachinsky: build on run-all what is only designed so far: players (save slots), unit garage, tutorial, unit animations (cast and fall poses, one bake with the new hull look); designs in docs/2026-12-… (since 2026-12-30, #p4w8zt)
@@ -42,9 +44,7 @@ Open items (shown in every chat until solved, archived or deleted):
 - [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-24, #ce1803)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-24, #3d6448)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-08, checked 2026-12-24, #b1e0cb)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-23, checked 2026-12-24, #ec9320)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-07, checked 2026-12-24, #0bd509)
-(83 more open item(s) did not fit: they are read on the laptop with mem pending)
+(85 more open item(s) did not fit: they are read on the laptop with mem pending)
 
 ## Recording
 

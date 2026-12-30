@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2026-12-30 from 3077 events. Do not edit: record changes as events.
+Generated 2026-12-30 from 3081 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -314,3 +314,4 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [project:hull] auto.b0a5c2c6c7: New commit on claude/youthful-volta-egefom: see the tip (git ls-remote), message "A boss has seven kinds of units on day 5, as KA-280 already gives (KA-461 reworded)"; merge this one instead of c99ba70. (harvester)
 - [global] kachinsky.combined-look-approved: Giovanni 2026-12-30 approved the look of combined units in Kachinsky (parts of both units joined into one machine, each half keeps its own grey, so two greys): build it for all pairs. (user)
 - [global] kachinsky.fields-sc2-pattern: Giovanni 2026-12-30: larger Kachinsky fields built from modules look better, but their layout must follow the pattern of SC2 maps exactly (homes, stations at the rim, ramps, ridges, chokes, lanes); the look stays made of parts of the approved drawings. (user)
+- [global] kachinsky.fields-half-turn: Giovanni 2026-12-30: every Kachinsky field, drawn or built from modules, must have 180-degree rotational symmetry (the same after a half turn). (user)

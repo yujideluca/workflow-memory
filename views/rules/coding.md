@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-12-30 from 3077 events. Do not edit: record changes as events.
+Generated 2026-12-30 from 3081 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -41,6 +41,7 @@ Each rule ends with the day it was recorded. Where two rules disagree, the newer
 - [kachinsky.field-look-approved] Giovanni 2026-12-30: the three trial fields Deck, Temple and Ice lab (calm futuristic pixel plateaus on the basis of StarCraft II maps) are all approved; make 20 more like them (23 in all). (#2c5fa6, 2026-12-30)
 - [kachinsky.field-templates] Giovanni 2026-12-30: all the new calm futuristic field styles (Deck, Temple, Ice lab and the 20 further ones) shall become templates for the procedural field system: the generator makes fields in these styles. (#8254e1, 2026-12-30)
 - [kachinsky.fields-from-modules] Giovanni 2026-12-30: procedurally built fields of Kachinsky must be put together like Lego from modules, which are real parts of the drawn fields Giovanni approved; a program that invents new shapes in the same colours was rejected as looking nothing like the originals. Show large pictures (two fields per picture) next to the original before building more. (#bc51d8, 2026-12-30)
+- [kachinsky.fields-half-turn] Giovanni 2026-12-30: every Kachinsky field, drawn or built from modules, must have 180-degree rotational symmetry (the same after a half turn). (#516bf5, 2026-12-30)
 - [kachinsky.fields-many-ways] Kachinsky, Giovanni 2026-12-28 (on the first themed Hollow and Yard): maps must not look pale and must not be open fields. Each map needs several different ways that are strategic (chokepoints, side ways, short risky against long safe) and a more complicated look. (#91320c, 2026-12-29)
 - [kachinsky.fields-not-slop] Giovanni 2026-12-29: the Kachinsky fields look like AI slop: how the concepts are laid out on the maps is good, but the result is ugly. Keep the arrangement, rework the execution (art direction), judge real game pictures by eye before showing them. (#d93b55, 2026-12-29)
 - [kachinsky.fields-sc2-pattern] Giovanni 2026-12-30: larger Kachinsky fields built from modules look better, but their layout must follow the pattern of SC2 maps exactly (homes, stations at the rim, ramps, ridges, chokes, lanes); the look stays made of parts of the approved drawings. (#13d282, 2026-12-30)
