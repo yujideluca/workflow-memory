@@ -195,8 +195,15 @@ def _command(argv, stdin):
             old = [e for e in active if e["id"] in replaces or core.ref(e["id"]) in replaces] or [
                 e for e in active if a.key and e["scope"] == a.scope and e["key"] == a.key][-1:]  # same text again
             tag_list = tags.of(old[0]) if old and old[0].get("tags") is not None else None
-        return _write(root, now, a.type, text, a.scope, a.key, a.owner, instance, supersedes=replaces,
+        done = _write(root, now, a.type, text, a.scope, a.key, a.owner, instance, supersedes=replaces,
                       tag_list=tag_list)
+        near = core.related(active, a.key, text, a.scope, skip=set(replaces))
+        near = [e for e in near if core.ref(e["id"]) not in replaces]
+        if done == 0 and near:  # parallel sessions: the older rule of this topic may be recorded under another key
+            print("check: these rules of the same topic may say something else; if the new rule replaces one, "
+                  f"record it with mem add --key {a.key} --supersedes REF (same text):", file=sys.stderr)
+            print("\n".join(tags.render(e) for e in near), file=sys.stderr)
+        return done
     if a.cmd == "rules":
         events, _ = validate.load_checked(root, now)
         proj = a.project or Path.cwd().name

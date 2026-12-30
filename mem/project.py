@@ -22,7 +22,7 @@ def _howto(root):
 Load the GitHub tools first (`get_file_contents`, `create_branch`, `create_or_update_file`). Then create ONE new
 file on `main` of `{repo}`; never edit an existing one.
 
-path: `events/YYYY/MM/YYYYMMDDTHHMMSSZ-app-xxxxxx.md` (UTC time, xxxxxx = 6 random characters)
+path: `events/YYYY/MM/YYYYMMDDTHHMMSSZ-app-xxxxxx.md` (UTC time, xxxxxx = 6 random characters, never one you have seen)
 
 ```
 ---
@@ -41,7 +41,8 @@ When you finish a task, report the entries that shaped your answer: a file with 
 `target: ref1, ref2` (the #codes) and one short line of text. For a wrong or outdated entry use
 `type: feedback`, `target: ref`, `signal: wrong` (or stale, helpful, not_helpful).
 Open items: `type: task`, text `what is open | check: how to verify it still applies`, optional `category: x`.
-Verify: `type: use`, `target: ref`, a line on how. Solved: `type: done`; park: `type: archive` (`reopen`
+A target is the #code as printed. A new rule that overrides an older one of another key names it:
+`supersedes: ref`. Verify: `type: use`, `target: ref`, a line on how. Solved: `type: done`; park: `type: archive` (`reopen`
 undoes it); delete: `type: forget`; each with `target: ref`.
 No secrets or contact data: such files are quarantined.
 Open items written on the laptop are encrypted and show here only as a placeholder. A file you write is not
@@ -83,7 +84,7 @@ def build(root, now, instance="app", budget=BRIEF_BUDGET):
     ])
     by_tag = {t: tags.rules(events, [t], instance=instance) for t in tags.vocabulary()}
     rule_views = {f"rules/{t}.md": "\n".join([f"# Rules tagged {t}", "", stamp, "", tags.vocabulary()[t], "",
-                                              *[tags.render(e) for e in found]]) + "\n"
+                                              tags.NEWER_WINS, "", *[tags.render(e) for e in found]]) + "\n"
                   for t, found in by_tag.items() if found and t != tags.ALWAYS}  # always is retired (ADR-0008)
     prefs = ["# Preferences in force", "", stamp, ""]
     by_id = {e["id"]: e for e in state["active"]}
@@ -110,7 +111,7 @@ def build(root, now, instance="app", budget=BRIEF_BUDGET):
                [f"{a} ~ {b}" for a, b in core.near_duplicates(events)]),
               ("Cold entries ready to compact (run `mem compact --apply`)",
                [d["body"][:100] for d in core.compaction_proposals(events, [], now, private=private)]),
-              ("Warnings", tags.warnings(events) + pend["warnings"])]
+              ("Warnings", tags.warnings(events) + pend["warnings"] + core.shared_ref_warnings(events))]
     lines = ["# Needs a decision", "", stamp, ""]
     shown = [(title, items) for title, items in review if items]
     for title, items in shown:
