@@ -121,8 +121,15 @@ def index(events, project=None, instance=None):
     return [(t, count[t], line) for t, line in vocabulary().items() if t != ALWAYS and count[t]]
 
 
+# Several sessions work on one project at once, and each records Giovanni's words under a key of its own: an older
+# rule of one topic can stay in force beside the newer one that overrides it under another key. Every rule shows the
+# day it was recorded, and every rule module says how to read two rules that disagree (ADR-0012).
+NEWER_WINS = ("Each rule ends with the day it was recorded. Where two rules disagree, the newer one is Giovanni's "
+              "current word: follow it, and record the replacement (mem add ... --supersedes REF of the older one).")
+
+
 def render(e):
-    return core._line(e, ids=True)
+    return core._line(e, ids=True)[:-1] + f", {e['ts']:%Y-%m-%d})"
 
 
 def names():

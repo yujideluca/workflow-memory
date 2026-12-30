@@ -17,3 +17,4 @@ what must stay true. An accepted ADR is never rewritten: a new decision supersed
 | [0009](0009-private-entries-encrypted.md) | Private entries are encrypted in a public repository | accepted |
 | [0010](0010-briefings-before-full-text.md) | Every memory output is a briefing first; the full text is fetched on demand | accepted |
 | [0011](0011-data-checks-never-block-the-rebuild.md) | Checks on the real log never block the rebuild; an untagged user rule is refused when written | proposed |
+| [0012](0012-parallel-sessions-of-one-project.md) | Parallel sessions of one project: older rules of a topic are shown beside newer ones, and targets resolve | proposed |

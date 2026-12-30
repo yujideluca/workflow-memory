@@ -36,6 +36,12 @@ anywhere under `events/` is read.
   entry is not recreated by the harvester from the same words.
 - Two writers giving the same key different texts within 24 hours are listed as a conflict, not merged.
 - `claim`: the earliest claim wins, ties by id.
+- A target or `supersedes` may be a full id, a short ref with or without `#`, or a rule key (its newest ruling). A
+  ref shared with control events means the one entry; a ref shared by files of one key means that rule in every
+  scope; two rulings under one ref are never guessed and are listed in REVIEW ([ADR-0012](adr/0012-parallel-sessions-of-one-project.md)).
+- Rules of one topic written by parallel sessions under different keys are not compared by the fold. Each rule line
+  shows its day, the rule modules say the newer one wins, and `mem add` names the older rules of the topic it may
+  override, so the writer records `--supersedes`.
 - Tags are part of the ruling: the same words with different tags are a new ruling; an event with no `tags` line only restates.
 
 ## Rule tags (`mem/tags.py`, `mem/tags.toml`, [ADR-0007](adr/0007-rule-tags.md), [ADR-0008](adr/0008-router-rules-as-modules.md))

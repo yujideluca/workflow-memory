@@ -29,6 +29,8 @@ CONTROL = {"feedback", "claim", "done", "forget", "use", "archive", "reopen", "r
 COLD_THRESHOLD = 0.15
 CONFLICT_WINDOW = timedelta(hours=24)
 DUP_THRESHOLD = 0.8
+RELATED_WORDS = 3   # shared words (4 letters or more) that make two rules of one topic worth comparing
+RELATED_MAX = 5
 FEEDBACK_STEP = 0.25
 FILLER = {
     "i", "eu", "always", "sempre", "usually", "geralmente", "please", "por",
@@ -54,26 +56,95 @@ def normalize(events):
     may list several targets, kept in `targets`.
     """
     unique = {e["id"]: e for e in events}
-    ends = {}
-    for i in unique:
+    ends, by_key = {}, {}
+    for i, e in unique.items():
         ends.setdefault(ref(i), []).append(i)
+        if e.get("key") and e["type"] not in CONTROL:
+            by_key.setdefault(e["key"], []).append(i)
 
-    def canon(t):
-        t = t.strip()
+    def latest(ids):
+        return max(ids, key=lambda i: (unique[i]["ts"], i))
+
+    def canon(t, when):
+        """The full ids a written target means (usually one; an unknown name is kept as written).
+
+        Writers name a target as the brief prints it ("#3f7bed"), by its short ref, or by a rule key. Parallel
+        sessions repeat short refs (the chat app picks its own six characters, the harvester names a file after its
+        text): a ref shared with control events still means the one entry it can name, and a ref shared by files of
+        one key means that rule wherever it was written.
+        """
+        t = t.strip().lstrip("#").strip()
         if t in unique:
-            return t
+            return [t]
         hit = ends.get(t, [])
-        return hit[0] if len(hit) == 1 else t
+        if len(hit) > 1:  # a target cannot mean a file written after it (a day of clock skew allowed, ADR-0006)
+            hit = [i for i in hit if unique[i]["type"] not in CONTROL and unique[i]["ts"] <= when + timedelta(days=1)]
+        keys = {unique[i].get("key") for i in hit}
+        if len(hit) > 1 and len(keys) == 1 and None not in keys:
+            by_scope = {}
+            for i in hit:
+                by_scope.setdefault(unique[i]["scope"], []).append(i)
+            picked = []
+            for ids in by_scope.values():  # the same words are one ruling, whose first file holds the line
+                texts = {tuple(norm_tokens(unique[i]["body"])) for i in ids}
+                picked.append(min(ids, key=lambda i: (unique[i]["ts"], i)) if len(texts) == 1 else latest(ids))
+            return sorted(picked)
+        if len(hit) == 1:
+            return hit
+        known = [i for i in by_key.get(t, []) if unique[i]["ts"] <= when]
+        if not hit and known:
+            return [latest(known)]  # a key names the newest ruling of that key when the target was written
+        return [t]
 
     out = []
     for e in unique.values():
         e = dict(e)
         if e.get("target"):
-            e["targets"] = [canon(p) for p in e["target"].split(",") if p.strip()]
+            e["targets"] = [i for p in e["target"].split(",") if p.strip() for i in canon(p, e["ts"])]
             e["target"] = e["targets"][0] if e["targets"] else e["target"]
-        e["supersedes"] = [canon(s) for s in e.get("supersedes", [])]
+        e["supersedes"] = [i for s in e.get("supersedes", []) for i in canon(s, e["ts"])]
         out.append(e)
     return out
+
+
+def related(active, key, text, scope="global", skip=()):
+    """Active rulings of the same topic (first part of the key) that share words with `text`: the rules a new one
+    may override. Parallel sessions record Giovanni's words under keys of their own, so a newer rule rarely names
+    the older one it replaces; the writer is shown them and decides (ADR-0012)."""
+    if not key:
+        return []
+    family = key.split(".", 1)[0] + "."
+    words = {w for w in key_tokens(text) if len(w) >= 4}
+    hits = []
+    for e in active:
+        if (e["type"] in CONTROL or e["id"] in skip or e["scope"] != scope or not e.get("key")
+                or e["key"] == key or not e["key"].startswith(family)):
+            continue
+        shared = words & {w for w in key_tokens(e["body"]) if len(w) >= 4}
+        if len(shared) >= RELATED_WORDS:
+            hits.append((len(shared), e))
+    return [e for _, e in sorted(hits, key=lambda h: (-h[0], h[1]["key"]))[:RELATED_MAX]]
+
+
+def shared_refs(events):
+    """Short refs that name more than one entry a target can point at: {ref: [ids]}.
+
+    The chat app picks the six characters of a file name itself, and parallel sessions repeat them. A ref shared by
+    two different rulings cannot be resolved, so a `use`, `done` or `forget` naming it reaches nothing.
+    """
+    unique = {e["id"]: e for e in events}
+    ends = {}
+    for i, e in unique.items():
+        if e["type"] not in CONTROL:
+            ends.setdefault(ref(i), []).append(e)
+    # the harvester names a topic's file after its key on purpose: one key under one ref is one rule, not a clash
+    return {r: sorted(e["id"] for e in es) for r, es in ends.items()
+            if len(es) > 1 and (len({e.get("key") for e in es}) > 1 or any(e.get("key") is None for e in es))}
+
+
+def shared_ref_warnings(events):
+    return [f"#{r} names {len(ids)} entries ({', '.join(ids)}): a target with this code reaches none of them; "
+            "name the full id instead" for r, ids in sorted(shared_refs(events).items())]
 
 
 def uses_from(events):
@@ -102,12 +173,13 @@ def resolve(events):
         if e["type"] in CONTROL:
             hidden.add(e["id"])
         if e["type"] in ("forget", "done"):
-            superseded.add(e.get("target"))
-        if e["type"] == "forget" and e.get("target") in unique:
-            t = unique[e["target"]]
-            tombstones.setdefault((t["scope"], t.get("key")), set()).add(
-                tuple(norm_tokens(t["body"]))
-            )
+            superseded.update(e.get("targets") or [e.get("target")])
+        for target in (e.get("targets") or [e.get("target")]) if e["type"] == "forget" else ():
+            if target in unique:
+                t = unique[target]
+                tombstones.setdefault((t["scope"], t.get("key")), set()).add(
+                    tuple(norm_tokens(t["body"]))
+                )
     latest, conflicts, evidence, proposals = {}, [], {}, []
     for e in ordered:
         if e["id"] in hidden:
