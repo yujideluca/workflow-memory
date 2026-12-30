@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2026-12-30 from 3061 events. Do not edit: record changes as events.
+Generated 2026-12-30 from 3062 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -310,3 +310,4 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [global] kachinsky.unit-middle-colour: Giovanni 2026-12-30: every Kachinsky unit has a middle colour plus a surface pattern besides the team colour; no two unit types share the same middle colour; first proposal: all from a grey gradient. Pattern like the plating of the spaceship Nostromo (Alien): the larger the unit, the denser the pattern. (user)
 - [global] kachinsky.unit-middle-colour-purpose: Giovanni 2026-12-30: purpose of the middle colours and plating of Kachinsky units: unit types must be easier to tell apart with hundreds of units on the field; this purpose decides between variants. (user)
 - [global] kachinsky.field-look: Giovanni 2026-12-30: rejected all eight anime pixel fields with landmarks as terrible. New direction: take StarCraft II maps as the basis (download them), pixelated style, not too much detail, only harmonious colour patterns, futuristic theme. Show a sample of one field before drawing the rest. (user)
+- [global] kachinsky.field-look-approved: Giovanni 2026-12-30: the three trial fields Deck, Temple and Ice lab (calm futuristic pixel plateaus on the basis of StarCraft II maps) are all approved; make 20 more like them (23 in all). (user)
