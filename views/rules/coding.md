@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-12-30 from 3075 events. Do not edit: record changes as events.
+Generated 2026-12-30 from 3076 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -29,6 +29,7 @@ Each rule ends with the day it was recorded. Where two rules disagree, the newer
 - [kachinsky.battle-end] Kachinsky, Giovanni 2026-12-24: destroying the main station alone does not win. A battle is won when the opponent gives up because it calculates that it cannot win any more, when ALL structures of the other side are destroyed, or when 3 minutes after the target time a side has more structures. Main stations no longer crumble. (#741a5d, 2026-12-24)
 - [kachinsky.battle-length] Kachinsky battle length, Giovanni 2026-12-23: the target minutes of F20 stay as they are, because battles that are too quick leave no time for macro (economy and expanding). Do not propose shorter battles or runs again until the game is more mature. (#a93072, 2026-12-24)
 - [kachinsky.clear-references] Kachinsky fields: each map shows clear, large references to the work that inspired it, so that one notices it at once; own designs, no copied character or logo (Giovanni 2026-12-29) (#a2dcfe, 2026-12-29)
+- [kachinsky.combined-look-approved] Giovanni 2026-12-30 approved the look of combined units in Kachinsky (parts of both units joined into one machine, each half keeps its own grey, so two greys): build it for all pairs. (#3e351a, 2026-12-30)
 - [kachinsky.company-themes] Kachinsky, Giovanni 2026-12-28: every company has its own visual theme for its robots: Spark like Evangelion and Mega Man Star Force; Anvil (Giovanni wrote 'slab') like Gundam and Mega Man Battle Network; Longview like Medabots and Mega Man Star Force. The edgy quality of the first eight robots was approved as very good; designs stay original. (#6643ae, 2026-12-29)
 - [kachinsky.controls-own-keys] Kachinsky, Giovanni 2026-12-23 (exception to kachinsky.controls-sc2): Ctrl + group number ADDS the selection to the group (never replaces it), Alt + number adds and takes the units out of all other groups. No command is tied to a fixed key or modifier: saving a view, adding to a group and taking over are commands of their own in the keys menu, each with a freely chosen key (example: view 1 on A, save view 1 on Tab). In the group of all stations Tab goes from station to station as in StarCraft 2. A new station is finished at one clear moment; before it builds nothing. (#7acb49, 2026-12-24)
 - [kachinsky.controls-sc2] Kachinsky, Giovanni 2026-12-23: general controls that many real-time strategy games share (cancel with Escape, groups, patrol, follow, selection and so on) work as in StarCraft 2; when unsure how a general control should behave, take StarCraft 2's behaviour instead of asking. Card and upgrade keys stay as confirmed. (#dbac0b, 2026-12-23)
