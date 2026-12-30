@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-12-30 from 3056 events. Do not edit: record changes as events.
+Generated 2026-12-30 from 3057 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -53,6 +53,7 @@ starting, designing or changing code; choosing tools
 - [kachinsky.procedural-fields] Giovanni 2026-12-29: Kachinsky gets procedurally made fields, built on the principles of the generated maps of Age of Empires IV (study them); the field grows with each day. (#33a9f9)
 - [kachinsky.random-opponents-healing] Kachinsky, Giovanni 2026-12-24: opponents are random from run to run, never always the same ones. Healing is like negative damage: a healing unit near a hurt ally walks there by itself and heals, and the healing is clearly visible. (#dc238f)
 - [kachinsky.rapid-fire] Kachinsky, Giovanni 2026-12-24 (his meaning, video YrrjM9GAYsM): rapid fire = the key of a point-and-click ability counts at the same time as the left click on the target, and holding it repeats at the mouse, when rapid fire is switched on for that ability. It is not merely key repeat. Mouse actions have fields in the keys menu too, and every command can go on any mouse button. (#67255f)
+- [kachinsky.reverse-engineering-allowed] Giovanni 2026-12-29: for the study of pathfinding, the program code of the installed StarCraft 2 and Age of Empires 4 may be reverse engineered (static reading only, principles in own words, nothing copied). (#2f086d)
 - [kachinsky.robots-edgy] Kachinsky, Giovanni 2026-12-28 (after seeing the first eight rounded machines: 'Diese Einheiten sehen geschmacklos aus'): the robots must be edgy like the machines of Gundam and Evangelion: angular armour, lean menacing bodies, narrow glowing eyes; never round toy robots with dot eyes and chunky feet. All other references (Medabots, Mega Man Star Force, Battle Network) stay as sources of ideas for functions. Designs stay original. (#563bfc)
 - [kachinsky.room-for-stations] Kachinsky fields: the map must fit its structures and units: a station with its robot places, and every unit, has enough free ground; nothing is drawn over it (Giovanni 2026-12-29) (#9c961c)
 - [kachinsky.room-main-second] Kachinsky fields: enough room in and between first and second station, an army walking through is never penned in; model StarCraft II (Giovanni 2026-12-29) (#fd558d)
