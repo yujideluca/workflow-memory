@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2026-12-30 from 3057 events. Do not edit: record changes as events.
+Generated 2026-12-30 from 3058 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -306,3 +306,4 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [global] german.fsp-simulation: In spoken FSP patient simulations, say the correction of my sentence before the patient's answer; otherwise I cannot remember it, because I do the conversation while doing other things. Method: first guide me through all steps of the exam and I practise each one until I get it right; after that we do other simulations in which I try to remember everything myself. (user)
 - [global] kachinsky.field-style-approved: Giovanni 2026-12-29: the finished Hollow in the anime pixel style is approved; all other Kachinsky fields are drawn in the same manner. (user)
 - [global] kachinsky.reverse-engineering-allowed: Giovanni 2026-12-29: for the study of pathfinding, the program code of the installed StarCraft 2 and Age of Empires 4 may be reverse engineered (static reading only, principles in own words, nothing copied). (user)
+- [global] kachinsky.cpp-by-fable: Giovanni 2026-12-29: the heavy parts of the Kachinsky battle rules move to C++ through GDExtension; a Fable instance is in charge of that move. (user)
