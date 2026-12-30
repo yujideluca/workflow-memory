@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-12-30 from 3058 events. Do not edit: record changes as events.
+Generated 2026-12-30 from 3060 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -62,6 +62,8 @@ starting, designing or changing code; choosing tools
 - [kachinsky.sizes-by-hp] Kachinsky units: light, medium and heavy units have clearly different sizes; within a class the size follows the hit points (Giovanni 2026-12-29) (#773c1e)
 - [kachinsky.small-opponents-teach] Giovanni 2026-12-29: every small opponent of Kachinsky very clearly trains ONE aspect of real-time strategy; together they teach the player how to play RTS without words, by the situation alone. (#794f1a)
 - [kachinsky.table-is-balatro] Giovanni 2026-12-29: the field Green Table looked like a random casino; it must read as a reference to Balatro itself (its swirling background, odd joker cards, card effects, screen look), not to casinos in general. (#aa87c5)
+- [kachinsky.unit-middle-colour] Giovanni 2026-12-30: every Kachinsky unit has a middle colour plus a surface pattern besides the team colour; no two unit types share the same middle colour; first proposal: all from a grey gradient. Pattern like the plating of the spaceship Nostromo (Alien): the larger the unit, the denser the pattern. (#fbc51d)
+- [kachinsky.unit-middle-colour-purpose] Giovanni 2026-12-30: purpose of the middle colours and plating of Kachinsky units: unit types must be easier to tell apart with hundreds of units on the field; this purpose decides between variants. (#6ca374)
 - [kachinsky.wiki-in-workflow] Kachinsky, Giovanni 2026-12-26: the information of the game that matters to players is stored in the game's wiki (data/wiki.json) as part of the workflow: every change of rules, units, modes or commands updates the wiki pages in the same work, checked by the gate (KA-172). (#104e29)
 - [matcher.hardware] Radiology matcher (2026-10-29): the engine and the statistical analysis must use multithreading and the GPU for calculation when the hardware supports it, with a CPU fallback giving the same results. Recorded in ADR-0002 amendment, CLAUDE.md principle 9 and docs/modelling-directives.md section 3b; requirement EN-2 is added with its test in the first engine commit. (#305e74)
 - [matcher.languages] Radiology report matcher stack, decided by Giovanni 2026-10-27: small tools in Python; website back end in Elixir (SQLite search); front end in Elm; the statistical math and the word-to-input matching must be high-speed numerical code (Cython, NumPy, C libraries as needed), NEVER plain-Python loops: it would be too slow. Never forget this. (#fa927e)
