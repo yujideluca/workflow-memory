@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-12-30 from 3069 events. Do not edit: record changes as events.
+Generated 2026-12-30 from 3070 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -40,6 +40,7 @@ starting, designing or changing code; choosing tools
 - [kachinsky.field-style-anime-pixel] Giovanni 2026-12-29: all Kachinsky fields are drawn as pixel art in an anime manner (style C of the three pilots, with the bold flat shades, hard shadows and ink of style A). (#f88f72)
 - [kachinsky.field-style-approved] Giovanni 2026-12-29: the finished Hollow in the anime pixel style is approved; all other Kachinsky fields are drawn in the same manner. (#ebfef5)
 - [kachinsky.field-templates] Giovanni 2026-12-30: all the new calm futuristic field styles (Deck, Temple, Ice lab and the 20 further ones) shall become templates for the procedural field system: the generator makes fields in these styles. (#8254e1)
+- [kachinsky.fields-from-modules] Giovanni 2026-12-30: procedurally built fields of Kachinsky must be put together like Lego from modules, which are real parts of the drawn fields Giovanni approved; a program that invents new shapes in the same colours was rejected as looking nothing like the originals. Show large pictures (two fields per picture) next to the original before building more. (#bc51d8)
 - [kachinsky.fields-many-ways] Kachinsky, Giovanni 2026-12-28 (on the first themed Hollow and Yard): maps must not look pale and must not be open fields. Each map needs several different ways that are strategic (chokepoints, side ways, short risky against long safe) and a more complicated look. (#91320c)
 - [kachinsky.fields-not-slop] Giovanni 2026-12-29: the Kachinsky fields look like AI slop: how the concepts are laid out on the maps is good, but the result is ugly. Keep the arrangement, rework the execution (art direction), judge real game pictures by eye before showing them. (#d93b55)
 - [kachinsky.fields-theme-palette] Giovanni 2026-12-29: each Kachinsky field follows the colour palette of the work that inspired it; some fields used primary colours (pure red, blue, yellow, green) too much. Take palettes from measured pictures of the work, mixed tones first, pure colours only as small accents. (#a68346)
