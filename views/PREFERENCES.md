@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2026-12-30 from 3070 events. Do not edit: record changes as events.
+Generated 2026-12-30 from 3071 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -314,3 +314,4 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [global] kachinsky.field-templates: Giovanni 2026-12-30: all the new calm futuristic field styles (Deck, Temple, Ice lab and the 20 further ones) shall become templates for the procedural field system: the generator makes fields in these styles. (user)
 - [global] kachinsky.looks-approved: Kachinsky (Giovanni 2026-12-30): the 20 new fields (shots/fields23/all.png) and the hull look of the units (own grey per type, plates denser with size, shots/hull/all.png) are both approved and go into the game. (user)
 - [global] kachinsky.fields-from-modules: Giovanni 2026-12-30: procedurally built fields of Kachinsky must be put together like Lego from modules, which are real parts of the drawn fields Giovanni approved; a program that invents new shapes in the same colours was rejected as looking nothing like the originals. Show large pictures (two fields per picture) next to the original before building more. (user)
+- [project:hull] auto.b0a5c2c6c7: New commit on claude/youthful-volta-egefom: see the tip (git ls-remote), message "A boss has seven kinds of units on day 5, as KA-280 already gives (KA-461 reworded)"; merge this one instead of c99ba70. (harvester)
