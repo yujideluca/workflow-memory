@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-12-30 from 3082 events. Do not edit: record changes as events.
+Generated 2026-12-30 from 3083 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -44,7 +44,7 @@ Each rule ends with the day it was recorded. Where two rules disagree, the newer
 - [kachinsky.fields-half-turn] Giovanni 2026-12-30: every Kachinsky field, drawn or built from modules, must have 180-degree rotational symmetry (the same after a half turn). (#516bf5, 2026-12-30)
 - [kachinsky.fields-many-ways] Kachinsky, Giovanni 2026-12-28 (on the first themed Hollow and Yard): maps must not look pale and must not be open fields. Each map needs several different ways that are strategic (chokepoints, side ways, short risky against long safe) and a more complicated look. (#91320c, 2026-12-29)
 - [kachinsky.fields-not-slop] Giovanni 2026-12-29: the Kachinsky fields look like AI slop: how the concepts are laid out on the maps is good, but the result is ugly. Keep the arrangement, rework the execution (art direction), judge real game pictures by eye before showing them. (#d93b55, 2026-12-29)
-- [kachinsky.fields-sc2-pattern] Giovanni 2026-12-30: larger Kachinsky fields built from modules look better, but their layout must follow the pattern of SC2 maps exactly (homes, stations at the rim, ramps, ridges, chokes, lanes); the look stays made of parts of the approved drawings. (#13d282, 2026-12-30)
+- [kachinsky.fields-sc2-pattern] Giovanni 2026-12-30, approved after pictures of Deck and Temple day 12: the 23 drawn Kachinsky fields stay unchanged for day 1; the larger fields of later days are built from parts of the drawing on the measured layout pattern of SC2 maps, with 180-degree symmetry; size and station limits may rise; doors as narrow as large units still pass well. (#eb85b7, 2026-12-30)
 - [kachinsky.fields-theme-palette] Giovanni 2026-12-29: each Kachinsky field follows the colour palette of the work that inspired it; some fields used primary colours (pure red, blue, yellow, green) too much. Take palettes from measured pictures of the work, mixed tones first, pure colours only as small accents. (#a68346, 2026-12-29)
 - [kachinsky.fields-ways-aoe4-sc2] Kachinsky, Giovanni 2026-12-28 ('Nehmen Sie Inspiration für die Wege von AoE-4- und SC2-Karten'): the ways of the fields take their principles from competitive maps of Age of Empires 4 and StarCraft 2 (never a copied map), and every field stays point symmetric: turned upside down (180 degrees) it is the same, like Hollow and Yard. (#a89751, 2026-12-29)
 - [kachinsky.fields-wide-enough] Kachinsky, Giovanni 2026-12-28: the ways of the fields must not be too narrow, because that hampers ground fights and strengthens flying units; a narrow place may happen now and then, not everywhere. Widths follow combat theory of real-time strategy (front width, how many can shoot at once) and measured battles, not taste. (#af4773, 2026-12-29)
