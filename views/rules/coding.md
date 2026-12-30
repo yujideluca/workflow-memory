@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-12-29 from 3055 events. Do not edit: record changes as events.
+Generated 2026-12-30 from 3056 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -35,6 +35,7 @@ starting, designing or changing code; choosing tools
 - [kachinsky.endless-days] Giovanni 2026-12-29: a run of Kachinsky has endless days. Small opponents are fought on the plain fields from before the references, at random old Hollow or old Yard; the themed fields are for boss fights; the bosses are the pro-player AIs. Surviving 5 days wins the run; one may go on, the boss gets stronger each day. All units and opponents are balanced for day 1 so far. Every day has a Balatro-style shop: for now upgrades and units, later player abilities, unit abilities and structures. (#4b8b33)
 - [kachinsky.every-command-own-field] Kachinsky, Giovanni 2026-12-24 (said at least four times since 2026-12-22): EVERY command has its own field in the keys menu, both going to a view AND saving it, both selecting a group AND adding, replacing and taking over. No command may hang on another command's key plus a fixed Ctrl, Shift or Alt. Reference is the command list of a StarCraft 2 key file, not the default keys. A new command is an action in run/keymap.gd at once. (#d06af3)
 - [kachinsky.field-style-anime-pixel] Giovanni 2026-12-29: all Kachinsky fields are drawn as pixel art in an anime manner (style C of the three pilots, with the bold flat shades, hard shadows and ink of style A). (#f88f72)
+- [kachinsky.field-style-approved] Giovanni 2026-12-29: the finished Hollow in the anime pixel style is approved; all other Kachinsky fields are drawn in the same manner. (#ebfef5)
 - [kachinsky.fields-many-ways] Kachinsky, Giovanni 2026-12-28 (on the first themed Hollow and Yard): maps must not look pale and must not be open fields. Each map needs several different ways that are strategic (chokepoints, side ways, short risky against long safe) and a more complicated look. (#91320c)
 - [kachinsky.fields-not-slop] Giovanni 2026-12-29: the Kachinsky fields look like AI slop: how the concepts are laid out on the maps is good, but the result is ugly. Keep the arrangement, rework the execution (art direction), judge real game pictures by eye before showing them. (#d93b55)
 - [kachinsky.fields-theme-palette] Giovanni 2026-12-29: each Kachinsky field follows the colour palette of the work that inspired it; some fields used primary colours (pure red, blue, yellow, green) too much. Take palettes from measured pictures of the work, mixed tones first, pure colours only as small accents. (#a68346)
