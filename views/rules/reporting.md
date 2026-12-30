@@ -1,6 +1,6 @@
 # Rules tagged reporting
 
-Generated 2026-12-30 from 3081 events. Do not edit: record changes as events.
+Generated 2026-12-30 from 3082 events. Do not edit: record changes as events.
 
 how to answer, explain and report results or mistakes
 
@@ -11,6 +11,7 @@ Each rule ends with the day it was recorded. Where two rules disagree, the newer
 - [language.reply] Giovanni writes in English or Portuguese: answer in the language of the message. Use they/them for Giovanni. (#2c5ec0, 2026-11-07)
 - [person.profile] Giovanni is a pre-hospital emergency physician in Brazil, preparing the Goethe B2 exam (Nov 2026) and the FSP to work in Germany. (#1e6f53, 2026-11-07)
 - [person.schedule] Giovanni's week (2026-11-10): Sat 07-07h airport shift (24h), Sun 19-07h and Tue 19-07h ambulance shifts, German class Mon 16:30-18:30 and Thu 14:30-16:30, groceries Wed morning, friends Fri night. Studies on non-work days; works well from 2 h after waking. Uses Google Calendar and phone alarms. Writing (Schreiben) is the weakest German skill; biggest fear is failing the FSP and Kenntnisprüfung (KP). Radiology matcher is for the CV/portfolio and a possible product; leisure projects are not to be cut. (#53028d, 2026-11-10)
+- [review.show-old-beside-new] When Giovanni is asked to judge a new look (a unit, a picture, a layout), show today's version beside the new one in the same picture (Giovanni 2026-12-30, Kachinsky animations: "Zeigen mir die originelle und die neue, dann kann ich besser evaluieren"). Interpretation of the assistant: this also holds for later reworks, not only for that trial. (#k7q2vd, 2026-12-30)
 - [style.no-unexplained-codes] Giovanni 2026-11-10: never use technical terms or project codes/acronyms (step IDs like S1c, T2, AN-57, ADR numbers) without explaining them in detail; too much to hold in mind at once. Say in plain words what the thing is and what it does. (#dfa7d5, 2026-11-10)
 - [style.plain-language] Explain in plain language: define each technical term the first time it appears and say what it means in human terms before the details. Never assume Giovanni knows something only mentioned in passing. When introducing new information or a pendency, name the specific component and change; avoid vague references such as 'migration' without saying what moves and why. (#061d50, 2026-11-07)
 - [work.ask-with-context] When asking Giovanni about a development decision that is new (not a topic already debated), give clear context first: what is being decided, why, options, and your recommendation. If it involves many steps never discussed, include a flowchart. A badly framed question cannot be answered well. (#d81d44, 2026-11-05)
