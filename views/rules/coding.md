@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-12-31 from 3096 events. Do not edit: record changes as events.
+Generated 2026-12-31 from 3098 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -28,6 +28,7 @@ Each rule ends with the day it was recorded. Where two rules disagree, the newer
 - [kachinsky.balance-not-only-cost] Kachinsky, Giovanni 2026-12-27: changing the cost is not the answer to every balance problem. Analyse each unit by itself: check the mathematical model and in which situations it was too weak or too strong, then change what causes it, often its values or how it behaves. Raising costs everywhere makes the game slow because all units become too dear. (#3aa483, 2026-12-27)
 - [kachinsky.battle-end] Kachinsky, Giovanni 2026-12-24: destroying the main station alone does not win. A battle is won when the opponent gives up because it calculates that it cannot win any more, when ALL structures of the other side are destroyed, or when 3 minutes after the target time a side has more structures. Main stations no longer crumble. (#741a5d, 2026-12-24)
 - [kachinsky.battle-length] Kachinsky battle length, Giovanni 2026-12-23: the target minutes of F20 stay as they are, because battles that are too quick leave no time for macro (economy and expanding). Do not propose shorter battles or runs again until the game is more mature. (#a93072, 2026-12-24)
+- [kachinsky.boss-look-approved] Giovanni 2026-12-31 on the first three boss units (Final Notice, Blast Door, Joint Liability; evil, dark, blades, one sick light): 'sie sehen extrem gut aus. Ich liebe ihnen!' The other fifteen follow this style. (#e9efed, 2026-12-31)
 - [kachinsky.boss-units] Giovanni 2026-12-31: boss units of Kachinsky fly, are three times as large as the large units and give their side's other units a certain effect. Every one of the professional AIs has a boss unit of its own that helps its strategy. It comes when a third of the battle's time has passed (day 5). (#bec841, 2026-12-31)
 - [kachinsky.clear-references] Kachinsky fields: each map shows clear, large references to the work that inspired it, so that one notices it at once; own designs, no copied character or logo (Giovanni 2026-12-29) (#a2dcfe, 2026-12-29)
 - [kachinsky.combined-look-approved] Giovanni 2026-12-31 on 48 combined units drawn by lot (run-allpairs 0e8b695): 'Die Einheiten sehen gut aus.' The look of the combined units (parts of both units joined into one machine) stays; only single listed faults are mended, no new style. First approved 2026-12-30. (#04c731, 2026-12-31)
@@ -70,6 +71,7 @@ Each rule ends with the day it was recorded. Where two rules disagree, the newer
 - [kachinsky.simulations-silent] Kachinsky, Giovanni 2026-12-25 ('schalten die Simulationen stumm'): simulations and test runs of the game started by Claude never make a sound: godot with --audio-driver Dummy, and the tools that open a window mute the main bus. (#5a3b97, 2026-12-25)
 - [kachinsky.sizes-by-hp] Kachinsky units: light, medium and heavy units have clearly different sizes; within a class the size follows the hit points (Giovanni 2026-12-29) (#773c1e, 2026-12-29)
 - [kachinsky.small-opponents-teach] Giovanni 2026-12-29: every small opponent of Kachinsky very clearly trains ONE aspect of real-time strategy; together they teach the player how to play RTS without words, by the situation alone. (#794f1a, 2026-12-29)
+- [kachinsky.stations-and-neon] Giovanni 2026-12-31: the stations of Kachinsky go in the direction of a huge, weathered industrial tower (megastructure with buttresses, rows of lit windows, rust and ember light; picture kept in the project's run folder). All maps get neon cybernetic lines that give style and a perspective of depth. (#a549c3, 2026-12-31)
 - [kachinsky.table-is-balatro] Giovanni 2026-12-29: the field Green Table looked like a random casino; it must read as a reference to Balatro itself (its swirling background, odd joker cards, card effects, screen look), not to casinos in general. (#aa87c5, 2026-12-29)
 - [kachinsky.unit-middle-colour] Giovanni 2026-12-30: every Kachinsky unit has a middle colour plus a surface pattern besides the team colour; no two unit types share the same middle colour; first proposal: all from a grey gradient. Pattern like the plating of the spaceship Nostromo (Alien): the larger the unit, the denser the pattern. (#fbc51d, 2026-12-30)
 - [kachinsky.unit-middle-colour-purpose] Giovanni 2026-12-30: purpose of the middle colours and plating of Kachinsky units: unit types must be easier to tell apart with hundreds of units on the field; this purpose decides between variants. (#6ca374, 2026-12-30)
