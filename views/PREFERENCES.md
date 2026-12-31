@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2026-12-31 from 3084 events. Do not edit: record changes as events.
+Generated 2026-12-31 from 3085 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -317,3 +317,4 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [global] review.show-old-beside-new: When Giovanni is asked to judge a new look (a unit, a picture, a layout), show today's version beside the new one in the same picture (Giovanni 2026-12-30, Kachinsky animations: "Zeigen mir die originelle und die neue, dann kann ich besser evaluieren"). Interpretation of the assistant: this also holds for later reworks, not only for that trial. (user)
 - [global] kachinsky.fields-sc2-pattern: Giovanni 2026-12-30, approved after pictures of Deck and Temple day 12: the 23 drawn Kachinsky fields stay unchanged for day 1; the larger fields of later days are built from parts of the drawing on the measured layout pattern of SC2 maps, with 180-degree symmetry; size and station limits may rise; doors as narrow as large units still pass well. (user)
 - [project:together] auto.18c26d3abe: From the cloud session: awl's crest is repaired and pushed (head of claude/youthful-volta-egefom, [skip ci], "Skewer's crest goes out in the wreck instead of falling apart into dots"): themes/bake/longview.gd, awl's fall only (crest goes out, rail lies close, leg brought in); the 19 units of longview.gd baked again (machines, sprites, parts). (harvester)
+- [project:together] auto.7d4c372a8f: If you want me to run tools/wiki_seen.gd on my pushes from now on, say so and I do it after reading the changed pages; otherwise it stays with you at the freeze. (harvester)
