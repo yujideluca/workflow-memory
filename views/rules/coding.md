@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-12-31 from 3095 events. Do not edit: record changes as events.
+Generated 2026-12-31 from 3096 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -30,7 +30,7 @@ Each rule ends with the day it was recorded. Where two rules disagree, the newer
 - [kachinsky.battle-length] Kachinsky battle length, Giovanni 2026-12-23: the target minutes of F20 stay as they are, because battles that are too quick leave no time for macro (economy and expanding). Do not propose shorter battles or runs again until the game is more mature. (#a93072, 2026-12-24)
 - [kachinsky.boss-units] Giovanni 2026-12-31: boss units of Kachinsky fly, are three times as large as the large units and give their side's other units a certain effect. Every one of the professional AIs has a boss unit of its own that helps its strategy. It comes when a third of the battle's time has passed (day 5). (#bec841, 2026-12-31)
 - [kachinsky.clear-references] Kachinsky fields: each map shows clear, large references to the work that inspired it, so that one notices it at once; own designs, no copied character or logo (Giovanni 2026-12-29) (#a2dcfe, 2026-12-29)
-- [kachinsky.combined-look-approved] Giovanni 2026-12-30 approved the look of combined units in Kachinsky (parts of both units joined into one machine, each half keeps its own grey, so two greys): build it for all pairs. (#3e351a, 2026-12-30)
+- [kachinsky.combined-look-approved] Giovanni 2026-12-31 on 48 combined units drawn by lot (run-allpairs 0e8b695): 'Die Einheiten sehen gut aus.' The look of the combined units (parts of both units joined into one machine) stays; only single listed faults are mended, no new style. First approved 2026-12-30. (#04c731, 2026-12-31)
 - [kachinsky.company-themes] Kachinsky, Giovanni 2026-12-28: every company has its own visual theme for its robots: Spark like Evangelion and Mega Man Star Force; Anvil (Giovanni wrote 'slab') like Gundam and Mega Man Battle Network; Longview like Medabots and Mega Man Star Force. The edgy quality of the first eight robots was approved as very good; designs stay original. (#6643ae, 2026-12-29)
 - [kachinsky.controls-own-keys] Kachinsky, Giovanni 2026-12-23 (exception to kachinsky.controls-sc2): Ctrl + group number ADDS the selection to the group (never replaces it), Alt + number adds and takes the units out of all other groups. No command is tied to a fixed key or modifier: saving a view, adding to a group and taking over are commands of their own in the keys menu, each with a freely chosen key (example: view 1 on A, save view 1 on Tab). In the group of all stations Tab goes from station to station as in StarCraft 2. A new station is finished at one clear moment; before it builds nothing. (#7acb49, 2026-12-24)
 - [kachinsky.controls-sc2] Kachinsky, Giovanni 2026-12-23: general controls that many real-time strategy games share (cancel with Escape, groups, patrol, follow, selection and so on) work as in StarCraft 2; when unsure how a general control should behave, take StarCraft 2's behaviour instead of asking. Card and upgrade keys stay as confirmed. (#dbac0b, 2026-12-23)
