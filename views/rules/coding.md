@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-12-31 from 3094 events. Do not edit: record changes as events.
+Generated 2026-12-31 from 3095 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -28,6 +28,7 @@ Each rule ends with the day it was recorded. Where two rules disagree, the newer
 - [kachinsky.balance-not-only-cost] Kachinsky, Giovanni 2026-12-27: changing the cost is not the answer to every balance problem. Analyse each unit by itself: check the mathematical model and in which situations it was too weak or too strong, then change what causes it, often its values or how it behaves. Raising costs everywhere makes the game slow because all units become too dear. (#3aa483, 2026-12-27)
 - [kachinsky.battle-end] Kachinsky, Giovanni 2026-12-24: destroying the main station alone does not win. A battle is won when the opponent gives up because it calculates that it cannot win any more, when ALL structures of the other side are destroyed, or when 3 minutes after the target time a side has more structures. Main stations no longer crumble. (#741a5d, 2026-12-24)
 - [kachinsky.battle-length] Kachinsky battle length, Giovanni 2026-12-23: the target minutes of F20 stay as they are, because battles that are too quick leave no time for macro (economy and expanding). Do not propose shorter battles or runs again until the game is more mature. (#a93072, 2026-12-24)
+- [kachinsky.boss-units] Giovanni 2026-12-31: boss units of Kachinsky fly, are three times as large as the large units and give their side's other units a certain effect. Every one of the professional AIs has a boss unit of its own that helps its strategy. It comes when a third of the battle's time has passed (day 5). (#bec841, 2026-12-31)
 - [kachinsky.clear-references] Kachinsky fields: each map shows clear, large references to the work that inspired it, so that one notices it at once; own designs, no copied character or logo (Giovanni 2026-12-29) (#a2dcfe, 2026-12-29)
 - [kachinsky.combined-look-approved] Giovanni 2026-12-30 approved the look of combined units in Kachinsky (parts of both units joined into one machine, each half keeps its own grey, so two greys): build it for all pairs. (#3e351a, 2026-12-30)
 - [kachinsky.company-themes] Kachinsky, Giovanni 2026-12-28: every company has its own visual theme for its robots: Spark like Evangelion and Mega Man Star Force; Anvil (Giovanni wrote 'slab') like Gundam and Mega Man Battle Network; Longview like Medabots and Mega Man Star Force. The edgy quality of the first eight robots was approved as very good; designs stay original. (#6643ae, 2026-12-29)

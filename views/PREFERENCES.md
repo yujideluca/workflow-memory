@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2026-12-31 from 3094 events. Do not edit: record changes as events.
+Generated 2026-12-31 from 3095 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -320,3 +320,4 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [project:together] auto.7d4c372a8f: If you want me to run tools/wiki_seen.gd on my pushes from now on, say so and I do it after reading the changed pages; otherwise it stays with you at the freeze. (harvester)
 - [project:together] auto.9b31b81ac6: Against limit 2.0 on the same battles the stand-in wins 107 instead of 118 (not certain); Normal day 6 moved most (21 to 14 of 36). (harvester)
 - [global] kachinsky.day-five-boss-unit: Giovanni 2026-12-31: on day 5 the boss of Kachinsky has a boss unit, three times as large as the large units; winning the game (day 5) has a victory animation. The calm fields on the basis of SC2 maps are also used for small opponents, always one size smaller than the boss fight of that day. Small opponents grow stronger per day. One card can get at most three extra machines an order; single machines cost more than the average. (user)
+- [global] kachinsky.boss-units: Giovanni 2026-12-31: boss units of Kachinsky fly, are three times as large as the large units and give their side's other units a certain effect. Every one of the professional AIs has a boss unit of its own that helps its strategy. It comes when a third of the battle's time has passed (day 5). (user)
