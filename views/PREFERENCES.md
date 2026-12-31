@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2026-12-31 from 3098 events. Do not edit: record changes as events.
+Generated 2026-12-31 from 3099 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -323,3 +323,4 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [global] kachinsky.combined-look-approved: Giovanni 2026-12-31 on 48 combined units drawn by lot (run-allpairs 0e8b695): 'Die Einheiten sehen gut aus.' The look of the combined units (parts of both units joined into one machine) stays; only single listed faults are mended, no new style. First approved 2026-12-30. (user)
 - [global] kachinsky.boss-look-approved: Giovanni 2026-12-31 on the first three boss units (Final Notice, Blast Door, Joint Liability; evil, dark, blades, one sick light): 'sie sehen extrem gut aus. Ich liebe ihnen!' The other fifteen follow this style. (user)
 - [global] kachinsky.stations-and-neon: Giovanni 2026-12-31: the stations of Kachinsky go in the direction of a huge, weathered industrial tower (megastructure with buttresses, rows of lit windows, rust and ember light; picture kept in the project's run folder). All maps get neon cybernetic lines that give style and a perspective of depth. (user)
+- [global] kachinsky.station-tower-everywhere: Giovanni 2026-12-31: the new tower station is the look of the stations of both players in the whole game, on every field. In the shop, raising a rank is called 'Engine Tuning'. (user)
