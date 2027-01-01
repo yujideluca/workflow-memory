@@ -5,6 +5,7 @@ Generated 2027-01-01 from 3140 events. Do not edit: record changes as events.
 ## Quarantined events (invalid or private; `mem dismiss NAME` when reviewed)
 - 20261222T163500Z-app-r7t2xw.md: use note longer than 200 characters
 - 20261222T165800Z-app-z1p6qn.md: use note longer than 200 characters
+- 20270101T205600Z-app-7c41e9.md: unknown owner 'giovanni'; use note longer than 200 characters; tags only apply to a pref, decision or fact, not a use
 
 ## Warnings
 - open items exceed the 3600-character budget: 98 not shown (solve them with mem done, park them with mem archive, or delete them with mem forget)
