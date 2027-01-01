@@ -1,6 +1,6 @@
 # Rules tagged status-quo
 
-Generated 2027-01-01 from 3129 events. Do not edit: record changes as events.
+Generated 2027-01-01 from 3133 events. Do not edit: record changes as events.
 
 the Status Quo tray
 
