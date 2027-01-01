@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2027-01-01 from 3139 events. Do not edit: record changes as events.
+Generated 2027-01-01 from 3140 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -336,3 +336,4 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
   1 | ok
   2 | ok
   3 | fault | In the side view of an arch just introduced, the ends of the bridge read as the front and back ends of the callosum, so a learner may picture the fibres fanning out from rostrum and splenium instead of leaving to the left and right. (harvester)
+- [global] kachinsky.tutorial-ui-fills-up: Kachinsky tutorial, Giovanni 2027-01-01: the UI fills up progressively, after each order learned; a panel once shown never disappears again in later exercises. (user)
