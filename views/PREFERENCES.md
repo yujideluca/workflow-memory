@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2027-01-01 from 3100 events. Do not edit: record changes as events.
+Generated 2027-01-01 from 3101 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -325,3 +325,4 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [global] kachinsky.stations-and-neon: Giovanni 2026-12-31: the stations of Kachinsky go in the direction of a huge, weathered industrial tower (megastructure with buttresses, rows of lit windows, rust and ember light; picture kept in the project's run folder). All maps get neon cybernetic lines that give style and a perspective of depth. (user)
 - [global] kachinsky.station-tower-everywhere: Giovanni 2026-12-31: the new tower station is the look of the stations of both players in the whole game, on every field. In the shop, raising a rank is called 'Engine Tuning'. (user)
 - [global] kachinsky.tower-and-neon-approved: Giovanni 2026-12-31 approved the tower stations and the neon lines on all fields of Kachinsky as shown ('Ja.'): they go into the game. (user)
+- [global] kachinsky.no-hidden-special-rules: Kachinsky: units behave as a real-time strategy player expects. A unit or combination never gets an unusual rule (cannot move, acts by itself, works only in one place) unless Giovanni was told that rule in plain words and agreed; it is shown to the player before choosing. Units that fix themselves to the ground work like a siege tank: a key sets them up and packs them up, anywhere. The rule that every unit needs a parallel in the genre no longer holds (Giovanni 2027-01-01). (user)

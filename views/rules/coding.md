@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2027-01-01 from 3100 events. Do not edit: record changes as events.
+Generated 2027-01-01 from 3101 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -61,6 +61,7 @@ Each rule ends with the day it was recorded. Where two rules disagree, the newer
 - [kachinsky.nineteen-teachers] Giovanni 2026-12-29: ten more small opponents with the same concept (each teaches one part of RTS without words), so 19 in all. (#087c9b, 2026-12-29)
 - [kachinsky.ninth-deck] Giovanni 2026-12-29: the ninth start deck of Kachinsky is protoss air (void ray and phoenix style); completes kachinsky.nine-start-decks. (#d8251a, 2026-12-29)
 - [kachinsky.no-caps] Giovanni 2026-12-29: battles of Kachinsky have no maximum number of units and no maximum number of stations. (#a34a2b, 2026-12-29)
+- [kachinsky.no-hidden-special-rules] Kachinsky: units behave as a real-time strategy player expects. A unit or combination never gets an unusual rule (cannot move, acts by itself, works only in one place) unless Giovanni was told that rule in plain words and agreed; it is shown to the player before choosing. Units that fix themselves to the ground work like a siege tank: a key sets them up and packs them up, anywhere. The rule that every unit needs a parallel in the genre no longer holds (Giovanni 2027-01-01). (#db72af, 2027-01-01)
 - [kachinsky.procedural-fields] Giovanni 2026-12-29: Kachinsky gets procedurally made fields, built on the principles of the generated maps of Age of Empires IV (study them); the field grows with each day. (#33a9f9, 2026-12-29)
 - [kachinsky.random-opponents-healing] Kachinsky, Giovanni 2026-12-24: opponents are random from run to run, never always the same ones. Healing is like negative damage: a healing unit near a hurt ally walks there by itself and heals, and the healing is clearly visible. (#dc238f, 2026-12-24)
 - [kachinsky.rapid-fire] Kachinsky, Giovanni 2026-12-24 (his meaning, video YrrjM9GAYsM): rapid fire = the key of a point-and-click ability counts at the same time as the left click on the target, and holding it repeats at the mouse, when rapid fire is switched on for that ability. It is not merely key repeat. Mouse actions have fields in the keys menu too, and every command can go on any mouse button. (#67255f, 2026-12-24)
