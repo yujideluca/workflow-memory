@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2027-01-01 from 3123 events. Do not edit: record changes as events.
+Generated 2027-01-01 from 3127 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -328,3 +328,4 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [global] kachinsky.no-hidden-special-rules: Kachinsky: units behave as a real-time strategy player expects. A unit or combination never gets an unusual rule (cannot move, acts by itself, works only in one place) unless Giovanni was told that rule in plain words and agreed; it is shown to the player before choosing. Units that fix themselves to the ground work like a siege tank: a key sets them up and packs them up, anywhere. The rule that every unit needs a parallel in the genre no longer holds (Giovanni 2027-01-01). (user)
 - [project:join] auto.e68acd0296: Also: six save slots (KA-436) were Claude's call; KA-629 "shots always hit" and KA-742 boss-effect ring were not asked. (harvester)
 - [global] work.questions-one-rule: Giovanni 2027-01-01 ('Das soll niemals wieder passieren', 'Solche heimliche Fragen machen unseren Prozess viel schwieriger'): a question to Giovanni never packs two rules into one sentence and never uses project words without saying what they mean. One rule per question: what the rule does in the game in plain words, and what changes with 'weg' or 'bleibt'. A short list line such as 'ranks above 3 from day 4, and Hard and Brutal are locked' is a hidden question and forbidden. (user)
+- [global] work.formalise-own-problem: Giovanni 2027-01-01 (Kachinsky price of combinations): when asked to find the right mathematics, first state OUR situation as a mathematical problem (what is unknown, what is given, what 'solved' means), then research how that kind of problem is best computed; do not look up formulas of a neighbouring subject (there: how armies' losses are computed). Then compute, simulate and test until the result solves the problem consistently, before reporting. (user)

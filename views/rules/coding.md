@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2027-01-01 from 3123 events. Do not edit: record changes as events.
+Generated 2027-01-01 from 3127 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -115,6 +115,7 @@ Each rule ends with the day it was recorded. Where two rules disagree, the newer
 5 REPORT: compare the result with each requirement; lead with result, evidence and remaining limitation in plain language; say what is done, not done, unchecked; end with 'Verified by:' (what was run, what could not be checked). (#1af374, 2026-11-07)
 - [work.encode-decisions] A decision stated once must be encoded where it takes effect, not only logged; Giovanni should never have to repeat it. (#c6e422, 2026-11-05)
 - [work.fix-findings] Findings from a maintenance review that Giovanni answers 'deve' are fixed in the same session, with the test first; hypotheses wait for his answer. (#23805a, 2026-11-05)
+- [work.formalise-own-problem] Giovanni 2027-01-01 (Kachinsky price of combinations): when asked to find the right mathematics, first state OUR situation as a mathematical problem (what is unknown, what is given, what 'solved' means), then research how that kind of problem is best computed; do not look up formulas of a neighbouring subject (there: how armies' losses are computed). Then compute, simulate and test until the result solves the problem consistently, before reporting. (#749c2d, 2027-01-01)
 - [work.fresh-instance-per-step] Long multi-step work whose steps run one after the other (a Ralexandria entry: research, writing, check, repair): the main session only steers. Each step runs in a new instance (subagent with a written brief: goal, files, what done means); when the step is finished, that instance ends and a new one starts for the next step. State lives in files and open items, never in the main session's context. Work with at least 3 steps at the same time follows work.parallel-instances. Giovanni gets one report at the end when work.autonomy applies, not one after every step. Why: Giovanni 2026-11-28, after the main session's context grew so large that it compacted 26 times in 57 minutes; narrowed 2026-12-21 on Giovanni's yes (compatibility check, point M2). (#226db7, 2026-12-22)
 - [work.infer-from-pattern] When Giovanni gives a rule or ordering and asks to fill in the rest, apply the same logic to the remaining cases instead of asking again; ask only where the rule truly does not decide. (#6ab5ef, 2026-11-05)
 - [work.maintenance] Software projects follow the golden path: ADRs for structural decisions, requirements before code, one quality gate run by CI on every push, debt as GitHub Issues labelled debt/P1-P3, about one session in five on debt or prevention, monthly architecture review. New projects start from ~/dev/project-template. (#724cdb, 2026-11-05)
