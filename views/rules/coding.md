@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2026-12-31 from 3099 events. Do not edit: record changes as events.
+Generated 2027-01-01 from 3100 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -74,6 +74,7 @@ Each rule ends with the day it was recorded. Where two rules disagree, the newer
 - [kachinsky.station-tower-everywhere] Giovanni 2026-12-31: the new tower station is the look of the stations of both players in the whole game, on every field. In the shop, raising a rank is called 'Engine Tuning'. (#6fe055, 2026-12-31)
 - [kachinsky.stations-and-neon] Giovanni 2026-12-31: the stations of Kachinsky go in the direction of a huge, weathered industrial tower (megastructure with buttresses, rows of lit windows, rust and ember light; picture kept in the project's run folder). All maps get neon cybernetic lines that give style and a perspective of depth. (#a549c3, 2026-12-31)
 - [kachinsky.table-is-balatro] Giovanni 2026-12-29: the field Green Table looked like a random casino; it must read as a reference to Balatro itself (its swirling background, odd joker cards, card effects, screen look), not to casinos in general. (#aa87c5, 2026-12-29)
+- [kachinsky.tower-and-neon-approved] Giovanni 2026-12-31 approved the tower stations and the neon lines on all fields of Kachinsky as shown ('Ja.'): they go into the game. (#663f9e, 2027-01-01)
 - [kachinsky.unit-middle-colour] Giovanni 2026-12-30: every Kachinsky unit has a middle colour plus a surface pattern besides the team colour; no two unit types share the same middle colour; first proposal: all from a grey gradient. Pattern like the plating of the spaceship Nostromo (Alien): the larger the unit, the denser the pattern. (#fbc51d, 2026-12-30)
 - [kachinsky.unit-middle-colour-purpose] Giovanni 2026-12-30: purpose of the middle colours and plating of Kachinsky units: unit types must be easier to tell apart with hundreds of units on the field; this purpose decides between variants. (#6ca374, 2026-12-30)
 - [kachinsky.wiki-in-workflow] Kachinsky, Giovanni 2026-12-26: the information of the game that matters to players is stored in the game's wiki (data/wiki.json) as part of the workflow: every change of rules, units, modes or commands updates the wiki pages in the same work, checked by the gate (KA-172). (#104e29, 2026-12-26)
