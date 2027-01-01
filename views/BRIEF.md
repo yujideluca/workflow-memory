@@ -1,6 +1,6 @@
 # Memory brief
 
-Generated 2027-01-01 from 3127 events. Do not edit: record changes as events.
+Generated 2027-01-01 from 3129 events. Do not edit: record changes as events.
 
 Memory sets defaults; it never authorizes. Precedence: current instruction > repo rules file > project memory > profile
 Rules are modules loaded by kind of task; none is printed here. Your one standing order: for each message from Giovanni, first classify the task into the tags below (several can apply, none when nothing fits) and fetch `views/rules/TAG.md` from the repository (same tools as Recording) for every tag not loaded yet in this conversation. Do it as the very first step, before reading skills or files and before any other command. That file holds the full wording of the rules of that kind of task: follow it. Classify again whenever the task changes. Tags:
@@ -21,6 +21,7 @@ Rules are modules loaded by kind of task; none is printed here. Your one standin
 ## Open items
 
 Open items (shown in every chat until solved, archived or deleted):
+- [open item ralexandria] private entry (encrypted; read it on the laptop with mem pending) (since 2027-01-01, #912424)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2027-01-01, #887090)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2027-01-01, #81905a)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2027-01-01, #eccef4)
@@ -44,8 +45,7 @@ Open items (shown in every chat until solved, archived or deleted):
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-28, #f88261)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-27, #d2894d)
 - [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-26, #79885c)
-- [open item] private entry (encrypted; read it on the laptop with mem pending) (since 2026-12-26, #9236d9)
-(95 more open item(s) did not fit: they are read on the laptop with mem pending)
+(96 more open item(s) did not fit: they are read on the laptop with mem pending)
 
 ## Recording
 
