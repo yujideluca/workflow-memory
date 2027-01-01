@@ -1,6 +1,6 @@
 # Rules tagged coding
 
-Generated 2027-01-01 from 3133 events. Do not edit: record changes as events.
+Generated 2027-01-01 from 3134 events. Do not edit: record changes as events.
 
 starting, designing or changing code; choosing tools
 
@@ -20,6 +20,7 @@ Each rule ends with the day it was recorded. Where two rules disagree, the newer
 - [gamma.memory-limit-most-phones] Gamma (mobile-slicer), Giovanni 2026-12-18 ('erhöhen die Spitze bis ein Wert, der meisten Handys leisten können'): a memory limit of the app is set to what most phones can afford, not to what the Motorola alone manages. Claude's reading: when a measured peak grows for reasons outside the app, adjust the requirement to a value that still catches the fault it guards against and make the per-phone size rule respect it. (#24f3d4, 2026-12-18)
 - [grill.no-obvious-examples] yuji-grill (Giovanni 2026-11-30, on F29 'war diese Frage wirklich notwendig?'): when a concrete example or detail follows from answers already given, write it into the idea file as a stated assumption and mention it in the analysis; do not spend a question on it. (#ef1ca4, 2026-12-01)
 - [hooks.stop-output] Claude Code Stop hooks (checked in the hooks reference 2026-11-18): all Stop hooks start in parallel, so the wait is the slowest one, not the sum. Plain text printed with exit 0 reaches neither the assistant nor the screen; to tell Giovanni use JSON {"systemMessage": ...}; only a blocking answer (exit 2) reaches the assistant. A hook that times out is cancelled with no message. (#5e947f, 2026-11-18)
+- [kachinsky.ai-own-logic] Kachinsky, Giovanni 2027-01-01: no rule is to make all computer opponents act alike ('Solche Regeln sind nutzlos für mehrere Gegner zu folgen'); every strategy of every AI follows its own logic and must be strong enough. Do not ask him to approve such a shared rule; measure that each strategy is strong enough instead. Also 2027-01-01: no unit stands fixed for good (set-up guns are tanks), so no code treats one as if it did. (#e8ac21, 2027-01-01)
 - [kachinsky.all-in-wiki] Kachinsky, Giovanni 2026-12-28: Giovanni's wiki (~/dev/wiki) holds everything Giovanni has to know about the game: how strong each unit is, the fields, the differences between the levels of difficulty, the game modes, opponents, rules and so on. Every change of the game updates these pages in the same work; the numbers come from the game's data, not typed by hand. (#09a905, 2026-12-28)
 - [kachinsky.any-two-stations] Kachinsky, Giovanni 2026-12-26: units that need a second station stay available with ANY two stations, no matter which; never tie cards to one particular station. (#077afb, 2026-12-27)
 - [kachinsky.attacks-do-not-push] Kachinsky, Giovanni 2026-12-26: attacking does normally not move units, however many attack a large one; only an effect that says so pushes. (#47413b, 2026-12-27)
