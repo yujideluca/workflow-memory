@@ -1,6 +1,6 @@
 # Preferences in force
 
-Generated 2027-01-01 from 3135 events. Do not edit: record changes as events.
+Generated 2027-01-01 from 3137 events. Do not edit: record changes as events.
 
 - [project:wiki] auto.1bd01f1864: Instead of `wiki publish -m "pipeline-check: shellcheck, traceability and pre-push in program, v0.4.0"` I would have run that command. (harvester)
 - [project:work] auto.66c84cc3f2: You reported "configured correctly" while it was not displaying, removed fields that were requested, produced a separate window, ASCII bars in chat, and later explained a missing-fields problem instead of testing it. (harvester)
@@ -332,3 +332,7 @@ D1 evidence before claims; D2 investigate instead of resting; D3 encode requirem
 - [global] ralexandria.feynman-style: Ralexandria, Giovanni 2027-01-01 ('ja, keine Selbstabfragen. Nutzen das Stil von Feynman, aber eine traditionelle Struktur'): entries are written in the style of Feynman's books (start from something familiar, everyday comparisons, plain bridging sentences that say why the next point follows) but keep the traditional structure of an entry (the section order of docs/SCOPE.md, topic headings, no question headings, no reordering). Everyday comparisons may stand without a source; the review only checks that they claim nothing false. No self-test questions of any kind (no 'Check yourself', no 'guess before you read on'). (user)
 - [global] kachinsky.ai-own-logic: Kachinsky, Giovanni 2027-01-01: no rule is to make all computer opponents act alike ('Solche Regeln sind nutzlos für mehrere Gegner zu folgen'); every strategy of every AI follows its own logic and must be strong enough. Do not ask him to approve such a shared rule; measure that each strategy is strong enough instead. Also 2027-01-01: no unit stands fixed for good (set-up guns are tanks), so no code treats one as if it did. (user)
 - [project:ralexandria] auto.ba3548e605: Instead of extra blood rushing in, solid material sits where flowing blood should be. (harvester)
+- [project:ralexandria] auto.cfb217c547: The report follows:
+  1 | ok
+  2 | ok
+  3 | fault | In the side view of an arch just introduced, the ends of the bridge read as the front and back ends of the callosum, so a learner may picture the fibres fanning out from rostrum and splenium instead of leaving to the left and right. (harvester)
