@@ -1,6 +1,6 @@
 # Rules tagged german
 
-Generated 2027-01-02 from 3177 events. Do not edit: record changes as events.
+Generated 2027-01-02 from 3179 events. Do not edit: record changes as events.
 
 German exam practice and corrections
 
